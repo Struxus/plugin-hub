@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/dance-party/repo'...
+HEAD is now at b712c12 dance-party: celebrate boss kills, finished raids & pet drops (#8)
+download: 1933ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/dance-party/repo/src/main/java/dekvall/danceparty/DancePartyPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 280ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+avoid client.getVar, prefer client.getVarbitValue
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash fOrIz7XRTOtGz_zdFnP04flpKqFEaz26ZWoi3gXdmyg from commit b712c124b06e791c73339ed21f7ab2ea87fa7ecf
+build: 615ms
+upload: 26ms

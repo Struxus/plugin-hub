@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/scouting-stats/repo'...
+HEAD is now at ab0bf5b Completed Plugin
+download: 1750ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 312ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash rWQ5rWWCMRWROB1Uge_AagEXv0NCJG7kOO57Cd2ff0U from commit ab0bf5be28fc91812ac0de685ebb8cfe8767a5ed
+build: 542ms
+upload: 7ms

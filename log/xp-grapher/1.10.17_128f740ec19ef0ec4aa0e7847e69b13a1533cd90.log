@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/xp-grapher/repo'...
+HEAD is now at 128f740 Commented out the "All" skill to remove index error
+download: 1750ms
+
+> Task :compileJava
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 355ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash I0q7MypAIXRXueGXY-OqvjCFwUDItCafnsuhXyqvBQY from commit 128f740ec19ef0ec4aa0e7847e69b13a1533cd90
+build: 602ms
+upload: 9ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/inventory-value-overlay/repo'...
+HEAD is now at 48b029e Merge pull request #19 from wikiworm/dev
+download: 1319ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 360ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash R8NC8bdhjccwx5rFQsAkSYGHFNAgn6wp-opQn8Yrd9U from commit 48b029e73c379e8adb76953bfe36994866e8a06f
+build: 550ms
+upload: 6ms

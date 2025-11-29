@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/hide-widgets/repo'...
+HEAD is now at fde10b6 [changed]  - Fix Hide widgets for latest runescape/runelite update https://github.com/PresNL/hide-widgets/issues/5
+download: 1677ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 302ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash IFn2LPBhF8W0_SpuZzfc9FJVHRLGNz_-nBgryYMCeos from commit fde10b69df137aa661db707c662484c348f98295
+build: 466ms
+upload: 7ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/costume-room-highlighter/repo'...
+HEAD is now at 96129c6 Merge pull request #3 from michaelperino/change20231016-configgroup
+download: 1379ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 389ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash aaB-yr1SvkpLUR8DegCTygd9XRz_Lq0OoFtEZtpj3zA from commit 96129c6b51f3faee3deedfc85624301bfe8b5112
+build: 597ms
+upload: 8ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/discord-notifier/repo'...
+HEAD is now at 6401939 change discord user ID setting label
+download: 1407ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 71hs0nsD-UMpQYPjA2BvVSbdzvtE3r6Qhwy64tlz29w from commit 6401939a2eb91fe7d7f6c7a1ed62d71410e32466
+build: 6447ms
+upload: 7ms

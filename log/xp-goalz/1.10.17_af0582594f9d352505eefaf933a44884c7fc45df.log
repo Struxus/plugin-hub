@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/xp-goalz/repo'...
+HEAD is now at af05825 Update overlay
+download: 1906ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/xp-goalz/repo/src/main/java/com/ericversteeg/XpGoalsOverlay.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 20Cq2aLgZw2SxqBPxC45YGBC36twsZIwe9YMbECBKlo from commit af0582594f9d352505eefaf933a44884c7fc45df
+build: 4277ms
+upload: 56ms

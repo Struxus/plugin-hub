@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/imadrum-money/repo'...
+HEAD is now at 228c0e0 Added Sad and Nothing sounds, fixed thread that didnt get started
+download: 2050ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash CrnNTgJnRNXYNRxf6bUObsBS-rJ4z2UIt1ZwJJM3sQ4 from commit 228c0e07e39d389560d2f7030bcd576b10cc235f
+build: 7851ms
+upload: 52ms

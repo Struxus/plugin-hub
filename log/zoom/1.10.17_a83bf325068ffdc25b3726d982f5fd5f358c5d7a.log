@@ -1,0 +1,16 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/zoom/repo'...
+HEAD is now at a83bf32 Fix plugin name
+download: 1720ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 234ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+Missing LICENSE file. This will become fatal in the future
+built jar with hash nRPoZsAiRoN685OuXBKXKO8z_PcwwPj7nzPmj20Rt9U from commit a83bf325068ffdc25b3726d982f5fd5f358c5d7a
+build: 503ms
+upload: 7ms

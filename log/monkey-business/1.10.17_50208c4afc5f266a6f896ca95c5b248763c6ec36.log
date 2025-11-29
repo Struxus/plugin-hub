@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/monkey-business/repo'...
+HEAD is now at 50208c4 Merge branch 'release-2022.01.1'
+download: 1606ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 310ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash rd_Q3ZXN4PlKHpVVWZVzNi0qJ_iw5QkT6Zl2ZRnDnqk from commit 50208c4afc5f266a6f896ca95c5b248763c6ec36
+build: 677ms
+upload: 26ms

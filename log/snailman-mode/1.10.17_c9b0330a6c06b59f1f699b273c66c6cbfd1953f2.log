@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/snailman-mode/repo'...
+HEAD is now at c9b0330 Add teleblock
+download: 1410ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash g0LjB5nV_cTpK4NselGDvWEshxsAAOBB0N7xE2vO4gc from commit c9b0330a6c06b59f1f699b273c66c6cbfd1953f2
+build: 6384ms
+upload: 12ms

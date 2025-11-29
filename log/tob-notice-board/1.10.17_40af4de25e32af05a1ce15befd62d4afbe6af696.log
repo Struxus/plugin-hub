@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tob-notice-board/repo'...
+HEAD is now at 40af4de Update to v1.1
+download: 1712ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 429ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 2im6NDLolpi3wU5kwXWxuV9jnOG5ew_kjCUQrIB3zKs from commit 40af4de25e32af05a1ce15befd62d4afbe6af696
+build: 691ms
+upload: 9ms

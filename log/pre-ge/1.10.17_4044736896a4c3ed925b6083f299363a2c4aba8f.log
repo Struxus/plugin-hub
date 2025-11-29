@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/pre-ge/repo'...
+HEAD is now at 4044736 Update ExampleConfig.java
+download: 1747ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 295ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash SKAAG9W_OkHCwBfY661jX0nGcLOTLSHFDiD-Iv87tpI from commit 4044736896a4c3ed925b6083f299363a2c4aba8f
+build: 497ms
+upload: 9ms

@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/item-hunter/repo'...
+HEAD is now at 0c388b6 add optional dialog confirmation
+download: 1344ms
+
+> Task :compileJava
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash yfytyeRhkU6NvmuqZZuJw95OHIAl3jNcsGfgJI0lj_E from commit 0c388b69a63a180209d0d61898007bdd2d9bdd97
+build: 4477ms
+upload: 10ms

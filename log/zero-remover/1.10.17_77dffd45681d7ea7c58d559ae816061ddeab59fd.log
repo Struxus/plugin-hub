@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/zero-remover/repo'...
+HEAD is now at 77dffd4 CoX times now get their redundant 0 removed.
+download: 1359ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 3FyBodC3tai-u2LEPZnSgRRa-ZldcnLkj6aTqZt08EI from commit 77dffd45681d7ea7c58d559ae816061ddeab59fd
+build: 2030ms
+upload: 22ms

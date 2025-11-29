@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/quest-helper/repo'...
+HEAD is now at c112730 Remove unused Fake NPC classes
+download: 2629ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 9s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ZkKF1l4whJFZa6jdMN9XpEQZ9xCHEJbC6wGTei8RvOs from commit c1127304aa4f9e1c7f6ed43fe65a0587e8cb1406
+build: 10669ms
+upload: 30ms

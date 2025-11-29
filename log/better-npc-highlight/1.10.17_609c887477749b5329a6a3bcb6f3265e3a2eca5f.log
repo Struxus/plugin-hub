@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/better-npc-highlight/repo'...
+HEAD is now at 609c887 Small Fix - Check if the NPC is not dead or dying before drawing above overlay
+download: 1716ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/better-npc-highlight/repo/src/main/java/com/betternpchighlight/BetterNpcHighlightPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ZB1HR7XxeJcQqKGu-aLMb-NkrEbgg3ZXUUqbbriBpMM from commit 609c887477749b5329a6a3bcb6f3265e3a2eca5f
+build: 3495ms
+upload: 7ms

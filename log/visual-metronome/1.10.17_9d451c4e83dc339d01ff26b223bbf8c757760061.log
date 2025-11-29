@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/visual-metronome/repo'...
+HEAD is now at 9d451c4 V1.4.5.2
+download: 1384ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash mcOwdpgSqLl4-wRBnaqiucRdKpVJ1cdpm-BUnQ0VALg from commit 9d451c4e83dc339d01ff26b223bbf8c757760061
+build: 6731ms
+upload: 9ms

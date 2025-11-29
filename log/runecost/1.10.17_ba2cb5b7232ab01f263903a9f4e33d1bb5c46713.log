@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/runecost/repo'...
+HEAD is now at ba2cb5b Updated RuneCostPanel to represent changes
+download: 1459ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 526ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash uHEUXr1pmG07A9zz2hlraWtGowhm9j0wD53qrHtGVE0 from commit ba2cb5b7232ab01f263903a9f4e33d1bb5c46713
+build: 758ms
+upload: 7ms

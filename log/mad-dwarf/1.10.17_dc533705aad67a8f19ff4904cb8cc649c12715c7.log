@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/mad-dwarf/repo'...
+HEAD is now at dc53370 Merge branch 'master' of https://github.com/Jlao17/MadDwarfPlugin
+download: 1727ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash FWymFTHPU4X5-bp0XpiLMiHKH0ysxcnmoPaOAgRsfd0 from commit dc533705aad67a8f19ff4904cb8cc649c12715c7
+build: 4325ms
+upload: 8ms

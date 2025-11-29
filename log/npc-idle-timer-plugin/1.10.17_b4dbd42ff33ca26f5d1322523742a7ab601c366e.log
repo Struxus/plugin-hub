@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/npc-idle-timer-plugin/repo'...
+HEAD is now at b4dbd42 Merge pull request #3 from LlemonDuck/master
+download: 1818ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 407ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash AkqHHs1eeEE3_vqRNbROpHFOuGcdc-C6Qbm24Zn-Lvo from commit b4dbd42ff33ca26f5d1322523742a7ab601c366e
+build: 623ms
+upload: 9ms

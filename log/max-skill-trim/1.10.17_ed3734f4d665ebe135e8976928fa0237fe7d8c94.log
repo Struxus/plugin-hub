@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/max-skill-trim/repo'...
+HEAD is now at ed3734f Fixes issue where navigation button was always added on startup, regardless of config.
+download: 1364ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/max-skill-trim/repo/src/main/java/com/maxskilltrim/MaxSkillTrimPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash Fd064-e-dbAwRfJE6cCV3tNZXQBPniTX_TVYlfbT3BY from commit ed3734f4d665ebe135e8976928fa0237fe7d8c94
+build: 3825ms
+upload: 7ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/clock-blocker/repo'...
+HEAD is now at 37a22e9 Create LICENSE
+download: 1703ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 851ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ydr0NK8fJvF7KnQu7g4RlL1x0I2jPv2Vks-mr2EvoTQ from commit 37a22e97d2d59b5ff5e957b4c17feaa9d0424e21
+build: 1009ms
+upload: 8ms

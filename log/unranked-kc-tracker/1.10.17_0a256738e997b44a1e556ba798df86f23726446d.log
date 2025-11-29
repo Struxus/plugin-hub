@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/unranked-kc-tracker/repo'...
+HEAD is now at 0a25673 Updated minimum kc to be 20
+download: 2216ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 361ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash JqqUShlC1tw5TIqqR1R8aAGGIxMHBdIY1KYC_epeXPc from commit 0a256738e997b44a1e556ba798df86f23726446d
+build: 669ms
+upload: 7ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/zalcano/repo'...
+HEAD is now at d517f1f Zalcano -> ZalcanoUtility
+download: 1308ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 633ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash lJL6lr7P-JZ7BHeoyvxPZifT095yQqmU2YrTz-Cy2NM from commit d517f1fa4685031a78981e8fafb91b517b223fa3
+build: 878ms
+upload: 9ms

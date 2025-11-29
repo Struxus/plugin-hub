@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/compost-helper/repo'...
+HEAD is now at d77bf90 Merge pull request #4 from PidgeBirb/1-bottomless-compost-bucket-support
+download: 1489ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 419ms
+3 actionable tasks: 3 executed
+built jar with hash 9p6F8pY8sSM3AqtflR3z-4oMHTu6JmYdtz98m7ojQNo from commit d77bf909b2209795efda8ac2b740e040fb1bf0d6
+build: 567ms
+upload: 9ms

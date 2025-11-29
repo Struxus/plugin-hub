@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/air-tiaras-runecraft/repo'...
+HEAD is now at d3d3016 Add LOGGED_IN state to isFirstGameTick condition
+download: 1503ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 372ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash _uYONIUfPXagR49XSucWwR0McTgpj4IEQRY6hPTDMUA from commit d3d3016466547af93010ded490d1cadcabf3adc9
+build: 492ms
+upload: 8ms

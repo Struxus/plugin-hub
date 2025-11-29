@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/kph-tracker/repo'...
+HEAD is now at 9dc13ba Add DT2 bosses- 4lines
+download: 1883ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 761ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash mA4z2Dg3cQUbtsujTx1U0-XOtTqjbYT2Nmf6PF8d5ds from commit 9dc13ba43fa2947fb038de7a7bdd0b7bb081655e
+build: 975ms
+upload: 10ms

@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/runecrafting-tracker/repo'...
+HEAD is now at b97bae2 Merge pull request #7 from Excyrial/master
+download: 1317ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 332ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash xQi9oEoUM8-UDav1nr03eDA4dSGckYXq46j46rHXB7E from commit b97bae275880eadb53edac0140f9bdf2b56a123b
+build: 575ms
+upload: 10ms

@@ -1,0 +1,25 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/shooting-stars/repo'...
+HEAD is now at fd6a239 Add a break after checking showsidebaricon
+download: 1723ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/shooting-stars/repo/src/main/java/com/andmcadams/shootingstars/ShootingStarsPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /tmp/pluginhub-package8259605764930081814/shooting-stars/repo/src/main/java/com/andmcadams/shootingstars/ui/condensed/ShootingStarsCondensedPluginPanel.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash vDhNMTSOK7cVWvuicqiW8kBfkcWXQK4mUia3EeCGw3k from commit fd6a2397c80ca9b686b37a8a6620d1a3a90b595b
+build: 4894ms
+upload: 7ms

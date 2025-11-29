@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/door-kicker/repo'...
+HEAD is now at 9d078ca 1.0.1
+download: 1686ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/door-kicker/repo/src/main/java/io/hydrox/doorkicker/DoorKickerPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash IivG2xXZ6MsPQu_hvczectxaAAbgPHA137oupg4BkIk from commit 9d078ca73f670d14b23bbb776ffd75075bec69f3
+build: 6029ms
+upload: 8ms

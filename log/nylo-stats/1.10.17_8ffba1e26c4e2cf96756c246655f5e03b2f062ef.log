@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/nylo-stats/repo'...
+HEAD is now at 8ffba1e Hmt all working, fixed for collapsed
+download: 1922ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 331ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash BFeaqzJxH7c6IK20rxIfGGtxMPtAGry7C3xfrjSsS2Q from commit 8ffba1e26c4e2cf96756c246655f5e03b2f062ef
+build: 535ms
+upload: 8ms

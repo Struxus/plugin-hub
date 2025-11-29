@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tob-qol-improvements/repo'...
+HEAD is now at 9ccd0b9 Merge pull request #3 from osrscommits/verzik-p2-mute
+download: 1290ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 319ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash UxNOwpa7ohYp6pggHhpLhE7fxRtW432UYV08th5ELMM from commit 9ccd0b9ed77bb42cce0bccb8a0e9eb186d352603
+build: 579ms
+upload: 7ms

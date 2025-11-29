@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/frost-hp-run/repo'...
+HEAD is now at 5b128dd Add status conditions
+download: 1765ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/frost-hp-run/repo/src/main/java/com/ericversteeg/frosthprun/view/RSViewOverlay.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash Dh-hZ-N7oS9Xkr64qf5gmRMghzXvWdmKmApq3YZODG4 from commit 5b128dde4451c524a164885f4d47153f0a421957
+build: 4251ms
+upload: 9ms

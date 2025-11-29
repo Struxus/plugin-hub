@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/loot-broadcast-party/repo'...
+HEAD is now at 252ad73 Made one fix in the plugin that was making it break on start. Now works.
+download: 1303ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+built jar with hash GSfylRImPuBVD8wRckVGVavJ9ZVo6jzJVkHvj8D_ksA from commit 252ad738550fc7e2ceb35cc0603ed49dd593d6b8
+build: 3969ms
+upload: 7ms

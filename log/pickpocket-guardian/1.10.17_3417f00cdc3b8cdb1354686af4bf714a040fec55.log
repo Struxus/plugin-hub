@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/pickpocket-guardian/repo'...
+HEAD is now at 3417f00 Merge pull request #2 from Orrezon/feature/Issue-1_Pyramid_Plunder
+download: 1268ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 301ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash VU7D2iClcUnudUdYaLQZYqAd_cIKHzQO7bo1dZ9uecQ from commit 3417f00cdc3b8cdb1354686af4bf714a040fec55
+build: 513ms
+upload: 9ms

@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tree-despawn-timer/repo'...
+HEAD is now at c7b8e1e Add 2H Axes
+download: 1952ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+3 actionable tasks: 3 executed
+built jar with hash 6q09hudJD_kyg4KBD5l0IxOPTITsTZ1L0EEd4k422Qc from commit c7b8e1eae723142b0f7e62b812c183660055c208
+build: 5688ms
+upload: 12ms

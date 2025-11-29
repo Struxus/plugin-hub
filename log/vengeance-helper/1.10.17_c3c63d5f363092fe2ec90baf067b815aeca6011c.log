@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/vengeance-helper/repo'...
+HEAD is now at c3c63d5 Merge pull request #1 from Th3mike/add-license-1
+download: 2839ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash m2fnf0-xmVb53gI99aYbObAprjJYV9Qiplwr5QokwtE from commit c3c63d5f363092fe2ec90baf067b815aeca6011c
+build: 3400ms
+upload: 7ms

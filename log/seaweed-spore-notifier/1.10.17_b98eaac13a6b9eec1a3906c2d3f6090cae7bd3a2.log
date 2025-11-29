@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/seaweed-spore-notifier/repo'...
+HEAD is now at b98eaac Bump to v1.1.1
+download: 1331ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 298ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash gSVeSeeoqktVebGACNZ3QO2e-21idePPYhIf8T47GiI from commit b98eaac13a6b9eec1a3906c2d3f6090cae7bd3a2
+build: 516ms
+upload: 49ms

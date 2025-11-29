@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/wilderness-warnings/repo'...
+HEAD is now at 386cf93 Remove bounty hunter worlds as the wildy is no longer different on those worlds
+download: 1351ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 390ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash gV6oVFa-W3KDTz7HA3nHIblncYvbcCs3yNLR34rEDws from commit 386cf93b6f383f74fdab0ab729f9f36b6188baa0
+build: 689ms
+upload: 8ms

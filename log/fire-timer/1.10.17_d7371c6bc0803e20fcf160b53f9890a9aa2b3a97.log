@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/fire-timer/repo'...
+HEAD is now at d7371c6 remove log.info calls
+download: 1705ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 616ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash tvsa6e-mtKh2DyR0IRQRUPEJmzRi8tfAcMVRGz_rjxA from commit d7371c6bc0803e20fcf160b53f9890a9aa2b3a97
+build: 774ms
+upload: 9ms

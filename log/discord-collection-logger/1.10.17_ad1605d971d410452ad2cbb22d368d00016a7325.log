@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/discord-collection-logger/repo'...
+HEAD is now at ad1605d -Update to allow multiple webhooks (delimited by ",")
+download: 1749ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 466ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash IibYHqoYfb6BnEPbajv6_1SzYdfGJL05CkE3n5zlbUE from commit ad1605d971d410452ad2cbb22d368d00016a7325
+build: 631ms
+upload: 7ms

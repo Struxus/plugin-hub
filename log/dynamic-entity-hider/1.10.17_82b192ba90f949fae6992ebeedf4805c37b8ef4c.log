@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/dynamic-entity-hider/repo'...
+HEAD is now at 82b192b Fix shouldDraw being run on other threads
+download: 1651ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 314ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash AaJiabq36yMiaOkfQULcQzhrXJ-czoBLXuFhAuvw-4s from commit 82b192ba90f949fae6992ebeedf4805c37b8ef4c
+build: 473ms
+upload: 8ms

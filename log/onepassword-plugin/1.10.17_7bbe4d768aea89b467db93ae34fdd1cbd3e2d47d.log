@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/onepassword-plugin/repo'...
+HEAD is now at 7bbe4d7 fix: Adjust media links in Readme
+download: 2799ms
+File "media/MultipleAccounts.gif" is skipped from the source archive as it would make it too big (10 MiB)
+File "media/OneAccount.gif" is skipped from the source archive as it would make it too big (10 MiB)
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/onepassword-plugin/repo/src/main/java/com/tymscar/onepassword/CredentialsManager.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /tmp/pluginhub-package8259605764930081814/onepassword-plugin/repo/src/main/java/com/tymscar/onepassword/CredentialsManager.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 597ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [warning, support]
+built jar with hash 3boLg0LVjHe43hg9cZz6i13cOLxLJVl4JKITFQ4qrS8 from commit 7bbe4d768aea89b467db93ae34fdd1cbd3e2d47d
+build: 847ms
+upload: 9ms

@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/dekvall-bronzeman-mode/repo'...
+HEAD is now at d53217c make it work
+download: 1330ms
+
+> Configure project :
+Deprecated: accessing repo.runelite.net without tls
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/dekvall-bronzeman-mode/repo/src/main/java/dekvall/bronzeman/BronzemanModePlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 467ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+ChatMessageManager.update is a no-op
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 7bvqQCgEjc_kGkr-_T3isa8njt2tkWZpwihAUBUZpnQ from commit d53217cc14f35d60cc73ec868ffdaacac61b7ac1
+build: 630ms
+upload: 53ms

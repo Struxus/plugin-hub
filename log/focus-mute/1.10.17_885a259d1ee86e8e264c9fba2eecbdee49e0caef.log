@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/focus-mute/repo'...
+HEAD is now at 885a259 Create LICENSE
+download: 2128ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash qfjh7whefLyZVT2ZpAwEWsS8PAjJ_zOmnPJHg4qUNfI from commit 885a259d1ee86e8e264c9fba2eecbdee49e0caef
+build: 2769ms
+upload: 57ms

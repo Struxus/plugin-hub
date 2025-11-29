@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/league-chat-broadcasts/repo'...
+HEAD is now at 2b574b0 Merge remote-tracking branch 'origin/master'
+download: 1405ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash Hnyd9VaRirmQP-eoQlP1NmXaMdBB4jcdkHG5egAeiy8 from commit 2b574b0758a7ad3be2709c48275b707448c7ee7a
+build: 2416ms
+upload: 7ms

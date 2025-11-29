@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/death-party/repo'...
+HEAD is now at 4f0eed2 Create LICENSE
+download: 1362ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/death-party/repo/src/main/java/com/deathparty/DeathPartyPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 301ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 5idmn1a0rmkhqVhrPBoOdj9LIDaNGuw9oZHjRiN4KqY from commit 4f0eed28400409846b833205718e5880750a4e2b
+build: 432ms
+upload: 7ms

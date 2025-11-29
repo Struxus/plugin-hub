@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/in-game-timer/repo'...
+HEAD is now at ddb7993 Clean up overlay code
+download: 1370ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash O4_wrHN5M9rgwbUu9Di3DmzHrIB-E_ETgITXdvezj0s from commit ddb7993b3bb1003f5b3e57c22195ea4e4b1a766d
+build: 6949ms
+upload: 7ms

@@ -1,0 +1,22 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/protect-item-notifier/repo'...
+HEAD is now at dcb6091 Added support for showing in PVP only and resized icons.
+download: 1355ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+4 actionable tasks: 4 executed
+icon.png is too high-resolution. It should be 48x72 px
+plugin uses terminally deprecated APIs:
+avoid client.getVar, prefer client.getVarbitValue
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ZC_G-Tvkfxhs94ltypNUVyGaYriYMQGVLDsLurqas9E from commit dcb60911048b893d2851fa8eefacae2298dc2ec9
+build: 1399ms
+upload: 10ms

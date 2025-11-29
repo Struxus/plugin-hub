@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/combo-runes-only/repo'...
+HEAD is now at 2634403 check altar config enabled before menu entry alterations
+download: 1333ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 289ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash etA--VXKPRSAisROmuYD5JeaIErzVki_f_rjOLYohDE from commit 2634403ae2d9fc1e995be70af7145108fba96e12
+build: 434ms
+upload: 7ms

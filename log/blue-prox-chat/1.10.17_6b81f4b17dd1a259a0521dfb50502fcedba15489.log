@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/blue-prox-chat/repo'...
+HEAD is now at 6b81f4b split server into subproject
+download: 1800ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 948ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 9V5B3mrZaG276tMXdw-sJPVUFPLXBZGeBKyZ4akB_HI from commit 6b81f4b17dd1a259a0521dfb50502fcedba15489
+build: 1101ms
+upload: 52ms

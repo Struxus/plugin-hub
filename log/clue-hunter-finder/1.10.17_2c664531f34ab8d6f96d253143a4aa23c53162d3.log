@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/clue-hunter-finder/repo'...
+HEAD is now at 2c66453 Clue Hunter Finder Plugin v0.0.1
+download: 1388ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 365ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash I17ISstv9tcPq-oWT9GP3diC47YoCPNAbt2TcKCvh6o from commit 2c664531f34ab8d6f96d253143a4aa23c53162d3
+build: 524ms
+upload: 7ms

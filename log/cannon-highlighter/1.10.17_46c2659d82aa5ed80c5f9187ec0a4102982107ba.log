@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/cannon-highlighter/repo'...
+HEAD is now at 46c2659 Merge pull request #8 from ConorLeckey/ornament_fix
+download: 1553ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash PieGekVN0-MDwf55HC8TqZSQJMqDJp52KFOqwsa8hm8 from commit 46c2659d82aa5ed80c5f9187ec0a4102982107ba
+build: 4583ms
+upload: 9ms

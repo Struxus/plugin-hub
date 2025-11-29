@@ -1,0 +1,101 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/music-mask/repo'...
+HEAD is now at 66d857e Fixed resource path separators, closed streams too
+download: 2802ms
+
+> Task :compileJava FAILED
+/tmp/pluginhub-package8259605764930081814/music-mask/repo/src/main/java/rs/musicmask/MusicMaskPlugin.java:79: error: cannot find symbol
+        currentTrackId = client.getMusicCurrentTrackId();
+                               ^
+  symbol:   method getMusicCurrentTrackId()
+  location: variable client of type Client
+/tmp/pluginhub-package8259605764930081814/music-mask/repo/src/main/java/rs/musicmask/MusicMaskPlugin.java:93: error: cannot find symbol
+        currentTrackId = client.getMusicCurrentTrackId();
+                               ^
+  symbol:   method getMusicCurrentTrackId()
+  location: variable client of type Client
+/tmp/pluginhub-package8259605764930081814/music-mask/repo/src/main/java/rs/musicmask/MusicMaskPlugin.java:96: error: cannot find symbol
+                if (client.isPlayingJingle() && currentTrackId != -1) {
+                          ^
+  symbol:   method isPlayingJingle()
+  location: variable client of type Client
+/tmp/pluginhub-package8259605764930081814/music-mask/repo/src/main/java/rs/musicmask/MusicMaskPlugin.java:102: error: cannot find symbol
+                if (!client.isPlayingJingle() && currentTrackId != -1) {
+                           ^
+  symbol:   method isPlayingJingle()
+  location: variable client of type Client
+/tmp/pluginhub-package8259605764930081814/music-mask/repo/src/main/java/rs/musicmask/MusicMaskPlugin.java:132: error: cannot find symbol
+                if (!client.isPlayingJingle()) {
+                           ^
+  symbol:   method isPlayingJingle()
+  location: variable client of type Client
+/tmp/pluginhub-package8259605764930081814/music-mask/repo/src/main/java/rs/musicmask/MusicMaskPlugin.java:164: error: cannot find symbol
+            if (client.getMusicCurrentTrackId() != lastTrackId && !client.isPlayingJingle()) {
+                      ^
+  symbol:   method getMusicCurrentTrackId()
+  location: variable client of type Client
+/tmp/pluginhub-package8259605764930081814/music-mask/repo/src/main/java/rs/musicmask/MusicMaskPlugin.java:164: error: cannot find symbol
+            if (client.getMusicCurrentTrackId() != lastTrackId && !client.isPlayingJingle()) {
+                                                                         ^
+  symbol:   method isPlayingJingle()
+  location: variable client of type Client
+/tmp/pluginhub-package8259605764930081814/music-mask/repo/src/main/java/rs/musicmask/MusicMaskPlugin.java:165: error: cannot find symbol
+                currentTrackId = client.getMusicCurrentTrackId();
+                                       ^
+  symbol:   method getMusicCurrentTrackId()
+  location: variable client of type Client
+/tmp/pluginhub-package8259605764930081814/music-mask/repo/src/main/java/rs/musicmask/MusicMaskPlugin.java:186: error: cannot find symbol
+            if (client.getMusicCurrentTrackId() != lastTrackId && client.isPlayingJingle()) {
+                      ^
+  symbol:   method getMusicCurrentTrackId()
+  location: variable client of type Client
+/tmp/pluginhub-package8259605764930081814/music-mask/repo/src/main/java/rs/musicmask/MusicMaskPlugin.java:186: error: cannot find symbol
+            if (client.getMusicCurrentTrackId() != lastTrackId && client.isPlayingJingle()) {
+                                                                        ^
+  symbol:   method isPlayingJingle()
+  location: variable client of type Client
+10 errors
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+
+* Get more help at https://help.gradle.org
+
+BUILD FAILED in 1s
+1 actionable task: 1 executed
+build: 1826ms
+package failed
+net.runelite.pluginhub.packager.PluginBuildException: music-mask: build failed
+	at net.runelite.pluginhub.packager.PluginBuildException.of(PluginBuildException.java:54)
+	at net.runelite.pluginhub.packager.Plugin.build(Plugin.java:536)
+	at net.runelite.pluginhub.packager.Packager.buildPlugin(Packager.java:215)
+	at net.runelite.pluginhub.packager.Packager.lambda$buildPlugins$0(Packager.java:155)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+Caused by: org.gradle.tooling.BuildException: Could not execute build using connection to Gradle installation '/home/spooky/.gradle/wrapper/dists/gradle-7.4-all/aadb4xli5jkdsnukm30eibyiu/gradle-7.4'.
+	...
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+	... 1 more
+Caused by: org.gradle.internal.exceptions.LocationAwareException: Execution failed for task ':compileJava'.
+	...
+Caused by: org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':compileJava'.
+	...
+	... 2 more
+Caused by: org.gradle.api.internal.tasks.compile.CompilationFailedException: Compilation failed; see the compiler error output for details.
+	...
+	at jdk.internal.reflect.GeneratedMethodAccessor425.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	...
+	... 30 more
+
+
+music-mask: build failed
+
+

@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/bats-locator/repo'...
+HEAD is now at 890cefa Merge pull request #4 from chestnut1693/set
+download: 1675ms
+
+> Configure project :
+Deprecated: accessing repo.runelite.net without tls
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/bats-locator/repo/src/main/java/chestnut1693/batslocator/BatsLocatorPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+avoid client.getVar, prefer client.getVarbitValue
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash uW5VeF1pTl9uRT2vHNQNbXDMdg2qKG4LskBGbjP_vSc from commit 890cefa0a95a734abc15a6b1f0681276c5c78c4d
+build: 5782ms
+upload: 55ms

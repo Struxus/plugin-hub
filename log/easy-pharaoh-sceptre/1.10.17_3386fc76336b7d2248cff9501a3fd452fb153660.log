@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/easy-pharaoh-sceptre/repo'...
+HEAD is now at 3386fc7 project: release 2.2.0
+download: 1361ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/easy-pharaoh-sceptre/repo/src/main/java/com/duckblade/osrs/easyteleports/EasyTeleportsPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 476ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash sNiS0SSIflUe5L8bzfrlk9tAeatumiA-DcCxITjUxmc from commit 3386fc76336b7d2248cff9501a3fd452fb153660
+build: 658ms
+upload: 7ms

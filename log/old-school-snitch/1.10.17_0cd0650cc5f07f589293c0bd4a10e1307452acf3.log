@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/old-school-snitch/repo'...
+HEAD is now at 0cd0650 Only submit xp/drops on non-temp modes.
+download: 1812ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 9ThRgdud22j32WDCa6oUalRhq0KDrqZLlKhn6XBuj-Q from commit 0cd0650cc5f07f589293c0bd4a10e1307452acf3
+build: 3332ms
+upload: 9ms

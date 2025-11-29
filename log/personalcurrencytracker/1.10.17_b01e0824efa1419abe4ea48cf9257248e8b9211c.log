@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/personalcurrencytracker/repo'...
+HEAD is now at b01e082 Merge branch 'main' of https://github.com/cworldender/personalcurrencytracker
+download: 1684ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash h7DJ-hYv3qZrGDE4D4jtMoNAVxIYwJDSld6WEfR-qHs from commit b01e0824efa1419abe4ea48cf9257248e8b9211c
+build: 3203ms
+upload: 7ms

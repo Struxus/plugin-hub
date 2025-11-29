@@ -1,0 +1,22 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/bot-detector/repo'...
+HEAD is now at 0e2a828 Remove `enabledByDefault=false` descriptor
+download: 2856ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/bot-detector/repo/src/main/java/com/botdetector/BotDetectorPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :createProperties
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 919ms
+5 actionable tasks: 5 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash _vA_mMN1nMuiV2pZTbNn9LKxCAlL_f2Wgk92aez01fo from commit 0e2a828bbd9b36de05fc526641ecd28bf1ae6da5
+build: 1074ms
+upload: 8ms

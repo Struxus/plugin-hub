@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/zom-keris-cam/repo'...
+HEAD is now at 067bce8 Fix selfie picture
+download: 1648ms
+
+> Configure project :
+Deprecated: accessing repo.runelite.net without tls
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/zom-keris-cam/repo/src/main/java/com/zom/TOAKerisCamPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 346ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash _QAe4wqitbgeeoiETyRQvrT1JoN8jRg5yQzXONv3k40 from commit 067bce811accc2c1346cd732cc13711c578a104c
+build: 634ms
+upload: 15ms

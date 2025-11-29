@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/forsen-lines/repo'...
+HEAD is now at 815f8cf Disable sounds based on leave dialog
+download: 1482ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 425ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash XJa4J2ibijcwdAx-ptuQLYy77ceR-mJCoKrHaQPqbM4 from commit 815f8cf9b9af85e9406fff766d057a6c822014ae
+build: 835ms
+upload: 26ms

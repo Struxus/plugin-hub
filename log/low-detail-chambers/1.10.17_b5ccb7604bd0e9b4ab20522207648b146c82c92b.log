@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/low-detail-chambers/repo'...
+HEAD is now at b5ccb76 Update LowDetailChambersPlugin.java
+download: 1669ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash hGYAHTGqi57g8JAuBynMh_Tg1FTEDsBVm70k3uZBexg from commit b5ccb7604bd0e9b4ab20522207648b146c82c92b
+build: 3419ms
+upload: 7ms

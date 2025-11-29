@@ -1,0 +1,58 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/broadcaster/repo'...
+HEAD is now at 488ac51 Update to v1.0.1
+download: 1726ms
+
+> Task :compileJava FAILED
+/tmp/pluginhub-package8259605764930081814/broadcaster/repo/src/main/java/com/broadcast/Pet.java:49: error: cannot find symbol
+	BEAVER("Beaver", NpcID.BEAVER, NpcID.BEAVER_6724),
+	                                    ^
+  symbol:   variable BEAVER_6724
+  location: class NpcID
+Note: /tmp/pluginhub-package8259605764930081814/broadcaster/repo/src/main/java/com/broadcast/AblyConnection.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+1 error
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+
+* Get more help at https://help.gradle.org
+
+BUILD FAILED in 365ms
+1 actionable task: 1 executed
+build: 392ms
+package failed
+net.runelite.pluginhub.packager.PluginBuildException: broadcaster: build failed
+	at net.runelite.pluginhub.packager.PluginBuildException.of(PluginBuildException.java:54)
+	at net.runelite.pluginhub.packager.Plugin.build(Plugin.java:536)
+	at net.runelite.pluginhub.packager.Packager.buildPlugin(Packager.java:215)
+	at net.runelite.pluginhub.packager.Packager.lambda$buildPlugins$0(Packager.java:155)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+Caused by: org.gradle.tooling.BuildException: Could not execute build using connection to Gradle installation '/home/spooky/.gradle/wrapper/dists/gradle-7.4-all/aadb4xli5jkdsnukm30eibyiu/gradle-7.4'.
+	...
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+	... 1 more
+Caused by: org.gradle.internal.exceptions.LocationAwareException: Execution failed for task ':compileJava'.
+	...
+Caused by: org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':compileJava'.
+	...
+	... 2 more
+Caused by: org.gradle.api.internal.tasks.compile.CompilationFailedException: Compilation failed; see the compiler error output for details.
+	...
+	at jdk.internal.reflect.GeneratedMethodAccessor425.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	...
+	... 30 more
+
+
+broadcaster: build failed
+
+

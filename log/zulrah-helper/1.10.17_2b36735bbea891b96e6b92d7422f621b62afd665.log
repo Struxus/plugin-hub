@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/zulrah-helper/repo'...
+HEAD is now at 2b36735 v1.4.2 release
+download: 1831ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 404ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash pwEBrtkkADd90usNVszDPQ551hHG4dpb9qL5g--0U8c from commit 2b36735bbea891b96e6b92d7422f621b62afd665
+build: 708ms
+upload: 11ms

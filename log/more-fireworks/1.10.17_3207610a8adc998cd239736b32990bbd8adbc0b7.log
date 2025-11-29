@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/more-fireworks/repo'...
+HEAD is now at 3207610 Update MoreFireworksPlugin.java
+download: 1716ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/more-fireworks/repo/src/main/java/com/morefireworks/MoreFireworksPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash xO-1bf4Z2BZArKObdoQQTWq3slWKG2Ze8APNPG9K3II from commit 3207610a8adc998cd239736b32990bbd8adbc0b7
+build: 7022ms
+upload: 9ms

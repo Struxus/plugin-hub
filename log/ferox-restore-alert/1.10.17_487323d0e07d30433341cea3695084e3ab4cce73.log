@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/ferox-restore-alert/repo'...
+HEAD is now at 487323d Update default energy threshold to 90
+download: 1445ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash pZMsiFefbjZaWaiOh715HQ9XgT1x11xid5RSfU5vv6A from commit 487323d0e07d30433341cea3695084e3ab4cce73
+build: 3319ms
+upload: 9ms

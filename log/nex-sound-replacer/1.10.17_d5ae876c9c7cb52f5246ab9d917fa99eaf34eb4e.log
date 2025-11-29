@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/nex-sound-replacer/repo'...
+HEAD is now at d5ae876 Create LICENSE
+download: 1567ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash oU0jyDv3BQuXaK-uvCx0zReAAOKGcPpm5X6GKLtdn80 from commit d5ae876c9c7cb52f5246ab9d917fa99eaf34eb4e
+build: 4659ms
+upload: 7ms

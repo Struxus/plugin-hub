@@ -1,0 +1,25 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/raid-data-tracker/repo'...
+HEAD is now at e0a37ea resize panel icon
+download: 1751ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/raid-data-tracker/repo/src/main/java/com/raidtracker/RaidTrackerPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+4 actionable tasks: 4 executed
+icon.png is too high-resolution. It should be 48x72 px
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+Use ComponentID or InterfaceID instead
+avoid client.getVar, prefer client.getVarbitValue
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash MrG6JqM6j8X0pCnWVzyHJ3i3IXBS7QEPY4osri9aQxs from commit e0a37ea564a6af0b064359890d27a5396a305c08
+build: 5049ms
+upload: 9ms

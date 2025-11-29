@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/toa-puzzle-helper/repo'...
+HEAD is now at ae785c4 Rename license to LICENSE
+download: 1871ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash A9xi2bEThUr9dyxkg8WHrHvgDtZfAlBkkDtt_3ZoJH0 from commit ae785c4370b593d3dc568581cacd7639b445d287
+build: 6297ms
+upload: 21ms

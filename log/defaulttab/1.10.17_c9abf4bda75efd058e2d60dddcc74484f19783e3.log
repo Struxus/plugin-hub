@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/defaulttab/repo'...
+HEAD is now at c9abf4b update readme
+download: 1642ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 2ppaSEhiUz6k44HG2p9vgZwsEmvUOBexi6lJ_t9bZQk from commit c9abf4bda75efd058e2d60dddcc74484f19783e3
+build: 2956ms
+upload: 8ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tictac7x-balloon/repo'...
+HEAD is now at 87613d2 Rename plugin class
+download: 1921ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash _PSvs-jKytnuxX17J--1oLub499EywToVNBfXlZc2sI from commit 87613d28dbdaa1abb242c4583f454daa20bd3187
+build: 3517ms
+upload: 7ms

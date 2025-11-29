@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/cox-qol/repo'...
+HEAD is now at 7f439f3 removed "enabledByDefault = false"
+download: 1680ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 7s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 4flAP740cH5imohoaMXNBmTMEdZr8MWr2WY5cn5bmE0 from commit 7f439f333feec4395c455724d226effc9bf6689d
+build: 7369ms
+upload: 9ms

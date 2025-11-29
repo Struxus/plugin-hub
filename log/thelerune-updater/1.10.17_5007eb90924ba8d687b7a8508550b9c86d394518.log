@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/thelerune-updater/repo'...
+HEAD is now at 5007eb9 First version
+download: 1310ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 305ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 9SVQEFZSUTOUxLHkgJNt0SiehYs9NTxKwyeN1wEWSdg from commit 5007eb90924ba8d687b7a8508550b9c86d394518
+build: 534ms
+upload: 7ms

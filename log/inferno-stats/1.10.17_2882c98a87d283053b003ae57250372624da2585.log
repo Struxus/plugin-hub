@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/inferno-stats/repo'...
+HEAD is now at 2882c98 Merge pull request #16 from emiljensen2/master
+download: 1278ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 628ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash QHyljCFDwJ2VTlfPYcKlKcd6e5vHbjjsUhIsy9pYFUk from commit 2882c98a87d283053b003ae57250372624da2585
+build: 827ms
+upload: 9ms

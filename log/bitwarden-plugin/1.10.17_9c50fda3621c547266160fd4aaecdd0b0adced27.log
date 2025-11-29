@@ -1,0 +1,22 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/bitwarden-plugin/repo'...
+HEAD is now at 9c50fda Update build.gradle
+download: 1700ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/bitwarden-plugin/repo/src/main/java/io/ryoung/bitwarden/CredentialsManager.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 23s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+warning: unused props in runelite-plugin.properties: [warning, support]
+built jar with hash A-5YrCXX31F5MHBm-LenEfkzwmwEdIeqLasqqoSAW4M from commit 9c50fda3621c547266160fd4aaecdd0b0adced27
+build: 23224ms
+upload: 56ms

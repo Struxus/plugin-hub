@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/bird-run-alert/repo'...
+HEAD is now at 18e47bf Volume control (#4)
+download: 1679ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 9sHdK3maf4ZgpX29jEVGDXVXZNr13uTd2U5xqOuVR68 from commit 18e47bfc2d2a1cbf6a12aebb8ceb546bc4f4ef3f
+build: 3581ms
+upload: 34ms

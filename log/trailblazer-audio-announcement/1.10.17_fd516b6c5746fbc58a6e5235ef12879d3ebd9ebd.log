@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/trailblazer-audio-announcement/repo'...
+HEAD is now at fd516b6 Merge branch 'master' of github.com:Jarbo52/trailblazer-audio-announcement
+download: 1565ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash vPXwiJ2vJi5mKU5bGqWEIDguJtdgxBzm8KP3wC8pjyg from commit fd516b6c5746fbc58a6e5235ef12879d3ebd9ebd
+build: 5875ms
+upload: 8ms

@@ -1,0 +1,20 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/easy-arceuus-runecrafting/repo'...
+HEAD is now at 5107bb3 remove debug prints
+download: 1583ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 428ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+built jar with hash j-OMXchnGcVfyWzbAZA2_etHzHyXaTSGzcjQzg_KG5M from commit 5107bb355d7d267bd8ef39e74af16a1340bb315e
+build: 598ms
+upload: 7ms

@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/virtual-level-ups/repo'...
+HEAD is now at f18db39 Bump version to 1.1.6
+download: 1843ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 350ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash BB3S7NNTDug7TSxGitL3nbhtKqdExKFlXhnHaGKCj5g from commit f18db39deb0083d0083a7292b15c9778011ffd65
+build: 621ms
+upload: 8ms

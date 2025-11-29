@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/discord-death-notifications/repo'...
+HEAD is now at 1307c7d Merge pull request #2 from Usernamerino/customize_message
+download: 1315ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 371ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 6wHLW_IoeW8zk60y768AzgisMKMFsfxPmdxeuljtAg8 from commit 1307c7d6dcf55bfc7caa6b59a9db0ab8098f711f
+build: 527ms
+upload: 16ms

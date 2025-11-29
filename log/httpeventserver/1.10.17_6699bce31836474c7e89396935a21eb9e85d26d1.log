@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/httpeventserver/repo'...
+HEAD is now at 6699bce Update HttpEventServerPlugin.java
+download: 1344ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/httpeventserver/repo/src/main/java/com/httpeventserver/HttpEventServerPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 363ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash SW1-6P81AWRdIHvp5A0KNXmLZ9vnLOSuxZb2Gy_a91g from commit 6699bce31836474c7e89396935a21eb9e85d26d1
+build: 555ms
+upload: 7ms

@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/customizable-xp-drops/repo'...
+HEAD is now at 7bf268e deprecated methods
+download: 1788ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/customizable-xp-drops/repo/src/main/java/com/xpdrops/predictedhit/XpDropDamageCalculator.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 841ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash DQhBk0kYHRvfwOIKZ-xyV6qnPIeevkmhylRcerbz1c0 from commit 7bf268ed16431bf72e687590ac7a559e8a29fdca
+build: 1020ms
+upload: 8ms

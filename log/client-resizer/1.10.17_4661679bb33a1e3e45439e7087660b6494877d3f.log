@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/client-resizer/repo'...
+HEAD is now at 4661679 Amend comment
+download: 2820ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+built jar with hash VHWz4MTD1qOBaVCrFYaACj1dPm-0gRNVOOb10C3LqHg from commit 4661679bb33a1e3e45439e7087660b6494877d3f
+build: 4555ms
+upload: 8ms

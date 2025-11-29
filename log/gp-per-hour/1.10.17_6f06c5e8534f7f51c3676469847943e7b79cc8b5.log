@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/gp-per-hour/repo'...
+HEAD is now at 6f06c5e fix ash sanctifier decreasing charges when prayer drains
+download: 1693ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash _aPzf09YtzpiRdN95XvMjA5163ZWnsVfD_8SmmY4qsA from commit 6f06c5e8534f7f51c3676469847943e7b79cc8b5
+build: 4892ms
+upload: 11ms

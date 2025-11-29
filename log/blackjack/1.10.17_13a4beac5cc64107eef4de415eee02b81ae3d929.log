@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/blackjack/repo'...
+HEAD is now at 13a4bea Create LICENSE
+download: 1291ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 285ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ZoQWjPQkx6F28BjeuV0fBs3UAV__Cj90OGcKaY8B4uc from commit 13a4beac5cc64107eef4de415eee02b81ae3d929
+build: 409ms
+upload: 6ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/do-not-kick/repo'...
+HEAD is now at fa4e868 Update build.gradle
+download: 1993ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 337ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ilIoBN-1G_jR-k_3Gi8_5BWpKSOwE8_JeAuaxLrL8oI from commit fa4e8683d8714b4440022d8020d8aedb7d2c8e06
+build: 492ms
+upload: 7ms

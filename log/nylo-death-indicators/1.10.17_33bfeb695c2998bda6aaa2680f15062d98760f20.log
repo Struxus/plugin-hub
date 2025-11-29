@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/nylo-death-indicators/repo'...
+HEAD is now at 33bfeb6 Add Shadow and Corrupted Weapons
+download: 1762ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 11s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash wQMrFwo9ENZMzNBGy8refs1QGSmYpC0kzPi43pj6C4U from commit 33bfeb695c2998bda6aaa2680f15062d98760f20
+build: 11611ms
+upload: 9ms

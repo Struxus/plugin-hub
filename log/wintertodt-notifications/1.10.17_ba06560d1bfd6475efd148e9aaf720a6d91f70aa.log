@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/wintertodt-notifications/repo'...
+HEAD is now at ba06560 Version two based on the original Wintertodt plugin; Added icon; Updated readme.
+download: 1668ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/wintertodt-notifications/repo/src/main/java/eu/jodelahithit/WintertodtNotificationsPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+avoid client.getVar, prefer client.getVarbitValue
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash C9__j6QG6JOMcsrTZ_W65egpUnp7cbmswtsXE3mo-0w from commit ba06560d1bfd6475efd148e9aaf720a6d91f70aa
+build: 2600ms
+upload: 9ms

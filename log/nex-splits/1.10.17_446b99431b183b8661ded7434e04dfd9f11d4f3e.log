@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/nex-splits/repo'...
+HEAD is now at 446b994 low priority on dimmer
+download: 1739ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 899ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash BHQ30dZofTncmjQiNTuZizPcKjO_PTyfPCEu_pibEiA from commit 446b99431b183b8661ded7434e04dfd9f11d4f3e
+build: 1217ms
+upload: 10ms

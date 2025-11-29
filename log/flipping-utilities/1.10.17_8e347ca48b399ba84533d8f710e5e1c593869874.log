@@ -1,0 +1,30 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/flipping-utilities/repo'...
+HEAD is now at 8e347ca removing usages of deprecated api
+download: 2402ms
+
+> Configure project :
+Deprecated: accessing repo.runelite.net without tls
+> Task :compileJava
+/tmp/pluginhub-package8259605764930081814/flipping-utilities/repo/src/main/java/com/flippingutilities/model/OfferEvent.java:51: warning: Not generating hashCode: One of equals or hashCode exists. You should either write both of these or none of these (in the latter case, lombok generates them).
+@Data
+^
+/tmp/pluginhub-package8259605764930081814/flipping-utilities/repo/src/main/java/com/flippingutilities/model/FlippingItem.java:86: warning: Not generating setValidFlippingPanelItem(): A method with that name already exists
+	private Boolean validFlippingPanelItem;
+	                ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+2 warnings
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash NhRVOriqY7nq7xucA33Xove-4qnG9UeBKnvD9p78DTQ from commit 8e347ca48b399ba84533d8f710e5e1c593869874
+build: 2209ms
+upload: 65ms

@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/inventory-notifier/repo'...
+HEAD is now at deaece8 Update runelite-plugin.properties
+download: 1345ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/inventory-notifier/repo/src/main/java/com/dandylyon/inventorynotifier/InventoryNotifierOverlay.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 8s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 869u0yhp8HrU7TijSWLTiw1PvrCcbDtFpHnQ5ToLvg8 from commit deaece871b6b767424702149c3671b2ffd48b781
+build: 9142ms
+upload: 10ms

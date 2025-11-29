@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/data-export/repo'...
+HEAD is now at 12ade86 Merge pull request #4 from ConradicalMel/local
+download: 1379ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/data-export/repo/src/main/java/com/dataexport/DataExportPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 428ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+warning: unused props in runelite-plugin.properties: [support]
+Missing LICENSE file. This will become fatal in the future
+built jar with hash xPPwJJGws96stuKlcZBfzOpyew3vKs86owkkIHzVzZc from commit 12ade86439c5aebf2064216aea7406982b406010
+build: 591ms
+upload: 7ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tempoross/repo'...
+HEAD is now at 0abbc80 Update tempoross to version 1.6
+download: 1843ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 441ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash Jlejrlzkbb5G3kn24PJTD8_Lm_TyeUI2Bdi-RC64DK0 from commit 0abbc80b42e2f7beb47b1bd03b457abcb7535f0c
+build: 698ms
+upload: 8ms

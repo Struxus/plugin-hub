@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/death-counter/repo'...
+HEAD is now at 28b79f7 Add License
+download: 1307ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 329ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash JhofG9PsCpeGgE-LmcNq1XUcqE39dKKe0C_bKQfs8z0 from commit 28b79f790aa89bf3478f16479222059061479c80
+build: 483ms
+upload: 8ms

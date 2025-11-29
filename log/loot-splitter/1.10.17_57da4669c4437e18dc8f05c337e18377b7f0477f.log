@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/loot-splitter/repo'...
+HEAD is now at 57da466 Fixed Quantity Split & Renamed Test Class
+download: 1470ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash vFLkhUkC2b7y65wpFXVmVWt7Ggf8MY3f_2BLBXe3stk from commit 57da4669c4437e18dc8f05c337e18377b7f0477f
+build: 3506ms
+upload: 8ms

@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/motherlode-profit-tracker/repo'...
+HEAD is now at d9bd31c Update LICENSE
+download: 1297ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 391ms
+3 actionable tasks: 3 executed
+built jar with hash D-dTsmOhLTLVud1xDyq4AdlHfJEYkstlgUuJ83j66sQ from commit d9bd31c33d55ddfbd8329ba0c729dc7e62d0dc6c
+build: 628ms
+upload: 7ms

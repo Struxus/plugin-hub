@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/worn-equip-viewer/repo'...
+HEAD is now at 96ed942 Rename LICENSE.txt to LICENSE
+download: 1307ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 299ms
+3 actionable tasks: 3 executed
+built jar with hash T4EFn87L8WHWCKFXRZtiRSRXXQw15lFnRxivveYiZ30 from commit 96ed9426b29a33ea73f2c05494d73d5a767904ed
+build: 580ms
+upload: 8ms

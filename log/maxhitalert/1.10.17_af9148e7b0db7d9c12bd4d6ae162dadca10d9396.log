@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/maxhitalert/repo'...
+HEAD is now at af9148e added ClientThread.invokeLater onFailure
+download: 2588ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash uSbvKXqFz_F__GljgprzUoci8iFQ2UYLiHAcXG7IBpg from commit af9148e7b0db7d9c12bd4d6ae162dadca10d9396
+build: 4549ms
+upload: 11ms

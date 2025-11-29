@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/duke-barrel-swap/repo'...
+HEAD is now at c8a888e add missing mushroom ID
+download: 1772ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 282ms
+3 actionable tasks: 3 executed
+built jar with hash SjGZAqCEuCJpFLFKx8xQog0TXXdZZnHidOBytfdE3FE from commit c8a888edc9885f8d07e78777b6632ab1d8384932
+build: 438ms
+upload: 7ms

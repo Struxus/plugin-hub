@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/stronghold-of-security/repo'...
+HEAD is now at ffb52e7 Update size
+download: 1283ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/stronghold-of-security/repo/src/main/java/com/strongholdofsecurity/StrongholdOfSecurityPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 317ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash _AhTiJ_JmiKtYCX3cwgNHVwLahceCb6S87WthJnhJEE from commit ffb52e71feba8f36e71e73743c3c344bac4f7a4c
+build: 558ms
+upload: 9ms

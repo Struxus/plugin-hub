@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/chinbompa/repo'...
+HEAD is now at 222c244 Merge pull request #50 from asundheim/chincannon
+download: 1771ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/chinbompa/repo/src/main/java/info/sigterm/plugins/chincannon/ChinCannon.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash YIezBVIuiIuPJ9LZh3gIWpTZmT4f9lVSgd366w2vO98 from commit 222c244bec46794da9539202c34b5268ea83da62
+build: 4788ms
+upload: 7ms

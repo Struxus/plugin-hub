@@ -1,0 +1,16 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/discord-recruitment-notifier/repo'...
+HEAD is now at 2f9304b fixed exception that broke webhook posting
+download: 1435ms
+> Task :generateLombokConfig
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 8s
+5 actionable tasks: 5 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash qAoSMXuk1PUmaYO95EhNeSnZcovS2FHRLfrZUj912Y4 from commit 2f9304bf3408f5d256b87702c6da418661bac05f
+build: 8413ms
+upload: 12ms

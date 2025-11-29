@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/infinite-money-bag-tracker/repo'...
+HEAD is now at 5575b34 remove 'random' from plugin definition
+download: 1300ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 591ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash nsHTXbYh8NZS_88afvJgV8vWqwYY21B4W2dJnsvzGK0 from commit 5575b34dd615664f83a73c832a2bbf010bb7f29f
+build: 787ms
+upload: 9ms

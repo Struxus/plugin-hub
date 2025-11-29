@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/inferno-wave-splits/repo'...
+HEAD is now at 5e02653 Initial plugin release
+download: 1278ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 518ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash lA7oHntDnZzpdNguPKJmGE2y4m0v5zmlCOxCXZ9ti70 from commit 5e0265350ff0d7420440965cf0b666f2cf4ebcf5
+build: 692ms
+upload: 8ms

@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/calculator-pro/repo'...
+HEAD is now at b8027f2 Update icons reading to use ImageUtil
+download: 1748ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+4 actionable tasks: 4 executed
+built jar with hash 7M9AzMzU1qFT3lHMemtjakqHVbU4GFnIDtnN2p6yfoA from commit b8027f2207e3bed28856228eb346d11836da0a92
+build: 2940ms
+upload: 53ms

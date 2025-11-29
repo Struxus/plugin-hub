@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/attack-sound-notifications/repo'...
+HEAD is now at 7bf057d Various changes
+download: 1387ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 532ms
+4 actionable tasks: 4 executed
+built jar with hash TH0CcSQd6QNdUbyEP4Grgl1UuAvzncOdU6FFiAeVKMQ from commit 7bf057d326cbcfa7b40ba6d8bf9de8a1b159afaa
+build: 675ms
+upload: 9ms

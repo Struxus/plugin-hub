@@ -1,0 +1,22 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/roof-toggle/repo'...
+HEAD is now at daf5a7f Update getVar and setVar to getVarcStrValue and setVarcStrValue
+download: 1355ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/roof-toggle/repo/src/main/java/degenereaper/rooftoggle/RoofTogglePlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 321ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+avoid client.getVar, prefer client.getVarbitValue
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash t8g7jc3lQWn5HiJB3ovqLi0XdubeknGIAXf2s-32ewI from commit daf5a7ff79a8df49471e264460c0d9779bd9a608
+build: 526ms
+upload: 8ms

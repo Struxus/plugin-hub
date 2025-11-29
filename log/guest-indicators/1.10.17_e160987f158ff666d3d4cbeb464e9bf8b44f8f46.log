@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/guest-indicators/repo'...
+HEAD is now at e160987 Merge branch 'guest-indicators'
+download: 1699ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/guest-indicators/repo/src/main/java/com/guestindicators/GuestIndicatorsPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash VA6haHEd9C6u1tK5gZ-rQNkWC2w3RcpC-wzLDofkWw0 from commit e160987f158ff666d3d4cbeb464e9bf8b44f8f46
+build: 3294ms
+upload: 7ms

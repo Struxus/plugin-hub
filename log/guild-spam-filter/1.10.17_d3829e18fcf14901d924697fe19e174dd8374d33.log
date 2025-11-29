@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/guild-spam-filter/repo'...
+HEAD is now at d3829e1 Update custom collection log data string
+download: 1321ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash LUCJ7LOHuhHlaUfVBCxapkiGc3NlsNAZW41xVznbUSo from commit d3829e18fcf14901d924697fe19e174dd8374d33
+build: 6355ms
+upload: 6ms

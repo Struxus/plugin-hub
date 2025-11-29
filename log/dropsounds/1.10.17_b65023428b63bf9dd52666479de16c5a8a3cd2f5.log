@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/dropsounds/repo'...
+HEAD is now at b650234 Changed clan/group chat into system valuable drop
+download: 1826ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash JXY1vjbsT-qP6KTzgGUD2MYlgZhGxi3b5nU4-asX_-w from commit b65023428b63bf9dd52666479de16c5a8a3cd2f5
+build: 3842ms
+upload: 11ms

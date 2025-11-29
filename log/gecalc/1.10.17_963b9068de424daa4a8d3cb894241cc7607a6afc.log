@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/gecalc/repo'...
+HEAD is now at 963b906 Updated to fix issue #2
+download: 1438ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 19s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 3op58hT_hgg0Uv9IHUMFl1_4HyU6d7WWr1DL0qmYPQw from commit 963b9068de424daa4a8d3cb894241cc7607a6afc
+build: 20109ms
+upload: 9ms

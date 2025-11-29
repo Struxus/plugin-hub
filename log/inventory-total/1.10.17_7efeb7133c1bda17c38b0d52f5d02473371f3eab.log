@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/inventory-total/repo'...
+HEAD is now at 7efeb71 fix tooltip bottom padding
+download: 2796ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/inventory-total/repo/src/main/java/com/ericversteeg/InventoryTotalOverlay.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash h5Xxa5-16tt6VF6DAlyPqPBz3XnxEydbuGkhOnnNUwg from commit 7efeb7133c1bda17c38b0d52f5d02473371f3eab
+build: 5765ms
+upload: 8ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/nyloer/repo'...
+HEAD is now at dca18af added custom font colors and hotkey to make color darker for all present npcs
+download: 1717ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash NiRUEXEYRmkkKG7ASYsUxReYs_Yt1w6vFVtPysUcO-E from commit dca18af1a9fb738094c7bd6affb0380cf7ef03f3
+build: 3286ms
+upload: 7ms

@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/rseye-connector/repo'...
+HEAD is now at 49a73a8 Merge branch 'master' of https://github.com/osrseye/rseye-plugin
+download: 1459ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/rseye-connector/repo/src/main/java/com/rseye/ConnectorPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 3XRKisJUAacKx9Xn-jAq-jXTXRkm_VWmYl8j5pJtjB8 from commit 49a73a8dc83130d2fc57eeb36b35549f193a4423
+build: 2539ms
+upload: 8ms

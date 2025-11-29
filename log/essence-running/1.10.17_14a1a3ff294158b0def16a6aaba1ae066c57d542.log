@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/essence-running/repo'...
+HEAD is now at 14a1a3f Added Prevent Trade-Cancelling and Changed all Shift-Click Requirements to Left-Click
+download: 1351ms
+
+> Configure project :
+Deprecated: accessing repo.runelite.net without tls
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 794ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash JrIRhnFK-jIsJ6EaBOboyjTpOGaWgqWal0DQMjH2NoM from commit 14a1a3ff294158b0def16a6aaba1ae066c57d542
+build: 966ms
+upload: 8ms

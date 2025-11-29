@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/native-mac-notifications/repo'...
+HEAD is now at d25e622 Allow plugin to handle turning on and off tray notifications
+download: 1337ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/native-mac-notifications/repo/src/main/java/com/NativeMacNotifications/macJna/Foundation.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 11s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 5yUPSr_DPJiGWt2S_uvb0niNQP7gY8ERGXs58Ds8Kwk from commit d25e6225f76aadda36ee6d8493c97d8069edec8e
+build: 11820ms
+upload: 7ms

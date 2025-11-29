@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/challenge-mode-indicator/repo'...
+HEAD is now at a9caed3 Create LICENSE
+download: 1323ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 316ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash M25SNFTJGbtv8QupQJaTZj11e_qC09yqlossyPELG8o from commit a9caed3f4b9e3fb005375d9bb37aeb70e53a1d79
+build: 445ms
+upload: 7ms

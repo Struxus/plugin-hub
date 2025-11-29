@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/ntfyer/repo'...
+HEAD is now at eda892b Create LICENSE
+download: 1377ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 306ms
+3 actionable tasks: 3 executed
+built jar with hash CN-xzuIBoQ7h9We3V7NxRcO42tMwaTkWMWAVV2_v358 from commit eda892b9f12370d7bdb9588c7514e1c9718751a7
+build: 506ms
+upload: 7ms

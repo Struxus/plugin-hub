@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/clear-unsent-messages/repo'...
+HEAD is now at fe2dc6f Do less on client thread, add benchmark for work done on client thread
+download: 1296ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 340ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash qrReRPIL7yTf6K6qs7GSwXQnJsz7xAkVzNRCLT2PZHQ from commit fe2dc6fdc3d2caa547f2ca13584c98e6ef165109
+build: 473ms
+upload: 7ms

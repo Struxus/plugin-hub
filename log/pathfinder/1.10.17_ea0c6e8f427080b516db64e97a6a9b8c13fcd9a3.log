@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/pathfinder/repo'...
+HEAD is now at ea0c6e8 Fix PluginTest file name
+download: 1375ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 296ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash zJizcFZypLPMJRQ63KypB86ydht5p7VlVqsYfTlV9Lo from commit ea0c6e8f427080b516db64e97a6a9b8c13fcd9a3
+build: 488ms
+upload: 7ms

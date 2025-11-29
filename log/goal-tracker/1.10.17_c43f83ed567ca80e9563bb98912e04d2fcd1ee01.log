@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/goal-tracker/repo'...
+HEAD is now at c43f83e add license
+download: 1721ms
+
+> Task :compileJava
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash xNQDuX4HE7HZ-AQJEZZoC-MR4FK_h5BTruV_lwUeYpo from commit c43f83ed567ca80e9563bb98912e04d2fcd1ee01
+build: 2269ms
+upload: 8ms

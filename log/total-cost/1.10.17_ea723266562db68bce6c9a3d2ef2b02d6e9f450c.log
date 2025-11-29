@@ -1,0 +1,22 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/total-cost/repo'...
+HEAD is now at ea72326 Update README.md
+download: 1322ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/total-cost/repo/src/main/java/com/totalcost/TotalCostPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 312ms
+3 actionable tasks: 3 executed
+icon.png is too high-resolution. It should be 48x72 px
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash RETlhUnAc11bkp7kt5eHLica2nDmTDLVO0VrYjS3HTs from commit ea723266562db68bce6c9a3d2ef2b02d6e9f450c
+build: 555ms
+upload: 8ms

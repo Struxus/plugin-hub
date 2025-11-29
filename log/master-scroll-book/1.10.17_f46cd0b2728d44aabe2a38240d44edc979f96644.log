@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/master-scroll-book/repo'...
+HEAD is now at f46cd0b 1.2
+download: 1880ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 326ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash B4lK3V89EFX6dcu4jEP7vXufGjgwQ5BI-kOgTBWMi_I from commit f46cd0b2728d44aabe2a38240d44edc979f96644
+build: 535ms
+upload: 8ms

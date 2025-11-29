@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/dps-calculator/repo'...
+HEAD is now at e09dfd8 project: bump version 2.3.3
+download: 2207ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/dps-calculator/repo/src/main/java/com/duckblade/osrs/dpscalc/plugin/osdata/clientdata/RuneLiteClientDataProvider.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash oXjXGfSUqyqOuiCoaGdzu3nanBvU6XED8Dkmn_QQHfs from commit e09dfd8ff7af4c8cfa83c8e5420a59bc7d1ab7b0
+build: 2356ms
+upload: 26ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/lance-enhance/repo'...
+HEAD is now at a14a73c Use client.getPlayers()
+download: 1674ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash xy34hO60vIo4PWhgK1zkEFsv0c6j92x4UgBgJnlH5iE from commit a14a73c61e9722a9d98139f55e0b60e05faaa5e8
+build: 4600ms
+upload: 9ms

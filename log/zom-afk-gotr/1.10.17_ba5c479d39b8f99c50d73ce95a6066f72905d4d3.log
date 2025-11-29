@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/zom-afk-gotr/repo'...
+HEAD is now at ba5c479 Merge pull request #32 from whiitehead/zom-afk-gotr-1.4
+download: 1727ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ySfFOdoRenq2QOtjXOlgZXl8Oh9avkSdqgVpybYqe_A from commit ba5c479d39b8f99c50d73ce95a6066f72905d4d3
+build: 3226ms
+upload: 6ms

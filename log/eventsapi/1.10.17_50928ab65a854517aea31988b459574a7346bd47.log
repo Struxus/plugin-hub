@@ -1,0 +1,25 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/eventsapi/repo'...
+HEAD is now at 50928ab Merge pull request #2 from morgan-vanv/refactor_periodic_ingestion
+download: 1656ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 447ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+Use ComponentID or InterfaceID instead
+avoid client.getVar, prefer client.getVarbitValue
+Do not create fresh OkHttpClients - always @Inject the client's OkHttpClient
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash s9y2z7gcxJEpLkGS-6tnzDGk1IcrUQTyuk4MxcG5RBA from commit 50928ab65a854517aea31988b459574a7346bd47
+build: 616ms
+upload: 10ms

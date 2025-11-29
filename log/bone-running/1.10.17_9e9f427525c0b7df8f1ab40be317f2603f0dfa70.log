@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/bone-running/repo'...
+HEAD is now at 9e9f427 Added null checks to fix plugin startup
+download: 1750ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/bone-running/repo/src/main/java/com/github/elrol/run4lessplugin/Run4LessPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 425ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 4rPK5RTguLxIozwRhnpQPPhIpFFs2YjCPROBa2A3RvM from commit 9e9f427525c0b7df8f1ab40be317f2603f0dfa70
+build: 601ms
+upload: 7ms

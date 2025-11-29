@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/world-finder/repo'...
+HEAD is now at e72f953 Add plugin icon Add ability to filter specific skill total/Target/High risk worlds Add ability to filter by max ping Quick Hop will no longer hop to filtered worlds
+download: 1397ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 664ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash lPVTodv4iVsAokVGGMC-U7hDu72HnTUFldwVHKD5uOo from commit e72f95332c948dc8494ac3a9942453cacdbe1332
+build: 951ms
+upload: 10ms

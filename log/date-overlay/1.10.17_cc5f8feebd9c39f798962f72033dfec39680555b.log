@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/date-overlay/repo'...
+HEAD is now at cc5f8fe Update DateOverlayPlugin.java
+download: 1327ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 7s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ZR-60OtTwYEhrdNiJ6Ym-Wbh6gdWTY84_Pg6mbXxmeI from commit cc5f8feebd9c39f798962f72033dfec39680555b
+build: 7902ms
+upload: 6ms

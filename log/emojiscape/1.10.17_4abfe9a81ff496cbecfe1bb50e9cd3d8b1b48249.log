@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/emojiscape/repo'...
+HEAD is now at 4abfe9a Gradle 7 compatibility
+download: 1435ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/emojiscape/repo/src/main/java/com/emojiscape/emojiscapePlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 348ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+ChatMessageManager.update is a no-op
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash SYVEzxopkyAgsABMoqHupaffWv2ISMcQNiU6GxJjnxE from commit 4abfe9a81ff496cbecfe1bb50e9cd3d8b1b48249
+build: 525ms
+upload: 58ms

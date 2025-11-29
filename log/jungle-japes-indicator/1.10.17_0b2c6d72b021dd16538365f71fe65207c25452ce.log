@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/jungle-japes-indicator/repo'...
+HEAD is now at 0b2c6d7 Implemented 4-tick delay between sound effects.
+download: 1581ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/jungle-japes-indicator/repo/src/main/java/com/code/JungleJapesPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash A_9VcOfnHGIZ0UZXSV6naA1oiqsB7SMQpifIJQ07gCw from commit 0b2c6d72b021dd16538365f71fe65207c25452ce
+build: 4610ms
+upload: 9ms

@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/clan-member-list-sort/repo'...
+HEAD is now at cb83a0e Added opListener widget to sorting to fix right click functionality.
+download: 1765ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/clan-member-list-sort/repo/src/main/java/eu/jodelahithit/clanmemberlistsort/ClanMemberListSortPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 282ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash mFeOmi8s3dR4ZauqEfWyBwBosczs7JXFlyhHmkNb8bQ from commit cb83a0e5ffc3c4808e5f5038f1c09694c02d5259
+build: 432ms
+upload: 69ms

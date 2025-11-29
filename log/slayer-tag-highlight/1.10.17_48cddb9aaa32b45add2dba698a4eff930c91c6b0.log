@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/slayer-tag-highlight/repo'...
+HEAD is now at 48cddb9 Merge remote-tracking branch 'origin/slayer-tag-highlight' into slayer-tag-highlight
+download: 1721ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 320ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash hr88oA_NoB_D4CfEJEPQA2mNhcIilsX7dP8_g24rRLE from commit 48cddb9aaa32b45add2dba698a4eff930c91c6b0
+build: 553ms
+upload: 7ms

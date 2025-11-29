@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/animatedicons/repo'...
+HEAD is now at 021994b Update fire cape icon to fix alignment
+download: 1351ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/animatedicons/repo/src/main/java/com/animatedicons/AnimatedIconsOverlay.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash RV0QQhst3Hxg_T0miYBR5IDQpt0D-slkiwf60UTd5yM from commit 021994bf765a3c287ea8b28519e3c2695d4fd93d
+build: 5151ms
+upload: 7ms

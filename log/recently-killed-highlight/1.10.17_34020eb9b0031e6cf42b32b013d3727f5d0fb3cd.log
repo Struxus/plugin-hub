@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/recently-killed-highlight/repo'...
+HEAD is now at 34020eb add ToDo mode, default on, controls de-highlight on aggro
+download: 1502ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash h2wCtdsMwKNm_f-DxgjeVH9oheXFCcKAlE4GuWXVtJ8 from commit 34020eb9b0031e6cf42b32b013d3727f5d0fb3cd
+build: 1885ms
+upload: 9ms

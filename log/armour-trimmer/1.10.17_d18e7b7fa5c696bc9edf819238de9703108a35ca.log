@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/armour-trimmer/repo'...
+HEAD is now at d18e7b7 update readme and plugin description
+download: 1627ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash fh94pXznW1zVDMAc57HHO8AJQssBpvjlo5XYigegy8Y from commit d18e7b7fa5c696bc9edf819238de9703108a35ca
+build: 3405ms
+upload: 20ms

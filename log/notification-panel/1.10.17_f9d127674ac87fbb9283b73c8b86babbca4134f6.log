@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/notification-panel/repo'...
+HEAD is now at f9d1276 chore: bump versions
+download: 1745ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/notification-panel/repo/src/main/java/com/notificationpanel/Formatting/PartialFormat.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 406ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash lIjNfbRTXL9wl9tsOD8qd5lh6Pwq5NmAJ6PVQSX8drI from commit f9d127674ac87fbb9283b73c8b86babbca4134f6
+build: 632ms
+upload: 7ms

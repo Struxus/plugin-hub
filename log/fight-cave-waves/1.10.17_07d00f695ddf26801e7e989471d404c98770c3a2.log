@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/fight-cave-waves/repo'...
+HEAD is now at 07d00f6 Bump version to 1.2.1
+download: 1345ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 647ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash msCZvJVnIWEHm4Sx0BPTercDjj_19T_VUJ9eX-2u1pw from commit 07d00f695ddf26801e7e989471d404c98770c3a2
+build: 831ms
+upload: 9ms

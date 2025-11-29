@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/cool-2h/repo'...
+HEAD is now at 69258f3 Bump version to 1.0.1 for wrong runelite-plugin.properties
+download: 1389ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 338ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash cEANbMdgt_5AFHEAoj25gausHnHGNL9Po73OtorXrBI from commit 69258f39f2f422ba487f66f1f3366a8fc9c5d02d
+build: 478ms
+upload: 8ms

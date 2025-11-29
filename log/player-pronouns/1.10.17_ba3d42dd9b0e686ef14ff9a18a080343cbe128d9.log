@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/player-pronouns/repo'...
+HEAD is now at ba3d42d Standarize -> removetags
+download: 1788ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash QAIEmfDfCCGqZhq7v0-aqHc6vyU69d2h8rzmXpkVZnw from commit ba3d42dd9b0e686ef14ff9a18a080343cbe128d9
+build: 6963ms
+upload: 8ms

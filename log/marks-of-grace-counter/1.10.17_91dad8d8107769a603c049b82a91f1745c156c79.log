@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/marks-of-grace-counter/repo'...
+HEAD is now at 91dad8d Update version string to 1.1.2
+download: 1316ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash r-nfeWDQ3GkgMnlrxTZoU__HvuxQwRzhQ2iOYKbMfAw from commit 91dad8d8107769a603c049b82a91f1745c156c79
+build: 3921ms
+upload: 9ms

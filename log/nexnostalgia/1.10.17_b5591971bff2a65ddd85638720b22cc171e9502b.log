@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/nexnostalgia/repo'...
+HEAD is now at b559197 Lower the minimum possible volume gain
+download: 2152ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash dPmIkpe5STvM8S3URZFL0ZhmvP833EvSI39mdcnsITk from commit b5591971bff2a65ddd85638720b22cc171e9502b
+build: 4625ms
+upload: 19ms

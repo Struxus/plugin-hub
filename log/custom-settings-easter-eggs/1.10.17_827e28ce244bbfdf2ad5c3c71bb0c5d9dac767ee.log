@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/custom-settings-easter-eggs/repo'...
+HEAD is now at 827e28c Fix broken plugin (widget child ID 17 -> 18)
+download: 1397ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/custom-settings-easter-eggs/repo/src/main/java/com/settingseastereggs/CustomSettingsEasterEggsPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 297ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash Tg5_NaWvPuXpx8BdBCs5IYfMIstmI60m0wSRPZIUAxg from commit 827e28ce244bbfdf2ad5c3c71bb0c5d9dac767ee
+build: 438ms
+upload: 8ms

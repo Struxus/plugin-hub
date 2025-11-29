@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/brewing/repo'...
+HEAD is now at f531683 Bump Version to 3.1
+download: 1309ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash r9jAvSW1opd5_OCME0psmcBmSsyqh857Bz9HiqFRJVI from commit f5316834d8ba04d86cdf8d826d83254c5d4a083d
+build: 2771ms
+upload: 8ms

@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/max-hit-calculator/repo'...
+HEAD is now at f3b48a2 Fix for Mystic Smoke Staff bonus
+download: 1710ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 477ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 0MojtWOHt9TreX7FY7H7DxdiXK5mLrrLIostwJLuIyg from commit f3b48a2dff9039a0d5d7659d45a84ff774a307df
+build: 702ms
+upload: 9ms

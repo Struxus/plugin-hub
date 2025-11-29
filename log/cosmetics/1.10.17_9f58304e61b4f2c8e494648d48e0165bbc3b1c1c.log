@@ -1,0 +1,24 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/cosmetics/repo'...
+HEAD is now at 9f58304 Create LICENSE
+download: 1406ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/cosmetics/repo/src/main/java/com/cosmetics/CosmeticsPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+avoid client.getVar, prefer client.getVarbitValue
+Do not create fresh OkHttpClients - always @Inject the client's OkHttpClient
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash i0EEIgoQN8HPVYBKhZUKcK-tZoqdCtlzvAOY6odvG0c from commit 9f58304e61b4f2c8e494648d48e0165bbc3b1c1c
+build: 3147ms
+upload: 7ms

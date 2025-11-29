@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/npc-collection-log/repo'...
+HEAD is now at 5e4c09a Items that exist in multiple collection log tabs were duplicating.
+download: 1360ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/npc-collection-log/repo/src/main/java/com/collectionlogdisplay/wiki/WikiScraper.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 533ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash wnvP_Izc9ykopNqB2LTDj1MeaV4aBV95Cem4qSZkA6Y from commit 5e4c09a0884857333f92c2aa84840fd11fb16c53
+build: 843ms
+upload: 10ms

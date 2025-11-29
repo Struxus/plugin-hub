@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/droptracker/repo'...
+HEAD is now at e9582d6 Fixed double-sending drops & modified logic behind when they should be or shouldn't be sent.
+download: 1714ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/droptracker/repo/src/main/java/com/joelhalen/droptracker/ui/MembersComboBox.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 970ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash vBO3ZLhjOQPmgvyGHEy2pdln1NNMF4ZnPwqDlm1dLsg from commit e9582d61ca7dd4c8c8b675278eec94fff3852035
+build: 1166ms
+upload: 8ms

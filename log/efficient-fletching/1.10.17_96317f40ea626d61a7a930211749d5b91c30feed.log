@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/efficient-fletching/repo'...
+HEAD is now at 96317f4 removed weird import
+download: 1360ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash U7srDW9yPcCS1XXeM2TTrKR2uSMZiymzY0ibCKRS5kI from commit 96317f40ea626d61a7a930211749d5b91c30feed
+build: 5442ms
+upload: 9ms

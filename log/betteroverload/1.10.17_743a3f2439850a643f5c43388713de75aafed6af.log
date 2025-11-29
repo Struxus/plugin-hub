@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/betteroverload/repo'...
+HEAD is now at 743a3f2 Merge pull request #3 from osrscommits/menaphite-remedy-timer
+download: 1402ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 619ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash TNNbGupSBVAVZ6upoxn1P5FcobhptpluOP4Wbx5u-_Y from commit 743a3f2439850a643f5c43388713de75aafed6af
+build: 761ms
+upload: 8ms

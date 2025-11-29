@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/preemptive-strike/repo'...
+HEAD is now at 5298f60 Merge remote-tracking branch 'origin/master'
+download: 1395ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 269ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash xuIUWssicch-19z5xmMajiaU2fNyiYkKXKnxK0eHwB4 from commit 5298f60893cce88799d34f94e498e672f4e1af19
+build: 480ms
+upload: 7ms

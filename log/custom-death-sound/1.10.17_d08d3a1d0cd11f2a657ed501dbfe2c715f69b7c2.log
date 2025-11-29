@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/custom-death-sound/repo'...
+HEAD is now at d08d3a1 Fix sound playing multiple times
+download: 1302ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash KeRSIsmDKlzHDdJxn7g1PKgMaaYf_FCTagKrpTMSaiI from commit d08d3a1d0cd11f2a657ed501dbfe2c715f69b7c2
+build: 3885ms
+upload: 7ms

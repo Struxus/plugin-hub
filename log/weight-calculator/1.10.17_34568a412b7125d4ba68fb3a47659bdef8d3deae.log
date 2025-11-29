@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/weight-calculator/repo'...
+HEAD is now at 34568a4 Merge pull request #8 from andmcadams/v1.2.1
+download: 1684ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 6IMVRam02GUiyqONZQ-RE_WYNWMGkomWY8et5QRVshg from commit 34568a412b7125d4ba68fb3a47659bdef8d3deae
+build: 3672ms
+upload: 6ms

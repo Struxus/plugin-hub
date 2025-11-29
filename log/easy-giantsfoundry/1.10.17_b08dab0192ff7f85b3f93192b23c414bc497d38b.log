@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/easy-giantsfoundry/repo'...
+HEAD is now at b08dab0 Merge pull request #27 from Toofifty/reputation-fix
+download: 1393ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 440ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash kx-uZdTYenWfGjUyU-DAh7CMcROTzTWwL4b2F4AKLOk from commit b08dab0192ff7f85b3f93192b23c414bc497d38b
+build: 610ms
+upload: 8ms

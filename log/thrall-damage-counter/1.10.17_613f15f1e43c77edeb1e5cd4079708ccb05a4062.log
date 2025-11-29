@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/thrall-damage-counter/repo'...
+HEAD is now at 613f15f Create LICENSE
+download: 1395ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 366ms
+3 actionable tasks: 3 executed
+built jar with hash veZtIAUuQNIbAOYrStHkOH2VfzWfnnsVEYeL23fF98A from commit 613f15f1e43c77edeb1e5cd4079708ccb05a4062
+build: 649ms
+upload: 7ms

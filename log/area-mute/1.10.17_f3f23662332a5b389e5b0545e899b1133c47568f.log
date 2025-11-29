@@ -1,0 +1,20 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/area-mute/repo'...
+HEAD is now at f3f2366 Update README.md
+download: 1961ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+built jar with hash YpahXc2qusm4zJgwmOx3bu1G7EMVhuCpt1hnkp60Nss from commit f3f23662332a5b389e5b0545e899b1133c47568f
+build: 2457ms
+upload: 8ms

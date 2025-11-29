@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tog-indicator/repo'...
+HEAD is now at 5b77773 Add support url
+download: 1877ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/tog-indicator/repo/src/main/java/com/duckblade/runelite/togindicator/TOGIndicatorOverlay.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 324ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash -uzabUBHWAW1WDne9NHyJH2nGn8TDDtTlQx3064K1Rc from commit 5b77773aacc2066cd59d4e3a86802799dcd5c5f5
+build: 666ms
+upload: 9ms

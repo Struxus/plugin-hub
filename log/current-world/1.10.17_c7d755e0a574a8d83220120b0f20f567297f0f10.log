@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/current-world/repo'...
+HEAD is now at c7d755e Update to v1.2
+download: 1645ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 275ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash qRPTrJ5VLiSqiE5AUHsjix6LnNKaR1WgmdiQr7rgYqk from commit c7d755e0a574a8d83220120b0f20f567297f0f10
+build: 421ms
+upload: 9ms

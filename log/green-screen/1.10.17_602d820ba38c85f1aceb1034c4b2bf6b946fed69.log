@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/green-screen/repo'...
+HEAD is now at 602d820 fix for new api
+download: 1850ms
+
+> Configure project :
+Deprecated: accessing repo.runelite.net without tls
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/green-screen/repo/src/main/java/com/trevor/greenscreen/GreenScreenOverlay.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash OdRTomEb558R84mZCq1KDjOz11jxF8gBzHA6vj94cwg from commit 602d820ba38c85f1aceb1034c4b2bf6b946fed69
+build: 4119ms
+upload: 57ms

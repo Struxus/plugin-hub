@@ -1,0 +1,16 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/nature-rune-chest/repo'...
+HEAD is now at def64f2 fixed path
+download: 1264ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 295ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+Missing LICENSE file. This will become fatal in the future
+built jar with hash h1jYOcp-5Vszscmn2ztltZ8Z4fCS_WlWwjR-TtUf5qM from commit def64f23f2252b5168870d5c9005bf6f314aff0a
+build: 496ms
+upload: 17ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/low-detail-raids/repo'...
+HEAD is now at 3acaf20 Add changelog to README.md
+download: 1775ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 305ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash M0VmJQCnA1oKFUu0GImZQngKWbgY9Z_2Zc9u7bVPn7s from commit 3acaf2068a318cad2c2ca200236a0d3c8c08e9c1
+build: 499ms
+upload: 7ms

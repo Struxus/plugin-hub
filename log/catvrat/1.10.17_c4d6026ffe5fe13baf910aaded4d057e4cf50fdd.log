@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/catvrat/repo'...
+HEAD is now at c4d6026 Create LICENSE
+download: 1464ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash FpuN6V37BjFyCwT740K_j0trM_cuUEwFfWjBdcOWbe8 from commit c4d6026ffe5fe13baf910aaded4d057e4cf50fdd
+build: 2276ms
+upload: 21ms

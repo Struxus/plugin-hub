@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/gimptracker/repo'...
+HEAD is now at c09b7fc Merge pull request #14 from Rachnus/dev
+download: 1897ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/gimptracker/repo/src/main/java/com/gimptracker/GimpTrackerPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 507ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+avoid client.getVar, prefer client.getVarbitValue
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 3wGxO1X6z3wes_EAgBUN2jxxS99aCd5d5Y0ISMiqAqM from commit c09b7fc47985a3ffcb2ca7d08f2c7023461a1579
+build: 746ms
+upload: 8ms

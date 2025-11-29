@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/shayzien-organised-crime/repo'...
+HEAD is now at 4a32487 Updated to version 1.1
+download: 1733ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/shayzien-organised-crime/repo/src/main/java/com/dylange/organisedcrime/OrganisedCrimePlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash i_hVW8cRluXLIMY2jhaGzZDiHNx8KL0K7TFKG-8FeXM from commit 4a32487c31fa77905d518e2649434f9d061105e6
+build: 3710ms
+upload: 16ms

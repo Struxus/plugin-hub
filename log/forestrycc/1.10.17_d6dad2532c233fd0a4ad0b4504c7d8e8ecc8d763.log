@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/forestrycc/repo'...
+HEAD is now at d6dad25 Merge pull request #6 from rangdevelopment/dev
+download: 1794ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 421ms
+3 actionable tasks: 3 executed
+built jar with hash fPqgtpU-i-4GSsFxxVGr4aBzD_D01UUHtXEpnAhkfRA from commit d6dad2532c233fd0a4ad0b4504c7d8e8ecc8d763
+build: 598ms
+upload: 9ms

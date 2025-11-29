@@ -1,0 +1,24 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/ultimate-nmz/repo'...
+HEAD is now at e0bc48d Merge pull request #8 from iant89/indev
+download: 1704ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 694ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+avoid client.getVar, prefer client.getVarbitValue
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash Wa3zzcqL6u6ZOY9GELTAmMI9iwNxMPZ9Tpn6gyTut7o from commit e0bc48dd066a4e8155fef55cec196ead9c4f6e09
+build: 992ms
+upload: 7ms

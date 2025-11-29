@@ -1,0 +1,16 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/xp-drop-extended/repo'...
+HEAD is now at 547881a Updated version number.
+download: 1267ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+icon.png is too high-resolution. It should be 48x72 px
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash pC3ZKV2ylssILJAIP8V6_xcexlV0iLiKUuy7PmZHv0w from commit 547881acb82cf5358b1f303b7da441cd9c17bba1
+build: 4647ms
+upload: 8ms

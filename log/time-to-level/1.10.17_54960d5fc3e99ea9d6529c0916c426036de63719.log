@@ -1,0 +1,22 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/time-to-level/repo'...
+HEAD is now at 54960d5 v1.0.2 release
+download: 1753ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash GK1VqTuvuV0qp6AWsWbUJkffjvtkkJtcQ9ntv-1TBhM from commit 54960d5fc3e99ea9d6529c0916c426036de63719
+build: 6771ms
+upload: 11ms

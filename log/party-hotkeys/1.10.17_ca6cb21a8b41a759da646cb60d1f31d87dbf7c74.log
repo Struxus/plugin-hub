@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/party-hotkeys/repo'...
+HEAD is now at ca6cb21 fix typo of plugin name in properties file
+download: 1625ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash cMALNgp4X56FNPd-Huthos6apFa3atWjuu3GQIFbks8 from commit ca6cb21a8b41a759da646cb60d1f31d87dbf7c74
+build: 5781ms
+upload: 10ms

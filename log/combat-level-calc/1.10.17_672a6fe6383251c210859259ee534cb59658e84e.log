@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/combat-level-calc/repo'...
+HEAD is now at 672a6fe Fixed another image path
+download: 1350ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash z8zWH-8dAqmFwf9qP9DXJ5xdF8_z59lD1wcmC7Euhcg from commit 672a6fe6383251c210859259ee534cb59658e84e
+build: 5397ms
+upload: 62ms

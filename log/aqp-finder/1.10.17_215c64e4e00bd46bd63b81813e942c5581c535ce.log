@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/aqp-finder/repo'...
+HEAD is now at 215c64e Improve caught findByName() exception message
+download: 1397ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/aqp-finder/repo/src/main/java/com/aqpfinder/AqpFinderPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 459ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash zoicz8wYOjXuHUlYmohi4E__1USrQG14KcgHcQv4Ag8 from commit 215c64e4e00bd46bd63b81813e942c5581c535ce
+build: 585ms
+upload: 8ms

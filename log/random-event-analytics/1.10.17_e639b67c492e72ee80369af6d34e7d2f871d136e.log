@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/random-event-analytics/repo'...
+HEAD is now at e639b67 Merge pull request #21 from zmanowar/add-count-check
+download: 1326ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/random-event-analytics/repo/src/main/java/com/randomEventAnalytics/RandomEventAnalyticsPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash mEZzUq2DAYmJOso-GGb74Z35ssT316sPcJF7aQTRp0Y from commit e639b67c492e72ee80369af6d34e7d2f871d136e
+build: 4513ms
+upload: 13ms

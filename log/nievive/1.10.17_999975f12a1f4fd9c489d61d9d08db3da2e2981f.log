@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/nievive/repo'...
+HEAD is now at 999975f More tweaks + "soft-disable" when no tweaks are necessary
+download: 1411ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/nievive/repo/src/main/java/com/nievive/NievivePlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 324ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash eNmgJa-d98N3dhIJQpoqH66WzYOv8pJ1_PsdwdM1IzM from commit 999975f12a1f4fd9c489d61d9d08db3da2e2981f
+build: 552ms
+upload: 7ms

@@ -1,0 +1,22 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/bank-tag-layouts/repo'...
+HEAD is now at f73df36 Fix rune pouch detection for "presets" auto-layout.
+download: 1270ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :createProperties
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 10s
+5 actionable tasks: 5 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash kuKNWYL50y7_oATtIgF0r5d-Dn2gaYiZZg-Xz5lmv64 from commit f73df368aa1afd66b428f1eb3770da11d3c7f923
+build: 11010ms
+upload: 8ms

@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/menuhp/repo'...
+HEAD is now at 5c0a89e Merge pull request #5 from AnkouOSRS/1.1.4
+download: 1346ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/menuhp/repo/src/main/java/com/menuhp/MenuHpPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 289ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash gHVYp2L5e7f6fd0vzAgw5ICkhQ7SzDM5CotvVlY62Hs from commit 5c0a89ed876794728e42a710bfde2b79b67ec4c0
+build: 473ms
+upload: 9ms

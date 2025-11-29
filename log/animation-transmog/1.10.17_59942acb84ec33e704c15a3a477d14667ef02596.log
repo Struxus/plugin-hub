@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/animation-transmog/repo'...
+HEAD is now at 59942ac Fixing GFX settings in Animation Player
+download: 1439ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 5dhvxoy8gnyNSBv6vZ2GYC_5g3sUkoRYKKN_DmpdmWs from commit 59942acb84ec33e704c15a3a477d14667ef02596
+build: 4492ms
+upload: 6ms

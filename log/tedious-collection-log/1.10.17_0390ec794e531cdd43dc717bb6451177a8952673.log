@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tedious-collection-log/repo'...
+HEAD is now at 0390ec7 Volume
+download: 1691ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash qFLxWg2LQ1gbZif9TWMphN5Zxn08175UjSYOBcrkERQ from commit 0390ec794e531cdd43dc717bb6451177a8952673
+build: 3746ms
+upload: 7ms

@@ -1,0 +1,26 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/baplus/repo'...
+HEAD is now at f6c1492 Updated README to reflect new features
+download: 1470ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 491ms
+3 actionable tasks: 3 executed
+icon.png is too high-resolution. It should be 48x72 px
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+Use ComponentID or InterfaceID instead
+avoid client.getVar, prefer client.getVarbitValue
+ChatMessageManager.update is a no-op
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash Xk4spuZK4ZdFgguugV6I6HwTfuEBdw-kKlbvGomCJF0 from commit f6c149278d4d9a8c450b8f71cc36824af474694a
+build: 663ms
+upload: 9ms

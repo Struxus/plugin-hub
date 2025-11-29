@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/f2pwiki/repo'...
+HEAD is now at 283449f comma removed
+download: 1704ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/f2pwiki/repo/src/main/java/com/f2pwiki/f2pwikiPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash murdpncaLy7DiHX4qyR1FHqqqIhh4jqNhCU3ik0aMW8 from commit 283449f09543eb3aebc26d14806b81e63fae896d
+build: 1480ms
+upload: 11ms

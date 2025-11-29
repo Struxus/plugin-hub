@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/translation-plugin/repo'...
+HEAD is now at 7084191 Update runelite-plugin.properties
+download: 1343ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+4 actionable tasks: 4 executed
+built jar with hash f3ug2JpRFQ0hyBIboFxTU1zoQfZN-rzmoTXkippVDCw from commit 7084191592c89454cde1b558c604c7c5283ab92f
+build: 4143ms
+upload: 7ms

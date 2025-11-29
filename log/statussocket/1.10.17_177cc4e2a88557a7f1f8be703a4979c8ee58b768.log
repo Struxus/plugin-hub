@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/statussocket/repo'...
+HEAD is now at 177cc4e Merge pull request #10 from The-Jani/patch-1
+download: 1379ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash oGjAuWQPlPtTzoWJTKLZBKFZn5KDgJ6AlC8nvIwj3zQ from commit 177cc4e2a88557a7f1f8be703a4979c8ee58b768
+build: 5645ms
+upload: 8ms

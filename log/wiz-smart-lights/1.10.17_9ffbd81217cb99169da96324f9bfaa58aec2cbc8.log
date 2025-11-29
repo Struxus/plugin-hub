@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/wiz-smart-lights/repo'...
+HEAD is now at 9ffbd81 changed config defaults, removed some debug logs
+download: 1672ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+avoid client.getVar, prefer client.getVarbitValue
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 8s751lfmH9mFiRsMlWosSme1BHgNyQk1TEsdqhBTQms from commit 9ffbd81217cb99169da96324f9bfaa58aec2cbc8
+build: 4171ms
+upload: 7ms

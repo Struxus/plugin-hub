@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/visual-ticks/repo'...
+HEAD is now at 5de7fff Update wording.
+download: 1344ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash xu17KV5nmTmbMst1SkgqVHaehI1fiFcePfcEatsVEkw from commit 5de7fffee5218b4c7f207f13e1f3d066d3eee4e1
+build: 6630ms
+upload: 7ms

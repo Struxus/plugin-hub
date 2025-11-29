@@ -1,0 +1,22 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/herbi-afk/repo'...
+HEAD is now at 0602c71 updated version and config wording changes
+download: 1615ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 415ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+avoid client.getVar, prefer client.getVarbitValue
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash aW2Hqdh8L5zjb1vElNZDSpR2XfX71qx-dSG3Y6ppo_A from commit 0602c71e49a3cda7918135ea60bcfdc6badf65eb
+build: 594ms
+upload: 10ms

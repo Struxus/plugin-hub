@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/highlight-stackable-items/repo'...
+HEAD is now at 5c95be8 added comment
+download: 1538ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+built jar with hash XmIax3mYahGsFSyPCEoQBfOX1w9e8Xz4U3orcQvnSLU from commit 5c95be81d297c27c17342eea8097d456895cf164
+build: 3576ms
+upload: 7ms

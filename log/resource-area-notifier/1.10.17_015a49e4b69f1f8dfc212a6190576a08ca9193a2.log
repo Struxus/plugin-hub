@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/resource-area-notifier/repo'...
+HEAD is now at 015a49e Readme: small changes
+download: 1731ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+3 actionable tasks: 3 executed
+built jar with hash Osydy-V7TtvzTiwrzl4vlFJKMFWXR4Qams3p1Q75NIQ from commit 015a49e4b69f1f8dfc212a6190576a08ca9193a2
+build: 6061ms
+upload: 9ms

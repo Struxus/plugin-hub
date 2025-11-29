@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/home-enforcer/repo'...
+HEAD is now at 2b8e966 author update
+download: 1792ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/home-enforcer/repo/src/main/java/io/hydrox/homes/HomesPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 283ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash h-37iZPEjgkYf-s5Z1z2zzjmoQh2aDLtndIUpMF8-uw from commit 2b8e96625716091964ae707f19a42359f43364d3
+build: 449ms
+upload: 9ms

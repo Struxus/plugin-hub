@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/banked-experience/repo'...
+HEAD is now at a447894 Bump to version 2.4
+download: 1753ms
+
+> Task :compileJava
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash jDYfgVPD0E8LGluQppmxGA54emeH5P2eXMGL7zlVUGY from commit a447894be2e93701c92629097f1f87faed153c23
+build: 1392ms
+upload: 9ms

@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/boss-hp-reorder/repo'...
+HEAD is now at d0ad9b1 Bump to version 1.0
+download: 1510ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/boss-hp-reorder/repo/src/main/java/thestonedturtle/bosshpreorder/BossHpReorderPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash JhmZzXgKngkLJNdW5NrPymKBJzLeoU3UovQYyj2MnCw from commit d0ad9b15e6a629b5f595678a4963e3e53eabd914
+build: 3100ms
+upload: 7ms

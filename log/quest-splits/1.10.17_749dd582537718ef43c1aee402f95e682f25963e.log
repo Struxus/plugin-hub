@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/quest-splits/repo'...
+HEAD is now at 749dd58 Shouldn't throw exceptions anymore
+download: 1340ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash HxwWWPRRfZJDoyzKrQBx1pVosokk_SAQ1te5UZYGenY from commit 749dd582537718ef43c1aee402f95e682f25963e
+build: 2424ms
+upload: 7ms

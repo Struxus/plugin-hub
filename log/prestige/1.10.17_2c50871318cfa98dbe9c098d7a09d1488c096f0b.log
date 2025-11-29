@@ -1,0 +1,20 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/prestige/repo'...
+HEAD is now at 2c50871 Removing unnecessary, broken method that was showing the wrong xp drops Correcting a bug that would show 0 for all skills
+download: 1304ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 391ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+built jar with hash KSHtgk3m5neHC-B13bGb_LQlASuZv4EjbfM463gCSQ4 from commit 2c50871318cfa98dbe9c098d7a09d1488c096f0b
+build: 609ms
+upload: 7ms

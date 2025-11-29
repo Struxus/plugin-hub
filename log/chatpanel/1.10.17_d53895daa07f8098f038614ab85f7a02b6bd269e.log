@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/chatpanel/repo'...
+HEAD is now at d53895d Update README.md
+download: 1837ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+4 actionable tasks: 4 executed
+built jar with hash 8WzXeNs3tIh2zpx1ALuEnlfI2iyesfIbWKslU_X_4Sw from commit d53895daa07f8098f038614ab85f7a02b6bd269e
+build: 1495ms
+upload: 8ms

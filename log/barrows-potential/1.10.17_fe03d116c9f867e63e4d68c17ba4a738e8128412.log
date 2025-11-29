@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/barrows-potential/repo'...
+HEAD is now at fe03d11 Added version change notification
+download: 2356ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash pMdYwtja7BQYiEwiTru7HVRebsjIlO9GgH-FRz4rbsE from commit fe03d116c9f867e63e4d68c17ba4a738e8128412
+build: 4488ms
+upload: 7ms

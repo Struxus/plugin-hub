@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/emoji-palette/repo'...
+HEAD is now at 64424a6 Create LICENSE
+download: 1347ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/emoji-palette/repo/src/main/java/hjdarnel/emojipalette/EmojiPanel.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 358ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash PbLnYT1uDKZ9CdATygZ6hKySxOfliM1nZ7pqjGM1I8g from commit 64424a60fd957457e544efd9ca960d9ce8a13901
+build: 518ms
+upload: 8ms

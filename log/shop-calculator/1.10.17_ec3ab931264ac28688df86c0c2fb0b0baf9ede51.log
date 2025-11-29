@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/shop-calculator/repo'...
+HEAD is now at ec3ab93 Update runelite-plugin.properties
+download: 1717ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash Ev7BouN4EqVtmQZZ4ElT66v7iksrAYJ0SoGqYhbots0 from commit ec3ab931264ac28688df86c0c2fb0b0baf9ede51
+build: 5170ms
+upload: 9ms

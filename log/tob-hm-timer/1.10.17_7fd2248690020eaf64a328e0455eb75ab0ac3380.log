@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tob-hm-timer/repo'...
+HEAD is now at 7fd2248 Fix overlay showing outside the TOB lobby (#9)
+download: 1321ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 531ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 0cRjMNzRKnjR27oMPS84i8eZraRKn02q2wbEk8XPnZA from commit 7fd2248690020eaf64a328e0455eb75ab0ac3380
+build: 786ms
+upload: 10ms

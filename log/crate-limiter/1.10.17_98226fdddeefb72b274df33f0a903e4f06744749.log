@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/crate-limiter/repo'...
+HEAD is now at 98226fd 1.2
+download: 1785ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 742ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash iS5jEEj3LRnnCvdY66jLTpk3L5tWrXfOmZCDGW2yj3Q from commit 98226fdddeefb72b274df33f0a903e4f06744749
+build: 935ms
+upload: 7ms

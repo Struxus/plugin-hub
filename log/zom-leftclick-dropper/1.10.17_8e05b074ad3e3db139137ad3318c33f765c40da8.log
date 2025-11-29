@@ -1,0 +1,17 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/zom-leftclick-dropper/repo'...
+HEAD is now at 8e05b07 Allow new lines to separate items
+download: 1768ms
+
+> Configure project :
+Deprecated: accessing repo.runelite.net without tls
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 271ms
+3 actionable tasks: 3 executed
+built jar with hash C1raknBd0g6Z5-4t5JwVXyR1VtGnxOeUBb0c-wrkugQ from commit 8e05b074ad3e3db139137ad3318c33f765c40da8
+build: 518ms
+upload: 7ms

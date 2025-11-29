@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/random-event-hider/repo'...
+HEAD is now at 54efa8d Add Count Check support
+download: 1841ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+built jar with hash WV1qY55LvzWCXUkpwz9Tf4XraOsJ8zm3E3OdTi55dmU from commit 54efa8d436785a1e0cac1c7f6b178638708b37f7
+build: 3613ms
+upload: 8ms

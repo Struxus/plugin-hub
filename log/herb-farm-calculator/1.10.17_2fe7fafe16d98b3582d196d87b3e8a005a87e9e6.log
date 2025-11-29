@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/herb-farm-calculator/repo'...
+HEAD is now at 2fe7faf fix: replace deprecated Client#getVar calls (#1)
+download: 1864ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 457ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 7Wulv7h-dvHgsO_-xkjtu8-L69ONRfBpxBMfkpyfU1E from commit 2fe7fafe16d98b3582d196d87b3e8a005a87e9e6
+build: 662ms
+upload: 9ms

@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tk-swamp-helper/repo'...
+HEAD is now at cc65478 Merge remote-tracking branch 'origin/master'
+download: 1368ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+built jar with hash 0ViyVbWRX6TQY1WYGKgxl24parKTv5fy93Qocu9KZY0 from commit cc654788df2b41d3df700a7624805f74c8939382
+build: 2439ms
+upload: 7ms

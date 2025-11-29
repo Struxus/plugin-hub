@@ -1,0 +1,18 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/named-pets/repo'...
+HEAD is now at 3e29344 Merge branch 'main' of https://github.com/pappymint/named-pets-runelite
+download: 1296ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/named-pets/repo/src/main/java/com/pappymint/namedpets/NamedPetsPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 7s
+3 actionable tasks: 3 executed
+built jar with hash 8buqBnIRcNQfuuja2eEQ6wq_bEuTd4MkSzNaplcwYcA from commit 3e2934466469aed50062b0009cb1cbab8d2152e3
+build: 7280ms
+upload: 8ms

@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/ca-chunk/repo'...
+HEAD is now at cf2eee0 Adds starting chunks config option
+download: 1296ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+built jar with hash yOugUsn2qw0JxqVMjVcQNsGMfti3UfdKdLpN5wW2e7U from commit cf2eee0d7eb9c54934db8f833f54dd621177d224
+build: 5071ms
+upload: 8ms

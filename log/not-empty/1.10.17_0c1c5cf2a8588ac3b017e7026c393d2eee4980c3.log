@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/not-empty/repo'...
+HEAD is now at 0c1c5cf check only inventory items
+download: 1673ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/not-empty/repo/src/main/java/dekvall/notempty/NotEmptyPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 273ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash JHB6rOEQ8VD1rymbfBm7zWhAb-Rm-A1RqRXwLLDVM6w from commit 0c1c5cf2a8588ac3b017e7026c393d2eee4980c3
+build: 451ms
+upload: 24ms

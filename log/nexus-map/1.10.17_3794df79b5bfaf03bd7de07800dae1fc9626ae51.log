@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/nexus-map/repo'...
+HEAD is now at 3794df7 Made fade animation default state
+download: 1527ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 511ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash XXDnczhHYM3L2J7tHabUxSLKrHuCOfDld1uc4pYMOqE from commit 3794df79b5bfaf03bd7de07800dae1fc9626ae51
+build: 760ms
+upload: 11ms

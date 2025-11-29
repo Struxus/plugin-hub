@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/stack-value/repo'...
+HEAD is now at 94b57c9 Merge branch 'master' of https://github.com/RealSheeva/stack-value
+download: 1417ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 262ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash X5tvTck8DBFExawrdTfb5eyDhhtlcDtDklcTlpv3L90 from commit 94b57c960ecd56c3d88b4589c7b924d9091ad442
+build: 491ms
+upload: 9ms

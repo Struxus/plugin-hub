@@ -1,0 +1,17 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/metronome-infobox/repo'...
+HEAD is now at 7ba35e8 Fix gifs for real
+download: 3006ms
+File "images/4t3g.gif" is skipped from the source archive as it would make it too big (6 MiB)
+File "images/3t2s2g.gif" is skipped from the source archive as it would make it too big (7 MiB)
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash SO5IP4euxG0DCA1VCnbvExMvsbvz1yU0Rxe9AmiCqS4 from commit 7ba35e87af2516200fbe5ec60959cb2155f8333a
+build: 3770ms
+upload: 42ms

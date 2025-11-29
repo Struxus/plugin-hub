@@ -1,0 +1,20 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/osrsprofile/repo'...
+HEAD is now at 736995d Merge pull request #6 from mathiasHillmann/model
+download: 1796ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/osrsprofile/repo/src/main/java/com/osrsprofile/OsrsProfilePlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 393ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+built jar with hash oYnS7HQqHPT4wlEpBoobffb-VOO7yHwLgtOoUMUEmWE from commit 736995de7fd7ab8f8944b0259d008ba92baca68d
+build: 594ms
+upload: 7ms

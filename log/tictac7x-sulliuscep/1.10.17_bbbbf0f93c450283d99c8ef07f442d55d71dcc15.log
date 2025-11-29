@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tictac7x-sulliuscep/repo'...
+HEAD is now at bbbbf0f v0.1.1 - improve config, cleanup
+download: 1958ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 331ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash YTQGVdbwbTu9Ws7m8yReybQ-uH6md6cEUYWQN-UrwEg from commit bbbbf0f93c450283d99c8ef07f442d55d71dcc15
+build: 630ms
+upload: 7ms

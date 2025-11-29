@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/irc/repo'...
+HEAD is now at 636f6b9 fix: Build was failing due to upstream changes
+download: 1362ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash FunphowdbFgDwgV8FG5DPzco7JpqeQgl8ZhTetgL978 from commit 636f6b940d73176974497b1fb961dad4b55b1e26
+build: 7131ms
+upload: 9ms

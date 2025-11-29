@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/better-discord-loot-logger/repo'...
+HEAD is now at 27933a0 Fix spacing in announcement string
+download: 1324ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/better-discord-loot-logger/repo/src/main/java/com/betterdiscordlootlogger/BetterDiscordLootLoggerPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 0Pc1mNgpfpFRZFzk4sLBqzI8EQK8IXbXsdoHBItRpbU from commit 27933a07b24e7c317d38041a5f33916819ce870b
+build: 2947ms
+upload: 6ms

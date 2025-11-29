@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/total-selling-price/repo'...
+HEAD is now at 7a654cb Update README.md
+download: 1859ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/total-selling-price/repo/src/main/java/com/erishiongamesllc/totalsellingprice/WidgetHandler.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash uAnD25DP51L1YUW_gcUE5rU5qT1awUIrIgog54h-qBE from commit 7a654cbbdd81529d5efbc6b4930480e28ec2b284
+build: 6683ms
+upload: 6ms

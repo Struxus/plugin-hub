@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/chat-logger/repo'...
+HEAD is now at af26fb6 Use shared Gson
+download: 1355ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 330ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash W_LcZSGTReljSJT6NOtifyDFKT88_p5Nbh9zflDmsS0 from commit af26fb6237091b9e3a9a408dbbef3e6fc25b4929
+build: 491ms
+upload: 7ms

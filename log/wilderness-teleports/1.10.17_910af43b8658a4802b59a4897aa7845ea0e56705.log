@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/wilderness-teleports/repo'...
+HEAD is now at 910af43 Bump version to 1.1.1
+download: 1647ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash s6e_LeDFBkFti-QCzN-5CMlkb_lpV3Lf29tFoK_4cr4 from commit 910af43b8658a4802b59a4897aa7845ea0e56705
+build: 1691ms
+upload: 53ms

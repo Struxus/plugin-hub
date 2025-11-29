@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tictac7x-daily/repo'...
+HEAD is now at c6fcb9b plugin config name to support old name
+download: 2183ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 0R-CVCZIWqDNHaqymnRe75M61V-M8HPo02-kaReX8Os from commit c6fcb9bdf7f6b925fdb8a1a8cc0684276b6a65fa
+build: 6130ms
+upload: 8ms

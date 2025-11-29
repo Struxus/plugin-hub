@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/world-heatmap/repo'...
+HEAD is now at 89814c7 Replaced massive world map image with a normal sized one
+download: 2231ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash xouD3wWnvaQJ3ou0p0yNVAmEypFu1gIRCPJKxwvrWzA from commit 89814c717ec1e4edef59303451869ae1f7123d03
+build: 7207ms
+upload: 46ms

@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/save-evil-creatures/repo'...
+HEAD is now at 7a82205 Update README.md
+download: 2749ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+3 actionable tasks: 3 executed
+built jar with hash wYg5b4jNMUNkSVt8ley7uXl3FPVfnK0VJjUqSQMG1DA from commit 7a8220550178c68656ade6878c460b9c4d9cfd99
+build: 1471ms
+upload: 7ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/clan-event-attendance/repo'...
+HEAD is now at e3d0acd Merge pull request #16 from JoRouss/pr13
+download: 1484ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 390ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash fWYQhX6FUwcfHY3rTiH1uIfNoXQuKM4gyBtn_RYQEXA from commit e3d0acddaee25b09fb8b9687f2a86fdd0f4a114f
+build: 636ms
+upload: 20ms

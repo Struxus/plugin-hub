@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/3d-weather/repo'...
+HEAD is now at 9e9b6f0 - bugfix: audio not correctly correlating to number of objects on screen - Audio will no longer base its maximum off the current number of objects
+download: 1993ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash f5myyq0X-O_hRnWvhWcPUKHGZKyeImfxr_p0KzbSmWI from commit 9e9b6f014087cd768cad0da6abfee3654ab04a93
+build: 3132ms
+upload: 10ms

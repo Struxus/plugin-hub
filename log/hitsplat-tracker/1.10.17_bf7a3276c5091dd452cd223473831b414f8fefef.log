@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/hitsplat-tracker/repo'...
+HEAD is now at bf7a327 add LICENSE file
+download: 1481ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash FqgoxeD0qFDKJuu6HEZ35144b3yKv-PRUp3k8hZyXhM from commit bf7a3276c5091dd452cd223473831b414f8fefef
+build: 3012ms
+upload: 7ms

@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/day-night-brightness/repo'...
+HEAD is now at 7a4021d Create LICENSE
+download: 1334ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+built jar with hash fNYJaOFHhZyjQd38ccLKDDxHvmzzhMr4ekzMYjgKvT4 from commit 7a4021d348c9ab6b2fdb9a454abb0ce5af3b8448
+build: 3204ms
+upload: 6ms

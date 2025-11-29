@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/osrs-player-count/repo'...
+HEAD is now at 33d9c7e Add a User-Agent http header for OSRS homepage requests
+download: 1381ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 307ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash rVZbkb7W-RoM30GYjupN_PBrR8Sn7LKdvvmYHq5ZDmQ from commit 33d9c7e4f4e276f0544ffbdd575c808e15dc9baa
+build: 517ms
+upload: 7ms

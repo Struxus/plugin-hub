@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/notification-messages/repo'...
+HEAD is now at 1293d6b Remove test line
+download: 1697ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ojuVF5kCm-eCVCnpqb3lte0NGYcZOsVsbtE7qzta-k8 from commit 1293d6b725b8a0833a88ab17d8b5d0415795c070
+build: 4773ms
+upload: 8ms

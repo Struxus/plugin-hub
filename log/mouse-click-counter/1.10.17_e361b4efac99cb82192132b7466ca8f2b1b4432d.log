@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/mouse-click-counter/repo'...
+HEAD is now at e361b4e archiving features
+download: 1347ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash aFryK2kPI6NoBc10Y6aUNEKCLZC_3IyD-zvT9OaZt_I from commit e361b4efac99cb82192132b7466ca8f2b1b4432d
+build: 3672ms
+upload: 7ms

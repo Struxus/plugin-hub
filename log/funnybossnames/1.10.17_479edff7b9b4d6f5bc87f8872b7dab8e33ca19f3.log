@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/funnybossnames/repo'...
+HEAD is now at 479edff Update Boss.java
+download: 1635ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 9s
+3 actionable tasks: 3 executed
+built jar with hash D6UAvbooLhpIY5fxmLIUVB7GOfqZ45xEAYm-Sw71zRU from commit 479edff7b9b4d6f5bc87f8872b7dab8e33ca19f3
+build: 9391ms
+upload: 7ms

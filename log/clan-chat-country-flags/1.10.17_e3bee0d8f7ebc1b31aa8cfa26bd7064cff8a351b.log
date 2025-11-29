@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/clan-chat-country-flags/repo'...
+HEAD is now at e3bee0d Update World flags to 1.2.1
+download: 1455ms
+
+> Configure project :
+Deprecated: accessing repo.runelite.net without tls
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 334ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash qdPuEgDIpKPDxO5Wcay6v7ZwPH05Lb90I9aRsqs1L_0 from commit e3bee0d8f7ebc1b31aa8cfa26bd7064cff8a351b
+build: 477ms
+upload: 9ms

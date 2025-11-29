@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tictac7x-motherlode/repo'...
+HEAD is now at ec4ff77 Fix render color alpha bugsg
+download: 2017ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/tictac7x-motherlode/repo/src/main/java/tictac7x/motherlode/MotherlodeSackWidget.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 21s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash EkEPabIIGI_jtoyJlRxJrSPtI4s3zUluH3LleAKOkCQ from commit ec4ff776cf8209217e584193078bfd97279fa5d1
+build: 21522ms
+upload: 7ms

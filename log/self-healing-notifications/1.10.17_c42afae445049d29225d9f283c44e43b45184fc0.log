@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/self-healing-notifications/repo'...
+HEAD is now at c42afae Update README.md
+download: 1289ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 298ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 1MGBP-UzVMPH5Rq1Gs_mgxFguhXsKDP3pHABv0u-Hy8 from commit c42afae445049d29225d9f283c44e43b45184fc0
+build: 551ms
+upload: 8ms

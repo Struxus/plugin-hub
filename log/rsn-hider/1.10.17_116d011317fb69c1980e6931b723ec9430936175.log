@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/rsn-hider/repo'...
+HEAD is now at 116d011 Merge pull request #8 from ThatGamerBlue/ThatGamerBlue-patch-1
+download: 1296ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/rsn-hider/repo/src/main/java/com/thatgamerblue/runelite/plugins/rsnhider/RsnHiderPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 18s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash Mm1zZyoyXsArVBWuF8OFbpZN8V1tHU1yFWbWjDrIZb4 from commit 116d011317fb69c1980e6931b723ec9430936175
+build: 19177ms
+upload: 7ms

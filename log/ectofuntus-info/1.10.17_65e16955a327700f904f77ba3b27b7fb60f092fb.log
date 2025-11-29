@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/ectofuntus-info/repo'...
+HEAD is now at 65e1695 Polish and add config
+download: 1295ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ZcIPtw3tfd2eRiVKLh_TyW3qHMdzMi_PNe6QC7KPX9E from commit 65e16955a327700f904f77ba3b27b7fb60f092fb
+build: 3654ms
+upload: 10ms

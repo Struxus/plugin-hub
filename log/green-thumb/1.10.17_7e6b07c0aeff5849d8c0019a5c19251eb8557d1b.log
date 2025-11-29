@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/green-thumb/repo'...
+HEAD is now at 7e6b07c 1.8.18 compatibility fix
+download: 1760ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/green-thumb/repo/src/main/java/com/asthereon/green_thumb/GreenThumbOverlay.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash -ojUI-XeLgkqSHTkwiM_Tt78zGeckGIWe5k_tQZnr_8 from commit 7e6b07c0aeff5849d8c0019a5c19251eb8557d1b
+build: 3732ms
+upload: 7ms

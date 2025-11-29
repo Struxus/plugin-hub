@@ -1,0 +1,18 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/spawn-marker/repo'...
+HEAD is now at 706bbc4 Create LICENSE
+download: 1293ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 321ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash iEKRO9dNLWcqsaJlFll-b2JFdNbpn5K_9_W6jZyybWY from commit 706bbc49841f1fff657d53fa0be10eb8a97f20a8
+build: 562ms
+upload: 9ms

@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/discordnotificationsaio/repo'...
+HEAD is now at 482fdc4 Merge pull request #2 from LubricantJam/patch-1
+download: 1416ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash BprSOu-k04FIw2DldUKzQ6piemFgloRDrG5neaWrXas from commit 482fdc40e69149810bbbb8354a79b666df41339b
+build: 3313ms
+upload: 16ms

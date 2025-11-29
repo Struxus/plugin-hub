@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/consumable-cooldowns/repo'...
+HEAD is now at c4dbf59 fix: ignore menu option clicks with param0 above 27
+download: 1410ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 16s
+3 actionable tasks: 3 executed
+built jar with hash VDyQAyW-92sI4f5JU530Gjds_nSzT3UUSNm6JpNz1Os from commit c4dbf59a698b4816c847c383d9997245a222d580
+build: 17236ms
+upload: 13ms

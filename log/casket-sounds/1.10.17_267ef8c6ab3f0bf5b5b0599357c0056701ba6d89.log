@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/casket-sounds/repo'...
+HEAD is now at 267ef8c Update README.md
+download: 1346ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 339ms
+3 actionable tasks: 3 executed
+built jar with hash Gqxce9KDVd2xXP10GEKOVFlmdIZ8sfO1SP8T4AtDpos from commit 267ef8c6ab3f0bf5b5b0599357c0056701ba6d89
+build: 479ms
+upload: 10ms

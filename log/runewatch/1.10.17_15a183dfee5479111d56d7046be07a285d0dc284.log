@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/runewatch/repo'...
+HEAD is now at 15a183d v2.3.2 release
+download: 1767ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash MQQZ4mnM1OmA4LIvelH8jCqiBlgUZRb2AkgxCSyQYJw from commit 15a183dfee5479111d56d7046be07a285d0dc284
+build: 6224ms
+upload: 12ms

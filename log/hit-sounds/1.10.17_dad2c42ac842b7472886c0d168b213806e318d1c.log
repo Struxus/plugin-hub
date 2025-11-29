@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/hit-sounds/repo'...
+HEAD is now at dad2c42 Update readme
+download: 1355ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 347ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash jFfTzauKyZbLaZPzZ8QGGrS0z9MSc3Q_6TvgSqUKgbk from commit dad2c42ac842b7472886c0d168b213806e318d1c
+build: 531ms
+upload: 9ms

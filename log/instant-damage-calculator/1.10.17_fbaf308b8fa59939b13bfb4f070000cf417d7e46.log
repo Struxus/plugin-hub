@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/instant-damage-calculator/repo'...
+HEAD is now at fbaf308 Add overlay expiry timer
+download: 1654ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+built jar with hash NFOUODe0BEYaR-v7Ng_diMJMk3F6Xsr9IHjlPAir_ss from commit fbaf308b8fa59939b13bfb4f070000cf417d7e46
+build: 3623ms
+upload: 7ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/attack-sound/repo'...
+HEAD is now at 01cfaac Merge remote-tracking branch 'origin/master'
+download: 1740ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash e1tT_b-9uIgPeUdMQlsKaXYJ_D8AbU636RQ_DPKaWZA from commit 01cfaac3ee9df20a59658b9ab23d6fefb28835a0
+build: 3620ms
+upload: 8ms

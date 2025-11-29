@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/item-stats-banking/repo'...
+HEAD is now at b9d65c7 Create LICENSE
+download: 1346ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/item-stats-banking/repo/src/main/java/com/toggleitemstats/banking/BankItemStatsTogglePlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash bhy5nHkEWprpHOFXidhWoYO1Hx8kqRbMCkbc_pQhsk8 from commit b9d65c7472e59224895ff13b05bd459c81661a32
+build: 4636ms
+upload: 7ms

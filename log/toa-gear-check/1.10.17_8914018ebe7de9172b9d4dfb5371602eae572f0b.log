@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/toa-gear-check/repo'...
+HEAD is now at 8914018 Removed enablebydefault
+download: 1714ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash DzMBs3WAFwbuKc-R2EGUOEX23FQ1GEkCSHin4xdwEys from commit 8914018ebe7de9172b9d4dfb5371602eae572f0b
+build: 4056ms
+upload: 9ms

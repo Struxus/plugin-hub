@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/death-charge-reminder/repo'...
+HEAD is now at 1fce1a1 Update Project and License Files
+download: 1301ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 692ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash E3UtktJpT3abqq7xp24fRSV_gQQqCR6B2qw7sc5mUWw from commit 1fce1a1caad7678c8a87ed3c73a834e017b7b15f
+build: 884ms
+upload: 7ms

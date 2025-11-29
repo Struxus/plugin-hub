@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/improved-tears-of-guthix-interface/repo'...
+HEAD is now at adaae7d Add +1/-1 indicator overlay and green/red coloring on tears counter
+download: 2994ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 438ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash nHFJkI_nVeoBCkTG2jF7ZQ7Nf4maUklc4zfhKlLv4To from commit adaae7dbe3ff3710e47eba12a32dfe1d71dd14c9
+build: 626ms
+upload: 51ms

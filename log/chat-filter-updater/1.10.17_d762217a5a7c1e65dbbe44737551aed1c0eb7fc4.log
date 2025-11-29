@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/chat-filter-updater/repo'...
+HEAD is now at d762217 Use asynchronous url fetching and warning dialog
+download: 1711ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+built jar with hash 23o5LbQU8sl8cpgPh-IF2Wuw17dTKfzqXj7rrC5HSfw from commit d762217a5a7c1e65dbbe44737551aed1c0eb7fc4
+build: 3986ms
+upload: 7ms

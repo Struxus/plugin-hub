@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/afk-timer/repo'...
+HEAD is now at 2bd3416 Merge pull request #1 from jkufro/add-license-1
+download: 1410ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash YFvzr4VJrSNgLS16DRZBuHDq0gz2TmPuJqew9c3wbzQ from commit 2bd341671a4c5c384a7896bc383fb1ce3e8ccf48
+build: 4922ms
+upload: 7ms

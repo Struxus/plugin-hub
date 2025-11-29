@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/shooting-stars-to-clipboard/repo'...
+HEAD is now at 272da75 Add option to reduce chat spam
+download: 1270ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash sClABfK4-8WrIN153U_mnC1lxZ2HeFolU7x-F-_FO30 from commit 272da75eb5408f41e627ba000f063a7c29985518
+build: 2833ms
+upload: 8ms

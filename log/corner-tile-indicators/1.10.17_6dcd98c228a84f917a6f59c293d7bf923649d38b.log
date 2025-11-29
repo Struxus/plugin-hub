@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/corner-tile-indicators/repo'...
+HEAD is now at 6dcd98c Fix issue where true tile updated later than destination tile, resulting in no tile marker on the destination tile for a fraction of a second when at high fps. This looked jarring. Bump to 1.1.1
+download: 1420ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 800ms
+3 actionable tasks: 3 executed
+built jar with hash L_mql9t1zL1BErnAp_-b1TOpK7INyHIrdq1rbyB0Rho from commit 6dcd98c228a84f917a6f59c293d7bf923649d38b
+build: 1073ms
+upload: 17ms

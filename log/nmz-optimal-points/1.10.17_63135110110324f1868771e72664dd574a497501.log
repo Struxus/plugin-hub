@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/nmz-optimal-points/repo'...
+HEAD is now at 6313511 Merge pull request #10 from bloogeyz/fix_gradle
+download: 1306ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 10s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash UARiORdr5am6ALlAJ7KVfUyDma_Tr-n4vaVi4ekPfV4 from commit 63135110110324f1868771e72664dd574a497501
+build: 10446ms
+upload: 16ms

@@ -1,0 +1,20 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/slayer-additions/repo'...
+HEAD is now at d11e0e8 Updated after breaking change in RuneLite
+download: 1317ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/slayer-additions/repo/src/main/java/sky/slayer/SlayerAdditionsPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+built jar with hash BysuZqhyyOalsu40PEGecqOGtbDBoKybLVYBLQwSNuQ from commit d11e0e86c84792844cbd691688b6c315f3fd65a7
+build: 6876ms
+upload: 8ms

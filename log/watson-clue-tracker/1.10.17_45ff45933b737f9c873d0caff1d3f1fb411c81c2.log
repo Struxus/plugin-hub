@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/watson-clue-tracker/repo'...
+HEAD is now at 45ff459 Add an item overlay option that shows the status of all clues at once.
+download: 1329ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/watson-clue-tracker/repo/src/main/java/com/watsoncluetracker/WatsonOverlay.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash uBR0N7GoLqs9NUAN140H9jpMcDmzkIlBQIXni6UdX00 from commit 45ff45933b737f9c873d0caff1d3f1fb411c81c2
+build: 5346ms
+upload: 48ms

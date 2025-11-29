@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/clan-tracker/repo'...
+HEAD is now at e89f59e Merge pull request #5 from RobinLaevaert/main
+download: 1329ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash mUw4Xg5gQcL7b9RpAvIJ5wxPTKkTnFM1cMR0nyg4kBs from commit e89f59e9a67381d12639065c4469b63c832fbd87
+build: 3285ms
+upload: 8ms

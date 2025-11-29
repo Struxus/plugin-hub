@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/oef-sound/repo'...
+HEAD is now at 733fc83 Change code to comply with no reflection policy
+download: 1286ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 525ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 8pTW1vYJBc1cFhKG_lRtm9TvlM1Cc6KSWosur-oWsyA from commit 733fc8389f371aa66a0fe3a3642cc15a93f29907
+build: 744ms
+upload: 8ms

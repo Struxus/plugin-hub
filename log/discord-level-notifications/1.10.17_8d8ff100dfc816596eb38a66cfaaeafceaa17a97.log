@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/discord-level-notifications/repo'...
+HEAD is now at 8d8ff10 Add "Send every X levels" config option
+download: 1362ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash asQgojO7IyfOys4NqZkv4DUzCcVaKQPGCek3x9MSkeo from commit 8d8ff100dfc816596eb38a66cfaaeafceaa17a97
+build: 5147ms
+upload: 8ms

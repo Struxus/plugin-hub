@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tictac7x-charges/repo'...
+HEAD is now at 9b6f51a cleanup
+download: 1876ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 781ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash yelDBmo83K3Sjlgtswq9ujyp53Jwoup2-NEURGUzDBY from commit 9b6f51affd1e60100e3a016336aba3f31da8c88c
+build: 1063ms
+upload: 6ms

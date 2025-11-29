@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/dorgesh-kaan-lights/repo'...
+HEAD is now at 01899c9 Merge pull request #2 from andmcadams/patch-arrow-reset
+download: 1378ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/dorgesh-kaan-lights/repo/src/main/java/com/dklights/DKLightsHelper.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash GeXmPhIIISkqzIGJb8aP0vhAryD1wHPH97VLrCWDVv0 from commit 01899c948a19d52c1b663bfd43256748e32725ac
+build: 3964ms
+upload: 8ms

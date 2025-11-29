@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/pm-highlight/repo'...
+HEAD is now at 6067953 FIX: inject gson instead of creatnig a new object
+download: 1828ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/pm-highlight/repo/src/main/java/com/pmhighlight/PmHighlightPlugin.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash zw-Zgv7qB-8JLYiSykHbNpMa6H2x-31TimmYoJu9s0g from commit 606795387df3985789cbbf0ce82c6132713804f6
+build: 4723ms
+upload: 8ms

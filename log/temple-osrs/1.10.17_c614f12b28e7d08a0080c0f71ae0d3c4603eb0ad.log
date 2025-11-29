@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/temple-osrs/repo'...
+HEAD is now at c614f12 - HiScores for DT2 Bosses - Catching some errors when new things are added - Fixing GIFs saved as PNGs
+download: 1716ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/temple-osrs/repo/src/main/java/com/templeosrs/TempleOSRSPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 2YP4t5VpMSHS51bphmAYQZ7CdjnUu3ve5lNanNj7XMw from commit c614f12b28e7d08a0080c0f71ae0d3c4603eb0ad
+build: 4572ms
+upload: 8ms

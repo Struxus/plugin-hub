@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/ess-pouch/repo'...
+HEAD is now at 57a0f35 Merge pull request #53 from PeaceBear0/esspouch
+download: 1826ms
+
+> Configure project :
+Deprecated: accessing repo.runelite.net without tls
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/ess-pouch/repo/src/main/java/info/sigterm/plugins/esspouch/EssPouchPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 337ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash mLOzuds7LU-HlBH2_JJ5t-AVOwzaW7UW6YJVbiMlAzI from commit 57a0f35f42a834f4738f58fe40e12bda9bd4fce8
+build: 502ms
+upload: 9ms

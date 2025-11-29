@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/8ball-plugin/repo'...
+HEAD is now at 6bf79bb New readme
+download: 1690ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/8ball-plugin/repo/src/main/java/com/example/eightBallPlugin.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 397ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 9ZD7-9uxhzJuLl3VQAUCVBUpBrItV6NI5FpFjTUfmHk from commit 6bf79bb7e51242a9ed90b28a3431d2a359aba56f
+build: 502ms
+upload: 7ms

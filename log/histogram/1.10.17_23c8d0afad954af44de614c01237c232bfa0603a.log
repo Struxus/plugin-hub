@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/histogram/repo'...
+HEAD is now at 23c8d0a added usage example
+download: 1299ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 9s
+3 actionable tasks: 3 executed
+built jar with hash kt2OGW7l9LvLljKf8PuIsSt0iAzZZKmkAmq64yq6u6M from commit 23c8d0afad954af44de614c01237c232bfa0603a
+build: 9584ms
+upload: 7ms

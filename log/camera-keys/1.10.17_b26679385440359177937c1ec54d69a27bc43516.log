@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/camera-keys/repo'...
+HEAD is now at b266793 Version Bump
+download: 1611ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/camera-keys/repo/src/main/java/com/camerakeys/CameraKeysPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash B6j7Up9bghnCQ-6AJczNnozR36SaYo7nypUGKFRgOiQ from commit b26679385440359177937c1ec54d69a27bc43516
+build: 4384ms
+upload: 9ms

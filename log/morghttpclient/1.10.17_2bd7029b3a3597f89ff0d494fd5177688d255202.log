@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/morghttpclient/repo'...
+HEAD is now at 2bd7029 Update HttpServerPlugin.java
+download: 1389ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/morghttpclient/repo/src/main/java/com/morghttpclient/HttpServerPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /tmp/pluginhub-package8259605764930081814/morghttpclient/repo/src/main/java/com/morghttpclient/XpTracker.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash j9K3UcC8cxoAxW5ohWNOfMSQL-mz4zF_NJ0YVLE0sI0 from commit 2bd7029b3a3597f89ff0d494fd5177688d255202
+build: 3745ms
+upload: 7ms

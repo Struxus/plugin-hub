@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/dialogue-extractor/repo'...
+HEAD is now at ba75843 Fix websocket not respecting port changes
+download: 1391ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 392ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ZzpnpjJj-IAeZ2qwr2XbttDNj5-xWiGQuIlj-NAdDVY from commit ba75843fec6321dfac720811b9938487f5b36ef2
+build: 597ms
+upload: 7ms

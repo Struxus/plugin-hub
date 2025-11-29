@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/spawnpredictor/repo'...
+HEAD is now at 6000b50 add additional check for removing rotationconfig
+download: 1327ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/spawnpredictor/repo/src/main/java/com/spawnpredictor/SpawnPredictorPlugin.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 75lC6NdDq1C5GcQr9OZdh5-0X0s2CZ7e9OSdyV57ZNY from commit 6000b5035579b9a4a4ecf2508c53c1117411650d
+build: 5287ms
+upload: 8ms

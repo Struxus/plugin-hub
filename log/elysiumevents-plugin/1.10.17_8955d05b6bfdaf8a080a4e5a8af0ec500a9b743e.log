@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/elysiumevents-plugin/repo'...
+HEAD is now at 8955d05 Added async call to Google sheets API (#24)
+download: 1791ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 610ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash npZIyVhUjSyDSVjhphGSR8Ok5gYyeLnewTyDBNghNiY from commit 8955d05b6bfdaf8a080a4e5a8af0ec500a9b743e
+build: 951ms
+upload: 12ms

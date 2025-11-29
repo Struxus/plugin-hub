@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/meme-effects/repo'...
+HEAD is now at 079abea Added support for all special attacks that send overhead messages
+download: 1473ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 628ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash p0Re8IcPxPUPe2iZMFqHIfDEgtezIiDrat1DGWylnUM from commit 079abea353e2b5ee6ef33dabf54f58e776b8037c
+build: 854ms
+upload: 7ms

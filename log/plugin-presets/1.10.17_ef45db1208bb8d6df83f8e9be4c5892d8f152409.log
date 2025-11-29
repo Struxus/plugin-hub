@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/plugin-presets/repo'...
+HEAD is now at ef45db1 docs: update changelog to v2.8
+download: 2847ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/plugin-presets/repo/src/main/java/com/pluginpresets/ui/PluginPresetsPluginPanel.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 692ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash X049CwVvwXpRzqn567OrW8yJxX3J2C_YGCn8efwHx6Y from commit ef45db1208bb8d6df83f8e9be4c5892d8f152409
+build: 980ms
+upload: 13ms

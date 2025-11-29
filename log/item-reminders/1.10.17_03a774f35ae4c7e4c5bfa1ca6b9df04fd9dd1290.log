@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/item-reminders/repo'...
+HEAD is now at 03a774f Add support for instances
+download: 1682ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 469ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash zKg6O3OlsDR1xTGBWitguqx9z-UJJLXct_sNBWzE65w from commit 03a774f35ae4c7e4c5bfa1ca6b9df04fd9dd1290
+build: 731ms
+upload: 7ms

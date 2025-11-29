@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/gamesense/repo'...
+HEAD is now at 6bf8df8 update runelite plugin properties
+download: 1326ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/gamesense/repo/src/main/java/com/github/gmoley/GamesensePlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 341ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+avoid client.getVar, prefer client.getVarbitValue
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash IiyAbWTUuuHuFISXprcOXfOd6kn11LE06xrKdIl6Ado from commit 6bf8df8b8d31c81dee062095df4ca244eb2975ed
+build: 526ms
+upload: 7ms

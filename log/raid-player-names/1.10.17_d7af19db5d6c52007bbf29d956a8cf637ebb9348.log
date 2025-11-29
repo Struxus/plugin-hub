@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/raid-player-names/repo'...
+HEAD is now at d7af19d Updated to new api
+download: 1666ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 318ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash qCNTRWaJSMyKCxr-dyuGluHKHMcJGrg_uvWTaASYxFU from commit d7af19db5d6c52007bbf29d956a8cf637ebb9348
+build: 534ms
+upload: 6ms

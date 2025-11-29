@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/sandstone-buckets-counter/repo'...
+HEAD is now at 47e2cc7 chore: bump version
+download: 1334ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/sandstone-buckets-counter/repo/src/main/java/com/wookkeey/sandstonebucketscounter/SandstoneBucketsCounterPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 320ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ePt1WaPq0oWN5GYp4GzDtisGQSifaFhJceA9jt8fhIU from commit 47e2cc78af9b77a6c38b26cc09121cd0e1f0a6ad
+build: 553ms
+upload: 8ms

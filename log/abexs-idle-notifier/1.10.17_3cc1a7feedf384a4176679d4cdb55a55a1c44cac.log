@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/abexs-idle-notifier/repo'...
+HEAD is now at 3cc1a7f add license
+download: 1398ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+3 actionable tasks: 3 executed
+built jar with hash QtzfpiohHGATbb0YLXdbxsMz7PMvGcANFHQfHFXE0gw from commit 3cc1a7feedf384a4176679d4cdb55a55a1c44cac
+build: 5890ms
+upload: 7ms

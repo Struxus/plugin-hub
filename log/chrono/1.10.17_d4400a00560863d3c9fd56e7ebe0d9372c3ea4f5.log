@@ -1,0 +1,25 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/chrono/repo'...
+HEAD is now at d4400a0 Remove JOGL
+download: 3415ms
+File "bin/main/com/chrono/items-complete.json" is skipped from the source archive as it would make it too big (9 MiB)
+File "bin/main/com/chrono/monsters-complete.json" is skipped from the source archive as it would make it too big (11 MiB)
+File "out/production/resources/com/chrono/monsters-complete.json" is skipped from the source archive as it would make it too big (22 MiB)
+File "out/production/resources/com/chrono/items-complete.json" is skipped from the source archive as it would make it too big (41 MiB)
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 896ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash hUpCJ6rexfP5WkPrWeGNKYFuH6g6cGz7fM6vd5Jo488 from commit d4400a00560863d3c9fd56e7ebe0d9372c3ea4f5
+build: 1172ms
+upload: 8ms

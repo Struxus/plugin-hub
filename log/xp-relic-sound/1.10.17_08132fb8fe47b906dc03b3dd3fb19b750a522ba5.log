@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/xp-relic-sound/repo'...
+HEAD is now at 08132fb added config to change relic sound, added chat message with toggle
+download: 1646ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 286ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash gtp0qOxeIsI50uMOrjntNQgj55A8luEBRewzUu-FRYk from commit 08132fb8fe47b906dc03b3dd3fb19b750a522ba5
+build: 539ms
+upload: 7ms

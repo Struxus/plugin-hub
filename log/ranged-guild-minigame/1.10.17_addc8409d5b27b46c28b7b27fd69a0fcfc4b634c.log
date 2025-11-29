@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/ranged-guild-minigame/repo'...
+HEAD is now at addc840 Added check to only display the score interface when you're in a valid shooting tile location.
+download: 1307ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+built jar with hash Zoib15oXEmLqxzq5jiUmCUtGMZqJ1jGTzMlo7jMT-Nw from commit addc8409d5b27b46c28b7b27fd69a0fcfc4b634c
+build: 5106ms
+upload: 7ms

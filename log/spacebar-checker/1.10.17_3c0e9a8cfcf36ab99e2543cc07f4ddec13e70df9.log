@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/spacebar-checker/repo'...
+HEAD is now at 3c0e9a8 Add infobox for current spacebar check length.
+download: 1667ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 277ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash fMCCjs9E4DAMsucUqGESOIcfitTZE9JDvhB_lFjNQLs from commit 3c0e9a8cfcf36ab99e2543cc07f4ddec13e70df9
+build: 520ms
+upload: 53ms

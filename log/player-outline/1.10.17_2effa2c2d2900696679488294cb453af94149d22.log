@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/player-outline/repo'...
+HEAD is now at 2effa2c Fix checkstyle for gradle 7
+download: 1738ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 489ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash Uw5Swy4nBmxSnmk-kiMB0q4gJdR0Fj6jS_FVu_LlE9k from commit 2effa2c2d2900696679488294cb453af94149d22
+build: 691ms
+upload: 8ms

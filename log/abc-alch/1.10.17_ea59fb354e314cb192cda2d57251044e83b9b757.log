@@ -1,0 +1,22 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/abc-alch/repo'...
+HEAD is now at ea59fb3 Resize comically large icon.
+download: 1653ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /tmp/pluginhub-package8259605764930081814/abc-alch/repo/src/main/java/com/vartan/abc/AbcAlchPanel.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+built jar with hash qHMRJYU0SXd1waZSFP-u3ZJeKdNBuz_Imi8hn1V11_c from commit ea59fb354e314cb192cda2d57251044e83b9b757
+build: 3080ms
+upload: 21ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/life-saving-jewellery/repo'...
+HEAD is now at a3b1f21 Release v1.0.4
+download: 1756ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 275ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash hQss2JpUMpLnBlTDu7WyxzUyBsixcGFFuvoDHE0c9w4 from commit a3b1f218f3ea7097062aebc144b16afa45a0617f
+build: 467ms
+upload: 9ms

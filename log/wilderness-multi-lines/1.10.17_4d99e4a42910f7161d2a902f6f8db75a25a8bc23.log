@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/wilderness-multi-lines/repo'...
+HEAD is now at 4d99e4a Bump version to 1.3.1
+download: 1952ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 531ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash L2zqBhQFkAunXhNhclEGQ9yK6caTKCh9JlZjY5PV5yA from commit 4d99e4a42910f7161d2a902f6f8db75a25a8bc23
+build: 924ms
+upload: 7ms

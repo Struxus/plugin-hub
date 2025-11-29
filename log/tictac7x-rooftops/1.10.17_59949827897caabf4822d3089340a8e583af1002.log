@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tictac7x-rooftops/repo'...
+HEAD is now at 5994982 Relleka mark
+download: 2350ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 816ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash q_mKGDCtPAts3TQcqIKHpirZlP-QHjjQDx9Q0_GC-UA from commit 59949827897caabf4822d3089340a8e583af1002
+build: 1217ms
+upload: 8ms

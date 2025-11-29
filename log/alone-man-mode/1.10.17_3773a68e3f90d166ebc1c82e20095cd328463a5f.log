@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/alone-man-mode/repo'...
+HEAD is now at 3773a68 Fix bug when restarting plugin
+download: 1765ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 7s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash gyG53NDsEguBA-QHPAjN1u0QqrTf87aVXwd0JoaDyos from commit 3773a68e3f90d166ebc1c82e20095cd328463a5f
+build: 7322ms
+upload: 7ms

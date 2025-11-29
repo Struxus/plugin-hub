@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/two-step-zoom/repo'...
+HEAD is now at 9316849 enabled by default
+download: 1387ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash P2ciLye_z0N3HIExr7-8WoW4NCZw1RljBnMLOqjZWuk from commit 931684913f55347f174a5a072de27d2ea93ac4fd
+build: 2644ms
+upload: 8ms

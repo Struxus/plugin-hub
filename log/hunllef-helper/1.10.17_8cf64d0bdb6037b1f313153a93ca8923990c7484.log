@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/hunllef-helper/repo'...
+HEAD is now at 8cf64d0 Fix a hotkey issue (#40)
+download: 1914ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 375ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash mV9fpnExySdmQBgRvEMgDe1jalYFlzGX33_rLfwi01M from commit 8cf64d0bdb6037b1f313153a93ca8923990c7484
+build: 614ms
+upload: 10ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/sacredoil/repo'...
+HEAD is now at 0f9e6e8 Minor Update v1.1.2 Changed: - Changed enable by default to true
+download: 1505ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash pgX-krpQlGyOcgv-O8ydGLpdJK3MgRBUZ1xn8NsIpFU from commit 0f9e6e8ce2c5a6081e1594be9ec11507c62dd15c
+build: 6589ms
+upload: 7ms

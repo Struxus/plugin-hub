@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/theatre-of-blood-stats/repo'...
+HEAD is now at 51b7fd0 Fix maiden time tracking when more than one Nylocas spawns
+download: 1361ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash T77h4KWCnVy_p1BsJ6qr9PYZpCGXKL46CeqDdMspz2A from commit 51b7fd099f09c38d0e1a930bc243cacebb97e310
+build: 4530ms
+upload: 6ms

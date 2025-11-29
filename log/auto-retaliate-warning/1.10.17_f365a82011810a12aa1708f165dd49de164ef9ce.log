@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/auto-retaliate-warning/repo'...
+HEAD is now at f365a82 Create LICENSE
+download: 1261ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/auto-retaliate-warning/repo/src/main/java/autoretaliatewarning/AutoRetaliateWarningPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 311ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash GGDXroZqZmxTLHiFy1uL629SI1TUVhGeIbJFiyUl1z8 from commit f365a82011810a12aa1708f165dd49de164ef9ce
+build: 424ms
+upload: 7ms

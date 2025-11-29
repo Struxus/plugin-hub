@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/stardust-per-hour/repo'...
+HEAD is now at b4dd095 Merge remote-tracking branch 'origin/master'
+download: 1645ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash SE5z_cXd2EyoGOzNYlUe9xEDOnWO2FvuYCre7L4hhAs from commit b4dd09574d9a14c9d33d62a99bcb6342f380f836
+build: 3093ms
+upload: 8ms

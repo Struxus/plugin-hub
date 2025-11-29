@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/playtime/repo'...
+HEAD is now at b532fd0 Add license
+download: 1766ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 308ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash we04sTrz0Oovwy_vrDcvui3MxzlR8ynYxUmJhxgV4uQ from commit b532fd0f6cee14cb2b255c10e4a82724be2c4d5f
+build: 498ms
+upload: 7ms

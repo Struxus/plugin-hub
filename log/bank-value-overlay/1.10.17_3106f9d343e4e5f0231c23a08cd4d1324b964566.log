@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/bank-value-overlay/repo'...
+HEAD is now at 3106f9d Update README.md
+download: 1528ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+built jar with hash 3W3kUmdJFiBWtW9c7czyV6yCdxXYmZ_VeZDuDpxnAEE from commit 3106f9d343e4e5f0231c23a08cd4d1324b964566
+build: 4076ms
+upload: 7ms

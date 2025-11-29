@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/dialogue-assistant/repo'...
+HEAD is now at 0cff6c5 Fix id 0 not being mapped.
+download: 1371ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/dialogue-assistant/repo/src/main/java/com/Salverrs/DialogueAssistant/DialogueAssistantPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 378ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash sMX1e9uDRdjzgsv0gopLI_NTZHRss-_C-4QsrwdQ0k0 from commit 0cff6c5942be99273e20f8f77961f21185daa716
+build: 541ms
+upload: 8ms

@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/instant-idle-notify/repo'...
+HEAD is now at aaeb107 update version
+download: 1908ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/instant-idle-notify/repo/src/main/java/com/instantnotify/InstantNotifyPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash GySvr4LSvLemXOfKkeSb-fdtqTqqbk1x2GyPm4bhGDg from commit aaeb1076bd185cd7c87d1af1942e6da30dee6cad
+build: 5864ms
+upload: 7ms

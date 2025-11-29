@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/kitten-tracker/repo'...
+HEAD is now at 150ad6c Merge pull request #44 from wetzel-cam/master
+download: 1872ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/kitten-tracker/repo/src/main/java/com/kittentracker/KittenPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash lXv-qFjSeyfK039UOALKm8DyEyjSlwq29oJ0APxG-rk from commit 150ad6c7148fe5b1659410a72c765a4b576201ab
+build: 4705ms
+upload: 7ms

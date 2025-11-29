@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/more-bank-fillers/repo'...
+HEAD is now at 157135b removed brown background from all images to work with resource packs. set hidden bank filler inv model
+download: 1540ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 345ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 3sbSyUZphvA2JRlqgae51Unt0LWl9zfVuAFDztlFsd4 from commit 157135bad533332c0f21dbc77778740b57b69b8b
+build: 574ms
+upload: 58ms

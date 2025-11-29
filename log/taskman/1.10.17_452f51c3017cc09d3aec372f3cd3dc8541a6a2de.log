@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/taskman/repo'...
+HEAD is now at 452f51c fix: deal with broken image urls
+download: 1438ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash KvUFkZ7wMI84SMsWOBeNzRqaw-OAEULC95eMe_QjzAw from commit 452f51c3017cc09d3aec372f3cd3dc8541a6a2de
+build: 6737ms
+upload: 11ms

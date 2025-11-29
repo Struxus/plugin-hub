@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/wasted-bank-space/repo'...
+HEAD is now at e6d4220 Merge pull request #30 from mcgeer/AuthorUpdate
+download: 1709ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/wasted-bank-space/repo/src/main/java/com/wastedbankspace/ui/overlay/StorageItemOverlay.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 438ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash NkHxzZdGMGg4tG7acEFRBhwKA6K_uhxSKBlyEa_nx1w from commit e6d4220c0340f18fe0173bd0459d55aebd3494b4
+build: 720ms
+upload: 60ms

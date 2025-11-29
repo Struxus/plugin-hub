@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/identificator/repo'...
+HEAD is now at e5c4692 Update version to 1.4
+download: 1876ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash PouKf56-x1AJZSN1VeAJRyvtrUmck9QZ4IJoRQugCeE from commit e5c46922c3c829fd308148031862088e80e77a20
+build: 5117ms
+upload: 9ms

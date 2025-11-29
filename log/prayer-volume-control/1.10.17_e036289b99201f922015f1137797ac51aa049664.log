@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/prayer-volume-control/repo'...
+HEAD is now at e036289 Create LICENSE
+download: 1299ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 286ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash DtsXgYJLOoTVMhEMG407bepDaNgkAasZeKUEPO2XyjM from commit e036289b99201f922015f1137797ac51aa049664
+build: 507ms
+upload: 7ms

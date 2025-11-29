@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/monkey-metrics/repo'...
+HEAD is now at 125dd37 Bumped version to 1.0.2
+download: 1656ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash EcUgHZ8KezHimWQpXzckyHeDn9zppUaf_0s04cJrezU from commit 125dd372570d604e7976831ca4b58b07954962fb
+build: 6722ms
+upload: 8ms

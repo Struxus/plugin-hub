@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/set-timer/repo'...
+HEAD is now at 45a47eb Bump Version to 2.0.0
+download: 1437ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash BaS71wZpRtqtgyQzjWzBZRQsg3Ich3ZeLpG9JmTWCp0 from commit 45a47eb32763087006459e43e865975fdace68fe
+build: 5105ms
+upload: 8ms

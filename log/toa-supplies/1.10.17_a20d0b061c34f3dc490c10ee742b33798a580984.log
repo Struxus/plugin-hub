@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/toa-supplies/repo'...
+HEAD is now at a20d0b0 Update runelite-plugin.properties
+download: 1351ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash cVvegftptb_PiS-Xa9bGN5lv4p6-t_XBgh-6pNc4SNA from commit a20d0b061c34f3dc490c10ee742b33798a580984
+build: 3375ms
+upload: 7ms

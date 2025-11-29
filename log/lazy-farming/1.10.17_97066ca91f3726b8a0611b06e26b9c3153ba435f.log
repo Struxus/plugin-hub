@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/lazy-farming/repo'...
+HEAD is now at 97066ca Add files via upload
+download: 1811ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 673ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash TX0u8D6ECkTN1oWBuHQzFrhnX0RYEscg05GeCBfvg-I from commit 97066ca91f3726b8a0611b06e26b9c3153ba435f
+build: 906ms
+upload: 12ms

@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/cbow-animation-stall/repo'...
+HEAD is now at a41df4d Create LICENSE
+download: 1268ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 308ms
+3 actionable tasks: 3 executed
+built jar with hash gZm0Tf-TNevaZhgZD7NnFV7zU3Yawgyi9NcPwEisn4I from commit a41df4d98e7008dfb9a416b4ffd4b3b958032537
+build: 434ms
+upload: 8ms

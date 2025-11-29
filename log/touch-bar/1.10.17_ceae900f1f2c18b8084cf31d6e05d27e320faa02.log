@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/touch-bar/repo'...
+HEAD is now at ceae900 Merge pull request #13 from PatrickKocken/github-actions/update-native-library
+download: 1726ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 437ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash enF8L4JLhSDaAihtcHo9wWkX86LuXxbPw2PB30FcLY4 from commit ceae900f1f2c18b8084cf31d6e05d27e320faa02
+build: 706ms
+upload: 8ms

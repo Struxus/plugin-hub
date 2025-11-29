@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/basqh/repo'...
+HEAD is now at d18d7f2 Merge pull request #18 from SkylerPIlot/resource_fix
+download: 1707ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/basqh/repo/src/main/java/com/queuehelper/BASPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /tmp/pluginhub-package8259605764930081814/basqh/repo/src/main/java/com/queuehelper/BasQueuePanel.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 20RrVCPV3dSFqXNIrr_bSRaLU_fNFcTQnvbRimKtBAA from commit d18d7f24d5f79496f89209ca33ee468dfe920a26
+build: 4000ms
+upload: 10ms

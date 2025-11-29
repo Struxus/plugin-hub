@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/pcrewards/repo'...
+HEAD is now at ca7c7b6 Version 1.2.2 Changes: - Fixed enum naming
+download: 1721ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 344ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash HsCxXDlB0nf5KQtv9Uva8NL7q9R4kRhggZ97KT4ot3w from commit ca7c7b6a43f0fc80e51e3b1be9a29619b50c6e24
+build: 555ms
+upload: 7ms

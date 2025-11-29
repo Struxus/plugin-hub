@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/volcanic-mine/repo'...
+HEAD is now at 220db26 Merge branch 'update'
+download: 1286ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 377ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 3taNJpIjMpFR_kNKJCVYK3Y-_GtVLg5EAHcprFnMa4c from commit 220db26f907e2d98d34a4f969e16a7034fa0d956
+build: 629ms
+upload: 9ms

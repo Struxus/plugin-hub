@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/poh-storage/repo'...
+HEAD is now at 86f8cb0 update RL version
+download: 1330ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 14s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash GFaoHewgNRUcP0G93xEwmp_Jv3zmedGuQpR-m_hCjiY from commit 86f8cb00f3166dd93852e76d9e0ea5b369564163
+build: 14902ms
+upload: 8ms

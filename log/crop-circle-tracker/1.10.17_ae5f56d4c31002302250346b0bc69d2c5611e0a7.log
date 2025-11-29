@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/crop-circle-tracker/repo'...
+HEAD is now at ae5f56d Bump version to 1.2.1
+download: 2809ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/crop-circle-tracker/repo/src/main/java/cropcircletracker/WorldHopper.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 409ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 1YA0UCUMGJs0EZDrAGfeXS1QxrTzabhNoBucfZcZ4Js from commit ae5f56d4c31002302250346b0bc69d2c5611e0a7
+build: 602ms
+upload: 11ms

@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/examine-tooltip/repo'...
+HEAD is now at a8f933f Change version number to 1.4.6
+download: 1446ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/examine-tooltip/repo/src/main/java/com/examinetooltip/ExamineTooltipOverlay.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash YvB_PdTxwPBqf7LKEo4KGdDbZ6xcg429c18SQ4egdB8 from commit a8f933ff418d2e78571dae4fc24f248eb7057bbc
+build: 3297ms
+upload: 14ms

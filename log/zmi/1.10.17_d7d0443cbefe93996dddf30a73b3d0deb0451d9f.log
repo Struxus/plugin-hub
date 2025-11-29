@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/zmi/repo'...
+HEAD is now at d7d0443 ZMI scenery hider
+download: 1274ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 294ms
+3 actionable tasks: 3 executed
+built jar with hash JSx1mEItIuauXc8K3Z7AttvinlWOfVlXJW4zPxeG_yA from commit d7d0443cbefe93996dddf30a73b3d0deb0451d9f
+build: 533ms
+upload: 8ms

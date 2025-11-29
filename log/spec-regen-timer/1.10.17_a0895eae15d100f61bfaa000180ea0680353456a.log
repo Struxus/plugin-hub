@@ -1,0 +1,24 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/spec-regen-timer/repo'...
+HEAD is now at a0895ea set eldritch nm staff back to 75
+download: 1688ms
+
+> Configure project :
+Deprecated: accessing repo.runelite.net without tls
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 320ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+avoid client.getVar, prefer client.getVarbitValue
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash byl_Gxura2a2VQnhpFdwM5639jfYYSKqsMivqWG9zt8 from commit a0895eae15d100f61bfaa000180ea0680353456a
+build: 574ms
+upload: 10ms

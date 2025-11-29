@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/lootbag-utilities/repo'...
+HEAD is now at e921770 Add support for divine rune pouch
+download: 1706ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/lootbag-utilities/repo/src/main/java/com/example/lootbagUtilities/LootbagUtilities.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 4d23Z9dS1dl4lNXn7Db3EzalUNQEfCbfu90DFjEf2Mk from commit e9217701f8c2cc18bc7e5d9c809eebe9374524e1
+build: 1891ms
+upload: 17ms

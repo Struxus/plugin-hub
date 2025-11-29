@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/zero-deaths/repo'...
+HEAD is now at 2925726 KK - New function URL & death on plugin off added back
+download: 1287ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 291ms
+3 actionable tasks: 3 executed
+built jar with hash Vvh4H36cBzoQd89IqrA4eOC36UqzEwDVKFlTWqEizEo from commit 2925726c2bcc8089dd11f034c860d8d6326e1eb5
+build: 445ms
+upload: 8ms

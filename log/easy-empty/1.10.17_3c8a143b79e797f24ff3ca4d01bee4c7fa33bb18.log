@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/easy-empty/repo'...
+HEAD is now at 3c8a143 v1.3.1 - Update version numbers
+download: 1298ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/easy-empty/repo/src/main/java/com/easyEmpty/EasyEmptyPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 317ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash O3b9VVAgd8r0zpDYY1tO78PrHNeBYoSXmy7x1GrK340 from commit 3c8a143b79e797f24ff3ca4d01bee4c7fa33bb18
+build: 460ms
+upload: 9ms

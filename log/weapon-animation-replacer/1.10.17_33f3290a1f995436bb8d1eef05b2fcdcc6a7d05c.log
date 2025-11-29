@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/weapon-animation-replacer/repo'...
+HEAD is now at 33f3290 Move projectiles to data.json. Use ids instead of list index for identifying projectiles. Fix some projectile data. Other small changes.
+download: 1394ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 832ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash nA9lP6TbObla-5AWAYArAyG0aX2iQzIfagHGIWfs78Y from commit 33f3290a1f995436bb8d1eef05b2fcdcc6a7d05c
+build: 1128ms
+upload: 9ms

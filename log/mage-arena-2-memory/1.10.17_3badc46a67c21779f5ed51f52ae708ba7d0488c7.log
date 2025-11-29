@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/mage-arena-2-memory/repo'...
+HEAD is now at 3badc46 update
+download: 1823ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/mage-arena-2-memory/repo/src/main/java/com/hzy/ma2memory/MageArena2MemoryPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash vmEdTtI_bGNyHkM6-Xy3XXraUbIuQ4-ngcKRYbC2oUU from commit 3badc46a67c21779f5ed51f52ae708ba7d0488c7
+build: 1335ms
+upload: 9ms

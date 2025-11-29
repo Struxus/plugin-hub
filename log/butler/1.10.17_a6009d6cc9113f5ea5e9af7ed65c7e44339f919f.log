@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/butler/repo'...
+HEAD is now at a6009d6 make sure everything is unregistered and removed in shutdown
+download: 1683ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash iJJmXBD9vTNs_GI5xsYBIi3QPm7tIfmWK_lDSX7cse4 from commit a6009d6cc9113f5ea5e9af7ed65c7e44339f919f
+build: 4371ms
+upload: 11ms

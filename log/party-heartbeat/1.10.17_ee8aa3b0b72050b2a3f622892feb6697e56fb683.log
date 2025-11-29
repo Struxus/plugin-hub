@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/party-heartbeat/repo'...
+HEAD is now at ee8aa3b Update README.md
+download: 1780ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 348ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash wZ2bZvWaQWEyz17dvi-smNeVZRn1_uBiH3pO8utQT-4 from commit ee8aa3b0b72050b2a3f622892feb6697e56fb683
+build: 579ms
+upload: 9ms

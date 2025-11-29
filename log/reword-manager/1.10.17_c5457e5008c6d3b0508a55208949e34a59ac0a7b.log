@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/reword-manager/repo'...
+HEAD is now at c5457e5 fix checkMessage
+download: 1940ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 9s
+3 actionable tasks: 3 executed
+built jar with hash TkLD2rS3FP04J8AvFAjp_-9a1o_korrjkJzLeHM4_NU from commit c5457e5008c6d3b0508a55208949e34a59ac0a7b
+build: 9421ms
+upload: 7ms

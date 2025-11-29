@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/player-highlighter/repo'...
+HEAD is now at 431ae82 Create LICENSE
+download: 1915ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 987ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 4Uu7zCq9lEpPSpcrQfknlQZP8X56h1_yOzsxrmDCPbo from commit 431ae825d8acfef42de692378ec7ae78da1cfa07
+build: 1360ms
+upload: 9ms

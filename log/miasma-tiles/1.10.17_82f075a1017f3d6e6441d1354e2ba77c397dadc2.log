@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/miasma-tiles/repo'...
+HEAD is now at 82f075a Miasma tiles plugin
+download: 1714ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash j8GQKcEUah0_nbLCzGqxpEqVIad7Am0jQNkmoehM5lA from commit 82f075a1017f3d6e6441d1354e2ba77c397dadc2
+build: 1499ms
+upload: 7ms

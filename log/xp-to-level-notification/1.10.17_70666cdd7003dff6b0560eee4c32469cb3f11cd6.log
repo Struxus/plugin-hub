@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/xp-to-level-notification/repo'...
+HEAD is now at 70666cd Fix error with virtual levels
+download: 1376ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash YcE8cS-l2c2BLSX2kJ7lrkOlt8E9tYRPBsCCTAcbLNI from commit 70666cdd7003dff6b0560eee4c32469cb3f11cd6
+build: 5842ms
+upload: 7ms

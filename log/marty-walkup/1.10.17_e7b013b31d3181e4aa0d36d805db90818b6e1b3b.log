@@ -1,0 +1,17 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/marty-walkup/repo'...
+HEAD is now at e7b013b Create LICENSE
+download: 1970ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh OkHttpClients - always @Inject the client's OkHttpClient
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash cmfxi09eLeOeeU1RmqeLzxltNAKFXcZf0goP181DKGM from commit e7b013b31d3181e4aa0d36d805db90818b6e1b3b
+build: 6520ms
+upload: 21ms

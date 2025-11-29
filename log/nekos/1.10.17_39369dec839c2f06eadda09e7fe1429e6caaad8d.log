@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/nekos/repo'...
+HEAD is now at 39369de Added the option to change the opacity + inproved image scaling
+download: 1317ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash Ak8zEDsv1e31e1hf8eWYNVhsw87ZCLpiBz9vlOua1pk from commit 39369dec839c2f06eadda09e7fe1429e6caaad8d
+build: 2320ms
+upload: 7ms

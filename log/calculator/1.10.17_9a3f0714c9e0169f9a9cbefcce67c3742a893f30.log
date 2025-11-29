@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/calculator/repo'...
+HEAD is now at 9a3f071 add clear buttons C - Clears and resets the display. Clear History - Self explanatory, removes all items in the history.
+download: 1752ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 356ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash W6u__skHLpJXnTarRp7Bkslana6Bgi5LUKzUWVbdfcc from commit 9a3f0714c9e0169f9a9cbefcce67c3742a893f30
+build: 483ms
+upload: 9ms

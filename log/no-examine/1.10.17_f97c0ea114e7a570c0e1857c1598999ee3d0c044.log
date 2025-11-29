@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/no-examine/repo'...
+HEAD is now at f97c0ea Fix PoH remove option
+download: 1744ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash KYtW-C8BJk4qoZLr9TAZT71YQQ5FhO-or8i1lRHGni4 from commit f97c0ea114e7a570c0e1857c1598999ee3d0c044
+build: 6806ms
+upload: 10ms

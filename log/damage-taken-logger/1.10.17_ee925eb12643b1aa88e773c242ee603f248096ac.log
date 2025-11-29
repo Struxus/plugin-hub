@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/damage-taken-logger/repo'...
+HEAD is now at ee925eb Added Prayer to combat skill sum. Fixed combat restart.
+download: 1312ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+built jar with hash 6ROGPCtVoX1WsZhY4BlSp_C384DYpEySsv34RlBbbk4 from commit ee925eb12643b1aa88e773c242ee603f248096ac
+build: 2588ms
+upload: 6ms

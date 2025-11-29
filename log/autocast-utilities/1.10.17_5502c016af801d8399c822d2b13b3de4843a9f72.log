@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/autocast-utilities/repo'...
+HEAD is now at 5502c01 Update description
+download: 1517ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/autocast-utilities/repo/src/main/java/com/autocasting/AutocastingSubscriptions.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 501ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash L-kcypQd1KkjfSBDqSgYEel4FTWjgoO4xYi216q45pc from commit 5502c016af801d8399c822d2b13b3de4843a9f72
+build: 685ms
+upload: 7ms

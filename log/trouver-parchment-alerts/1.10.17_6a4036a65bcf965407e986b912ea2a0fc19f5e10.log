@@ -1,0 +1,20 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/trouver-parchment-alerts/repo'...
+HEAD is now at 6a4036a Added ancient sceptres
+download: 1351ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+built jar with hash 5SS1bjrDCiM1lAm9UiO0F2DRBJSADqP2J8ebAxrGkeM from commit 6a4036a65bcf965407e986b912ea2a0fc19f5e10
+build: 2630ms
+upload: 9ms

@@ -1,0 +1,32 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/input-recolor/repo'...
+HEAD is now at 80067fe Bump to 1.4.0
+download: 1756ms
+
+> Task :compileJava
+/tmp/pluginhub-package8259605764930081814/input-recolor/repo/src/main/java/com/smartchatinputcolor/SmartChatInputColorPlugin.java:72: warning: [deprecation] WidgetInfo in net.runelite.api.widgets has been deprecated
+		Widget inputWidget = client.getWidget(WidgetInfo.CHATBOX_INPUT);
+		                                      ^
+/tmp/pluginhub-package8259605764930081814/input-recolor/repo/src/main/java/com/smartchatinputcolor/SmartChatInputColorPlugin.java:72: warning: [deprecation] getWidget(WidgetInfo) in Client has been deprecated
+		Widget inputWidget = client.getWidget(WidgetInfo.CHATBOX_INPUT);
+		                           ^
+/tmp/pluginhub-package8259605764930081814/input-recolor/repo/src/main/java/com/smartchatinputcolor/SmartChatInputColorPlugin.java:217: warning: [deprecation] getAccountType() in Client has been deprecated
+		if (client.getAccountType() == AccountType.GROUP_IRONMAN) {
+		          ^
+/tmp/pluginhub-package8259605764930081814/input-recolor/repo/src/main/java/com/smartchatinputcolor/SmartChatInputColorPlugin.java:217: warning: [deprecation] AccountType in net.runelite.api.vars has been deprecated
+		if (client.getAccountType() == AccountType.GROUP_IRONMAN) {
+		                               ^
+4 warnings
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash soRw_M66g-6827Xbx5SewKXcQ2btfQT5kw3_D8wV2Ps from commit 80067fea18237040c0e7e8b7fdb69ed9ccf011b0
+build: 2922ms
+upload: 7ms

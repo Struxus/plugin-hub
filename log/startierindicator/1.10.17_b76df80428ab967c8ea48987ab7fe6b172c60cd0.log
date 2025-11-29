@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/startierindicator/repo'...
+HEAD is now at b76df80 Remove debug gamechat message
+download: 1676ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash mBwCh_vRge4ZIIGOLLv08MLDkHLTyN5-6lMWENLFQWQ from commit b76df80428ab967c8ea48987ab7fe6b172c60cd0
+build: 4357ms
+upload: 7ms

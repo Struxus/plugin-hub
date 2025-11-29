@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/wikisync/repo'...
+HEAD is now at 8246ef5 Don't get oldPlayerData from map access in submission, just pass explicit;y
+download: 1666ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 363ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash GshzSpu__sds4McNFluEqNJr2gOxlsLJEnLRP4OBVaM from commit 8246ef597be7554010737e8c47559b23d689410f
+build: 608ms
+upload: 8ms

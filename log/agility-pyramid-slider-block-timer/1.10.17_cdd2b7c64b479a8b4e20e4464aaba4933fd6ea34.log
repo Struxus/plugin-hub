@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/agility-pyramid-slider-block-timer/repo'...
+HEAD is now at cdd2b7c Gradle build fixes.
+download: 1824ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash -Fv96SgWUyF4rMERV0RYzE8mVqJNAC2nRl-o4u34ZbQ from commit cdd2b7c64b479a8b4e20e4464aaba4933fd6ea34
+build: 3106ms
+upload: 7ms

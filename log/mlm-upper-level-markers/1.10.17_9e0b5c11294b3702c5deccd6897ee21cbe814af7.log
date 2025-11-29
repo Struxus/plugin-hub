@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/mlm-upper-level-markers/repo'...
+HEAD is now at 9e0b5c1 Update rlVersion and pluginVersion
+download: 1327ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash VnhRpKEW7EqW7OhX4p0n8xpBPuItsEjzPx-WXikOXno from commit 9e0b5c11294b3702c5deccd6897ee21cbe814af7
+build: 3654ms
+upload: 9ms

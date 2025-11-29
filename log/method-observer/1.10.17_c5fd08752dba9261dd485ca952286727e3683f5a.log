@@ -1,0 +1,17 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/method-observer/repo'...
+HEAD is now at c5fd087 Update Method Observer to 1.0.3
+download: 1407ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 468ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh OkHttpClients - always @Inject the client's OkHttpClient
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash zRVqPCnN71L23zWOxjwCu3BMCiCyFZGqRJdjkml36UI from commit c5fd08752dba9261dd485ca952286727e3683f5a
+build: 684ms
+upload: 11ms

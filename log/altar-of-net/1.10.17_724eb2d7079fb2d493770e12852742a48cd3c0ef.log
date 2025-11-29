@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/altar-of-net/repo'...
+HEAD is now at 724eb2d final build for version 1.0.1
+download: 1391ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 319ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash LXQSnT5ptkgxCNwotpBFfNIT40DnD2kksW9FbJ6xz14 from commit 724eb2d7079fb2d493770e12852742a48cd3c0ef
+build: 433ms
+upload: 7ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/log-master/repo'...
+HEAD is now at ea93479 Merge pull request #14 from Alex-Banna/main
+download: 2739ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash Kw4pnTaBaaFQgZjgNuliq_M5NwRyofs_wwoSPmzeXA0 from commit ea93479c83362dd1ba885c7a6fa1284feea4867a
+build: 2635ms
+upload: 7ms

@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/clan-chat-warnings/repo'...
+HEAD is now at e25ea12 Bump to version 1.2.0
+download: 1343ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/clan-chat-warnings/repo/src/main/java/com/ClanChatWarnings/ClanChatWarningsPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 10s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash HV1N_eb9kpbei11y1rFX4BYcy6MGoDxRRG6DZ6Ohe0g from commit e25ea129a5e14341f75d9631d7b4d2a5234d5153
+build: 10672ms
+upload: 8ms

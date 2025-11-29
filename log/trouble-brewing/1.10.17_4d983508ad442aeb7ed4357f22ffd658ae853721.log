@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/trouble-brewing/repo'...
+HEAD is now at 4d98350 Merge branch 'main' of https://github.com/Biffo89/Trouble-Brewing
+download: 1299ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash gzreILkudO1-KqvM4_b109EXfv0hxgFA8OJttIPasPk from commit 4d983508ad442aeb7ed4357f22ffd658ae853721
+build: 4514ms
+upload: 7ms

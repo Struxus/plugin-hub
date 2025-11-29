@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/cox-scouter-external/repo'...
+HEAD is now at fa8c71a update to RL 1.8.22
+download: 1357ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/cox-scouter-external/repo/src/main/java/bbp/chambers/CoxScouterExternalPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 379ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+avoid client.getVar, prefer client.getVarbitValue
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash oFiBI4QpMMxPRt-_NrtXfmoXQiBNp2VyyCxNYSA5nLk from commit fa8c71ac0641f35f337ed1decd15b76339b771d1
+build: 522ms
+upload: 8ms

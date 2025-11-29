@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/toa-missing-pickaxe-indicator/repo'...
+HEAD is now at 021efe6 Change LICENSE to BSD-2
+download: 1397ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 321ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash gnEftWpcwCLPr-VsreALbegb0-F-LWZEPHSLawPUHVU from commit 021efe621735e56733d73e7d91519ea3a5cc08c0
+build: 574ms
+upload: 7ms

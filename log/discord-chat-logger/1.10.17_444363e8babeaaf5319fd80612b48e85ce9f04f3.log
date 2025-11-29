@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/discord-chat-logger/repo'...
+HEAD is now at 444363e Create LICENSE
+download: 2079ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash LidRvTtfxzJ77-DIjB0yYIt6ArSgreGC_yq4gqBxAEU from commit 444363e8babeaaf5319fd80612b48e85ce9f04f3
+build: 3621ms
+upload: 8ms

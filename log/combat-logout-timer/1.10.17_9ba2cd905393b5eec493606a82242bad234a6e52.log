@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/combat-logout-timer/repo'...
+HEAD is now at 9ba2cd9 Merge pull request #7 from LuxOG/logouttimer
+download: 1744ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash XBz4gqQ4qR-hAxpA7t9Xsf64-Hq6vS046JJ7ZSG1nsg from commit 9ba2cd905393b5eec493606a82242bad234a6e52
+build: 1365ms
+upload: 8ms

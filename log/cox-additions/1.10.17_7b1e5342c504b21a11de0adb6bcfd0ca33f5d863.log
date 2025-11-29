@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/cox-additions/repo'...
+HEAD is now at 7b1e534 Thieving: use Client#getVarbitValue
+download: 1286ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash fq4p66iX7Ozoh40LunoiTNB-IF9o60D4I50YW9_Mz-Q from commit 7b1e5342c504b21a11de0adb6bcfd0ca33f5d863
+build: 3964ms
+upload: 7ms

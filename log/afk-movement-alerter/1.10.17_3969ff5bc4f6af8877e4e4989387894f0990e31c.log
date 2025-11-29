@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/afk-movement-alerter/repo'...
+HEAD is now at 3969ff5 Remove unused 'WindowUtil', use client canvas for game window size, improve plugin properties (descriptions), remove unused code
+download: 1360ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/afk-movement-alerter/repo/src/main/java/com/aeimo/afkmovealert/AfkAlertPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash Ty-qzt39XcqoIDSC8K6wmwZRgps_GsE42psfUvRDhb8 from commit 3969ff5bc4f6af8877e4e4989387894f0990e31c
+build: 4468ms
+upload: 7ms

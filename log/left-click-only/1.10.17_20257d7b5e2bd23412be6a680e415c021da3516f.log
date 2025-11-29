@@ -1,0 +1,18 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/left-click-only/repo'...
+HEAD is now at 20257d7 move leftclick here
+download: 1733ms
+
+> Configure project :
+Deprecated: accessing repo.runelite.net without tls
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 265ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 4Pgorh-o4p_i4AlVBz0XPGOwQgtgxAi0eJM-8kKh2Pg from commit 20257d7b5e2bd23412be6a680e415c021da3516f
+build: 444ms
+upload: 9ms

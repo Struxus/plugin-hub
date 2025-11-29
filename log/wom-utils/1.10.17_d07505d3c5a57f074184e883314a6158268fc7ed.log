@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/wom-utils/repo'...
+HEAD is now at d07505d Remove usage of deprecated WidgetInfo and WidgetID (#20)
+download: 2917ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash aHBRwh-AuRTbRHRZk9QgJzH4Sfs8-heikywtCF7YDs8 from commit d07505d3c5a57f074184e883314a6158268fc7ed
+build: 2071ms
+upload: 11ms

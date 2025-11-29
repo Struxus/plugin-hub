@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/essence-pouch-health/repo'...
+HEAD is now at d18edcd enable by default
+download: 1386ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 327ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ONxKzdI4yKfnM0rNTTHCwDAu4q5qCcIc8vDkllBKu6o from commit d18edcd6473a02c717fce6636ff386b4e82edc66
+build: 492ms
+upload: 55ms

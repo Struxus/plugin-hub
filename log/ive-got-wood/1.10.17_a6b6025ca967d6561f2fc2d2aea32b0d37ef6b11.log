@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/ive-got-wood/repo'...
+HEAD is now at a6b6025 fixed bug where message displayed on inventory change but no xp drop
+download: 2761ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 3TYnw53CsRznijFP2sAgzxpqGNCkwBbFoCX2pIj4wxY from commit a6b6025ca967d6561f2fc2d2aea32b0d37ef6b11
+build: 3093ms
+upload: 7ms

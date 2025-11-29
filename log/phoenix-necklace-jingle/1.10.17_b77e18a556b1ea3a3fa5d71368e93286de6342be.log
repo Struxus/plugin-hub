@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/phoenix-necklace-jingle/repo'...
+HEAD is now at b77e18a Merge pull request #1 from Nope1252/add-license-1
+download: 1405ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 300ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 1F_xxYXo_ryGwWhxAAp0AK9DBq2hCyZBEfkYYdKtk-o from commit b77e18a556b1ea3a3fa5d71368e93286de6342be
+build: 516ms
+upload: 7ms

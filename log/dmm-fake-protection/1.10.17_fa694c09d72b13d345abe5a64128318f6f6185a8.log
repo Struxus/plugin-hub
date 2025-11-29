@@ -1,0 +1,20 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/dmm-fake-protection/repo'...
+HEAD is now at fa694c0 Create LICENSE
+download: 1670ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/dmm-fake-protection/repo/src/main/java/com/fakeProtection/FakeProtectionPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 318ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+built jar with hash 7f8RlQEzz4Nw_547ldIoWaciPeqniEb_LVLo1xhCHak from commit fa694c09d72b13d345abe5a64128318f6f6185a8
+build: 479ms
+upload: 11ms

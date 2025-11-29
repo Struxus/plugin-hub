@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/region-locker/repo'...
+HEAD is now at a3217ab gpu: add extended scene
+download: 1760ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash jjLRqOHxsw8rLvJO2DS4bh1M8HCutEjAzrhPjaYeSrE from commit a3217ab824c665e9ecd6c3af37541c273f337d6b
+build: 5615ms
+upload: 9ms

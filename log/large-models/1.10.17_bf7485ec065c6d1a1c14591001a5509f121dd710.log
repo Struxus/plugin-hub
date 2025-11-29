@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/large-models/repo'...
+HEAD is now at bf7485e Add license
+download: 2838ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash R1yAIfzHl-TZ0Mm1cEkLeOBt-hVxA8dVdcwLcHlp440 from commit bf7485ec065c6d1a1c14591001a5509f121dd710
+build: 3396ms
+upload: 7ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/boredgenerator/repo'...
+HEAD is now at 011401d hotfix: loading chunk glitch
+download: 1451ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 446ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash G_FDAEjVi2K3DUVSozmlDLGPMF4miigm-fTffrdVLs0 from commit 011401d940cb29cddd01017eb9fbfdd09ea42e5f
+build: 692ms
+upload: 17ms

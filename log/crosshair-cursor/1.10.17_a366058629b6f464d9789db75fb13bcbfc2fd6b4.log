@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/crosshair-cursor/repo'...
+HEAD is now at a366058 Merge branch 'master' of https://github.com/Thomas-gonzalez/crosshair-cursor
+download: 1336ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 0d4e_sEVPVuDvsqXhMGAol4HnU0D4b2tSOiJIbl9Zik from commit a366058629b6f464d9789db75fb13bcbfc2fd6b4
+build: 4139ms
+upload: 8ms

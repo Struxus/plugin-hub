@@ -1,0 +1,18 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/polybar-integration/repo'...
+HEAD is now at e96101e Bump version 1.1
+download: 1455ms
+
+> Configure project :
+Deprecated: accessing repo.runelite.net without tls
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash rY4T8tG3iqkXDz6QHa7KAWDU9pLXTt0xI-MSJkHLVys from commit e96101ed5d2199773301da39082797d05a7bf251
+build: 4423ms
+upload: 7ms

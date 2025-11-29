@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/emblem-trader-skull-timer/repo'...
+HEAD is now at ea661ab Update README.md
+download: 1683ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 1PJV-7Sr2O8P1atf2eswRBVYST9x5Ir5S5w5Grk5YEo from commit ea661abd89743f2d5a626992211f09409f570d5e
+build: 2864ms
+upload: 7ms

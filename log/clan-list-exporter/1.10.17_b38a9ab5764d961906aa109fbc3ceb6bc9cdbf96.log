@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/clan-list-exporter/repo'...
+HEAD is now at b38a9ab Merge pull request #2 from di-brian/addfulltimestamp
+download: 1314ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash Md8eycnTQcd547fMaGLJ4B5_vfzVQBXN0aKvMvKYwr0 from commit b38a9ab5764d961906aa109fbc3ceb6bc9cdbf96
+build: 3841ms
+upload: 7ms

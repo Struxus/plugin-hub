@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/cannon-be-gone/repo'...
+HEAD is now at 667577d Add cannon parts
+download: 1360ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 20s
+3 actionable tasks: 3 executed
+built jar with hash _PZSgh5M-r26tPdgwwCSflde13WQ0-0BQs1ozsXqr3w from commit 667577dd199fcca617e4a7d0f19328c9e9deb5b1
+build: 20289ms
+upload: 8ms

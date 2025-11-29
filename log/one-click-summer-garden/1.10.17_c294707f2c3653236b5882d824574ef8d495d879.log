@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/one-click-summer-garden/repo'...
+HEAD is now at c294707 reformatting
+download: 1554ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash GjzDZqmd5nRwYue1qp8rCPPgcbnNhMIJukyu0AyMGYM from commit c294707f2c3653236b5882d824574ef8d495d879
+build: 3856ms
+upload: 10ms

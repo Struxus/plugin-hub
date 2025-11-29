@@ -1,0 +1,44 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/profit-tracker/repo'...
+HEAD is now at dcec5c2 Ignore ticks with deposit chest interactions (#11)
+download: 1406ms
+
+> Task :compileJava
+/tmp/pluginhub-package8259605764930081814/profit-tracker/repo/src/main/java/com/profittracker/ProfitTrackerGoldDrops.java:15: warning: [deprecation] WidgetInfo in net.runelite.api.widgets has been deprecated
+import static net.runelite.api.widgets.WidgetInfo.TO_CHILD;
+                                      ^
+/tmp/pluginhub-package8259605764930081814/profit-tracker/repo/src/main/java/com/profittracker/ProfitTrackerGoldDrops.java:16: warning: [deprecation] WidgetInfo in net.runelite.api.widgets has been deprecated
+import static net.runelite.api.widgets.WidgetInfo.TO_GROUP;
+                                      ^
+/tmp/pluginhub-package8259605764930081814/profit-tracker/repo/src/main/java/com/profittracker/ProfitTrackerGoldDrops.java:15: warning: [deprecation] WidgetInfo in net.runelite.api.widgets has been deprecated
+import static net.runelite.api.widgets.WidgetInfo.TO_CHILD;
+                                      ^
+/tmp/pluginhub-package8259605764930081814/profit-tracker/repo/src/main/java/com/profittracker/ProfitTrackerGoldDrops.java:16: warning: [deprecation] WidgetInfo in net.runelite.api.widgets has been deprecated
+import static net.runelite.api.widgets.WidgetInfo.TO_GROUP;
+                                      ^
+/tmp/pluginhub-package8259605764930081814/profit-tracker/repo/src/main/java/com/profittracker/ProfitTrackerGoldDrops.java:15: warning: [deprecation] WidgetInfo in net.runelite.api.widgets has been deprecated
+import static net.runelite.api.widgets.WidgetInfo.TO_CHILD;
+                                      ^
+/tmp/pluginhub-package8259605764930081814/profit-tracker/repo/src/main/java/com/profittracker/ProfitTrackerGoldDrops.java:16: warning: [deprecation] WidgetInfo in net.runelite.api.widgets has been deprecated
+import static net.runelite.api.widgets.WidgetInfo.TO_GROUP;
+                                      ^
+/tmp/pluginhub-package8259605764930081814/profit-tracker/repo/src/main/java/com/profittracker/ProfitTrackerGoldDrops.java:15: warning: [deprecation] WidgetInfo in net.runelite.api.widgets has been deprecated
+import static net.runelite.api.widgets.WidgetInfo.TO_CHILD;
+                                      ^
+/tmp/pluginhub-package8259605764930081814/profit-tracker/repo/src/main/java/com/profittracker/ProfitTrackerGoldDrops.java:16: warning: [deprecation] WidgetInfo in net.runelite.api.widgets has been deprecated
+import static net.runelite.api.widgets.WidgetInfo.TO_GROUP;
+                                      ^
+8 warnings
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 335ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash pVt-gaOpyXWKqNN8_pkQn8PB3D26E381zZCRdYkI0HQ from commit dcec5c2661428c3af0626b7e0b3fd9faaf0cb6c5
+build: 552ms
+upload: 9ms

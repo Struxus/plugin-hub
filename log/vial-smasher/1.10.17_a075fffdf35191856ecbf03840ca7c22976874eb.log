@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/vial-smasher/repo'...
+HEAD is now at a075fff Initial Code Commit
+download: 1324ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/vial-smasher/repo/src/main/java/com/infernostats/VialSmasherPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash R_D1L95rTDO_IM7rmugRQowfwOU9o8pl6rQqupwDdXA from commit a075fffdf35191856ecbf03840ca7c22976874eb
+build: 5950ms
+upload: 7ms

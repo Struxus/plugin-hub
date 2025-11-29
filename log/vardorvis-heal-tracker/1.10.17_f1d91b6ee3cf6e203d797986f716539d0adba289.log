@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/vardorvis-heal-tracker/repo'...
+HEAD is now at f1d91b6 Update README.md
+download: 1338ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+built jar with hash ddYn1dpXVvyR8gQxgaZ6iPmUQwMIGlmeE9Ra3PWvcOA from commit f1d91b6ee3cf6e203d797986f716539d0adba289
+build: 3766ms
+upload: 7ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/inferno-autosplitter/repo'...
+HEAD is now at f7c351b Adjusted description text
+download: 1601ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash HyuzlFSuADLgu-ya5H221TdBQf6efzmKWP_LHy4cOns from commit f7c351b9f36baf210aeef3034bc6155177a326b9
+build: 2728ms
+upload: 15ms

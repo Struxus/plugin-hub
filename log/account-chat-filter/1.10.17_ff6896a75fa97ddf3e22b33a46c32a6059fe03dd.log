@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/account-chat-filter/repo'...
+HEAD is now at ff6896a Merge pull request #3 from chowder/master
+download: 1488ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 354ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash UrNuy59_mjaWpLFwPsMcItH0Wu-lUvkHV_La4XLt6R4 from commit ff6896a75fa97ddf3e22b33a46c32a6059fe03dd
+build: 479ms
+upload: 9ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/health-notifier/repo'...
+HEAD is now at e9f6d41 Make plugin compatible with Entity hider hide dead npcs and with people whose clients run at low fps. Also fixed typo and plugin name as it appears on the plugin hub.
+download: 1279ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash KUNZtqp1GZz-WZHctSNmL5lbOYvp9OhvYOEgaibrIc8 from commit e9f6d41e262e1a58195983223a9417f619b45eb8
+build: 4735ms
+upload: 7ms

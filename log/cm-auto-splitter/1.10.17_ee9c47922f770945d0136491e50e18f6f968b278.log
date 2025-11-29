@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/cm-auto-splitter/repo'...
+HEAD is now at ee9c479 Merge pull request #2 from Supalosa/supalosa/auto-reset
+download: 1730ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash xY0XpRifn5DI4KJ5SKZcKZgKSkYIOoXDq4RYDL8kga4 from commit ee9c47922f770945d0136491e50e18f6f968b278
+build: 3042ms
+upload: 10ms

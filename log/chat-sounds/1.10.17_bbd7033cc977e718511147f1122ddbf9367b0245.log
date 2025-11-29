@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/chat-sounds/repo'...
+HEAD is now at bbd7033 Merge pull request #3 from Notloc/fix-self-triggered-sounds-for-ironman
+download: 1368ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 349ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash bxbkJwf9cIZGMuX3wfX_qGhPCUeqFhbVe5l8yihej1o from commit bbd7033cc977e718511147f1122ddbf9367b0245
+build: 504ms
+upload: 6ms

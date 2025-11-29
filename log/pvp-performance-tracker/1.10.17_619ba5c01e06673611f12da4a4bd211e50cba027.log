@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/pvp-performance-tracker/repo'...
+HEAD is now at 619ba5c Fix gson initialization
+download: 1916ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 753ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash t2CrD_-n6wxijFE_f0at8B8yPAg4AIa-UhFadGMeKeA from commit 619ba5c01e06673611f12da4a4bd211e50cba027
+build: 1000ms
+upload: 9ms

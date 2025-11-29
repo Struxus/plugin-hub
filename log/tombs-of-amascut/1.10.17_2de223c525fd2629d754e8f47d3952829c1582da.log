@@ -1,0 +1,26 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tombs-of-amascut/repo'...
+HEAD is now at 2de223c project: bump version 2.6.0
+download: 9553ms
+File "docs/scabaras/obelisks.gif" is skipped from the source archive as it would make it too big (22 MiB)
+File "docs/scabaras/addition.gif" is skipped from the source archive as it would make it too big (25 MiB)
+File "docs/scabaras/sequence.gif" is skipped from the source archive as it would make it too big (26 MiB)
+File "docs/scabaras/lights.gif" is skipped from the source archive as it would make it too big (26 MiB)
+File "docs/scabaras/matching.gif" is skipped from the source archive as it would make it too big (30 MiB)
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash IZ_KgJs4a2OPcDHhhBHvh95owF6tf7u33VDTk_MDNb4 from commit 2de223c525fd2629d754e8f47d3952829c1582da
+build: 2566ms
+upload: 51ms

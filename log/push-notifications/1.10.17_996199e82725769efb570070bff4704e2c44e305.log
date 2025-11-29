@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/push-notifications/repo'...
+HEAD is now at 996199e Push notifs - Add Pushover support (#10)
+download: 1712ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/push-notifications/repo/src/main/java/dekvall/pushnotification/PushNotificationsPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash YRhJAUa6td2J699EdR-YfsVCuoc6O9PRP9RreyTFbjg from commit 996199e82725769efb570070bff4704e2c44e305
+build: 5340ms
+upload: 15ms

@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/dice/repo'...
+HEAD is now at 10fe31c add missing Metal mention
+download: 2677ms
+
+> Configure project :
+Deprecated: accessing repo.runelite.net without tls
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/dice/repo/src/main/java/com/dice/DicePlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 460ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash zNslTyFNPiwhwmBQHdg2xDNmcL19ZdhHZSskNPdbGOw from commit 10fe31cd5496e0fb8e48797db899282ec69e4ab4
+build: 727ms
+upload: 21ms

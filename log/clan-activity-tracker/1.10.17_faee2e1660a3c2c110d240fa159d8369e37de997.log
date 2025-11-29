@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/clan-activity-tracker/repo'...
+HEAD is now at faee2e1 Merge pull request #7 from YvesW/ArrayIndexOutOfBoundsException-workaround
+download: 1329ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 338ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash phvsxd5E8II5P1ELMDQ93quYzDpSOZeFMDUklRnZVRk from commit faee2e1660a3c2c110d240fa159d8369e37de997
+build: 496ms
+upload: 7ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/rogues-den/repo'...
+HEAD is now at 3ece9e0 Remove references to removed events
+download: 1692ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash RHDQlkrLjh8HnyXXzznZZp98v7HzLOWsTjkz3B3vv4A from commit 3ece9e0401f5ebac9da2762015449d5e68bb0bfc
+build: 1839ms
+upload: 6ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/improved-tile-indicators/repo'...
+HEAD is now at 601439e Check for gpu before drawing npcs
+download: 1758ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 8s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash jNqGqP05DgEoHwD_EdKxOxcoRfKMTbJ4iOkzcGmJ-qM from commit 601439ef2f3440c7bafbe2c6409813668be2e449
+build: 9091ms
+upload: 15ms

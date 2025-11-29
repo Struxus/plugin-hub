@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/jebscape/repo'...
+HEAD is now at 41ae282 Added additional checks to detect lack of connection to chat server
+download: 2744ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/jebscape/repo/src/main/java/com/jebscape/core/JebScapePlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 481ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash iI_q8o6PF90L9JcCI6-LXCKEpTYrLnqMgd1Buc5kvgw from commit 41ae282a35334cab5b8e8b44287bad48387a5072
+build: 674ms
+upload: 9ms

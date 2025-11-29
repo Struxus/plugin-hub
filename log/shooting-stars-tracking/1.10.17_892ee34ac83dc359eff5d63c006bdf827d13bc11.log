@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/shooting-stars-tracking/repo'...
+HEAD is now at 892ee34 Add smaller icon
+download: 1347ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/shooting-stars-tracking/repo/src/main/java/com/shootingstartracking/WorldHop.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 463ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash uz9DD_bKTbePm5vWAx7sesJ4s0RZTMALaAS9oPcGBxw from commit 892ee34ac83dc359eff5d63c006bdf827d13bc11
+build: 713ms
+upload: 8ms

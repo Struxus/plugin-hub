@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/amazeing-chest/repo'...
+HEAD is now at 99b379f Create LICENSE
+download: 1383ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 879ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash f0mJoIVBFpCqlnYmGw34-WkMZc9dzw0Y5crX1jF2EYE from commit 99b379fbdf35a9504b5beab37bb9cec5d0c4a654
+build: 1037ms
+upload: 7ms

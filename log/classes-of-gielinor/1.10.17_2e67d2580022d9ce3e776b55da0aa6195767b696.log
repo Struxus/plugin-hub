@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/classes-of-gielinor/repo'...
+HEAD is now at 2e67d25 v1.2.4: Removed a section of code which output the name of a prayer to the chat box each time it was clicked.
+download: 1308ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash dIj9Lj7EjAZTF6wDtawl7WGvDouTha5pdvt754J8pxc from commit 2e67d2580022d9ce3e776b55da0aa6195767b696
+build: 3433ms
+upload: 6ms

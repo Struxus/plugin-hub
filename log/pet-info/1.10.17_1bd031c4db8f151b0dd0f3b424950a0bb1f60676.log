@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/pet-info/repo'...
+HEAD is now at 1bd031c version bump
+download: 1707ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 7s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash eXYwL1IyqOkY0cxU3lvWKU5pVYmU7R3079ZAPvWwJNU from commit 1bd031c4db8f151b0dd0f3b424950a0bb1f60676
+build: 7796ms
+upload: 12ms

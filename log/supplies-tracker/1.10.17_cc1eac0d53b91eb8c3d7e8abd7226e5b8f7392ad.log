@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/supplies-tracker/repo'...
+HEAD is now at cc1eac0 update version to 3.0.3
+download: 1359ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash dZTL8RZrpqDQEzNAHedm1Gowap1-nFWsbcSmMHgN0HU from commit cc1eac0d53b91eb8c3d7e8abd7226e5b8f7392ad
+build: 6736ms
+upload: 8ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/nex-kc-helper/repo'...
+HEAD is now at 8d5ef25 Fixed defaults, added config option for fill colour, added hull markers back
+download: 1383ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash HnA0Hpw1pA4Ocka_SY6hRJlZnt6ngeUcDuRYJDPovrc from commit 8d5ef250a0304bcf2b6023308ed070258f476054
+build: 3451ms
+upload: 49ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/gemtracker/repo'...
+HEAD is now at 6b10e31 v1.0 commit
+download: 1676ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 434ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash qw3QIbK1W8_HO9Ob0mA6KCVQpsx_BnZ_L4PYnV1VMuE from commit 6b10e31fe7ed16451afe657277a1f9562b4a9826
+build: 644ms
+upload: 7ms

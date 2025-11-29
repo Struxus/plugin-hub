@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/music-replacer/repo'...
+HEAD is now at 46cc3de Merge pull request #21 from alowaniak/Test
+download: 1774ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 9s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash u13VjirKQOr7uE6LqfqxPU55RBh3QPs5hQUCVeiEivE from commit 46cc3de38a73ccbbaec0f301b0db579f074e21fd
+build: 10433ms
+upload: 61ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/zom-moleman-mode/repo'...
+HEAD is now at 66b8c83 Fix the gradle issues
+download: 1865ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 367ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash f4sNJun7LwVbzW4YN5WOP2cDyqQqJceX_eDlK0GZvB4 from commit 66b8c831a3e9070181f8dadc006eecbd9cf6640d
+build: 764ms
+upload: 6ms

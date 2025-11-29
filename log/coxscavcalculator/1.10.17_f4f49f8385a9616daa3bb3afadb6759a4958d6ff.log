@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/coxscavcalculator/repo'...
+HEAD is now at f4f49f8 Update runelite-plugin.properties
+download: 1307ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/coxscavcalculator/repo/src/main/java/com/coxscavcalculator/CoxScavCalculatorPanel.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 1W_YwMZjIfQOySj781XqphwAYJGWFoGRZ7U97-dM93E from commit f4f49f8385a9616daa3bb3afadb6759a4958d6ff
+build: 5499ms
+upload: 7ms

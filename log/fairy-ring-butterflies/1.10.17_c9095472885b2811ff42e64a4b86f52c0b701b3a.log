@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/fairy-ring-butterflies/repo'...
+HEAD is now at c909547 adding new Mount Quidamortem ring to the biome list
+download: 1745ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 799ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash FI8QNA1Fc0SNarxWryRf34YIln-prHqiKREV8kLq_8M from commit c9095472885b2811ff42e64a4b86f52c0b701b3a
+build: 996ms
+upload: 6ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/whos-gonna-poop/repo'...
+HEAD is now at cf93a26 remove error log
+download: 1365ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 383ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash sIAT8-vNXgCfTWGdzVX_745x-pO8SPSsxjyFgf2CUSc from commit cf93a26734809fbdd37e513f7563259ba967f7c9
+build: 657ms
+upload: 7ms

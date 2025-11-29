@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/keybinds-overlay/repo'...
+HEAD is now at ccde374 Update readme
+download: 1739ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 400ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash Ht0h7sJlb8tcWmsF4inDSb8vXoLHaU8C4iQLbWCRplU from commit ccde3741496bd6927db70de90c545ad6e4cf1ed5
+build: 607ms
+upload: 9ms

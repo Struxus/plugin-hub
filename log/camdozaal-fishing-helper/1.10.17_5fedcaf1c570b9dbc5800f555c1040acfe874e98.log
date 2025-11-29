@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/camdozaal-fishing-helper/repo'...
+HEAD is now at 5fedcaf suggestion: disable functionality outside of the Camdozaal regions
+download: 1303ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 447ms
+3 actionable tasks: 3 executed
+built jar with hash zvEfXPE4JID7Epf5q9q504aCw9nT1kiWu3uYeFRwNkY from commit 5fedcaf1c570b9dbc5800f555c1040acfe874e98
+build: 611ms
+upload: 6ms

@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/high-alc-highlight/repo'...
+HEAD is now at 849c087 Merge pull request #15 from bloogeyz/better_ironman_logic
+download: 1448ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/high-alc-highlight/repo/src/main/java/com/highalchighlight/HighAlcHighlightOverlay.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 352ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash NDrx_bavSuarxynnAiunqI3kOCLWy8pAUqev2012mLw from commit 849c0878f9f94c163a803fe6870f2e318c0a27d4
+build: 534ms
+upload: 8ms

@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/instant-inventory/repo'...
+HEAD is now at f0e00f4 Update changelog
+download: 2885ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 619ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash jo-MPfCv-ZPwJgj_MYMchkygadRuMYdPgF1wfgGaiiQ from commit f0e00f49f41769b8290ae3e7a53db6338010b449
+build: 831ms
+upload: 11ms

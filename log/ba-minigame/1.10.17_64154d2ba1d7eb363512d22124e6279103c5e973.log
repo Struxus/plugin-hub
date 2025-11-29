@@ -1,0 +1,20 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/ba-minigame/repo'...
+HEAD is now at 64154d2 Update to 1.70
+download: 1304ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+built jar with hash WvgdJAhfn4e07KaCevRA2ed8OarJnpk7sGr2_am975o from commit 64154d2ba1d7eb363512d22124e6279103c5e973
+build: 6426ms
+upload: 9ms

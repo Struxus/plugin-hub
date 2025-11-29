@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/spirit-tree-menu/repo'...
+HEAD is now at c1e7cf6 Updates to support new Spirit Tree location
+download: 1265ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/spirit-tree-menu/repo/src/main/java/com/spirit/SpiritTreeMenuPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 317ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 6B4IOmJYnfx70CEfXzacDiwdMzJFfKSbMoZnlQE5JL4 from commit c1e7cf69b99b8541b3807fc41367ea7c6ed3e242
+build: 557ms
+upload: 9ms

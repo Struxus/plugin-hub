@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/bank-diff/repo'...
+HEAD is now at 5ecf03e semi-fix menu entry stuff
+download: 1768ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 674ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash oi5Utt6tXGE5HMGqa_QYFi3xOadOVdaHm5-4T3zwq3w from commit 5ecf03ef6878be02ed8cb9745fb4e003b691ecc9
+build: 831ms
+upload: 9ms

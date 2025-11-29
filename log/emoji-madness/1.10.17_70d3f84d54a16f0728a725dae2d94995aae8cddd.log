@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/emoji-madness/repo'...
+HEAD is now at 70d3f84 Create LICENSE
+download: 2017ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 776ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+ChatMessageManager.update is a no-op
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 6bzOoCNKKw472Yvg0FIz0hMS9hmhz16gDB9-6J-xYjM from commit 70d3f84d54a16f0728a725dae2d94995aae8cddd
+build: 1215ms
+upload: 11ms

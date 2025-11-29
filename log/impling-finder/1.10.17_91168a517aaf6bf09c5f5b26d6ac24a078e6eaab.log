@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/impling-finder/repo'...
+HEAD is now at 91168a5 Remove comments, shorten Tree Gnome Village and Stronghold region values
+download: 1299ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 475ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash BbR42FR0LNk7nrLY6kGhtJbnH_WWbN9w9Zv_FT3SdqE from commit 91168a517aaf6bf09c5f5b26d6ac24a078e6eaab
+build: 660ms
+upload: 7ms

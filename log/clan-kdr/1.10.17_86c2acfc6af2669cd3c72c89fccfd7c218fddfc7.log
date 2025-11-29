@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/clan-kdr/repo'...
+HEAD is now at 86c2acf Merge pull request #4 from di-brian/pvpWorldFix
+download: 1377ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 316ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash DTdMqe5FdqHoN31__DZp3KT6DBKNCNM61yJIjY7ZyVU from commit 86c2acfc6af2669cd3c72c89fccfd7c218fddfc7
+build: 459ms
+upload: 7ms

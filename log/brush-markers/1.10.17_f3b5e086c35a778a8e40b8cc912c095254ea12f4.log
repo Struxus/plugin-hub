@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/brush-markers/repo'...
+HEAD is now at f3b5e08 1.6.36 api change compatibility
+download: 1295ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash aXdxWneXwv0TeSqsnFCO6kScSZqADA3o3Zi0RTwHr0E from commit f3b5e086c35a778a8e40b8cc912c095254ea12f4
+build: 4020ms
+upload: 8ms

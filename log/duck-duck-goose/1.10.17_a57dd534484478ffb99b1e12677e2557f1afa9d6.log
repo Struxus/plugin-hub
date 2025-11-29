@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/duck-duck-goose/repo'...
+HEAD is now at a57dd53 Merge remote-tracking branch 'origin/master'
+download: 1426ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash uFO7s0vVMBKN65-9WQkD3XlYlymGcu6kKzRRA_xvaNU from commit a57dd534484478ffb99b1e12677e2557f1afa9d6
+build: 5079ms
+upload: 7ms

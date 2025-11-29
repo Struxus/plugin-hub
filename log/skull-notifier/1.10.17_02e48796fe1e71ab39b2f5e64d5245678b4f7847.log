@@ -1,0 +1,18 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/skull-notifier/repo'...
+HEAD is now at 02e4879 change support url
+download: 2709ms
+
+> Configure project :
+Deprecated: accessing repo.runelite.net without tls
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash Yg-6Cp7eJxLWEcDhGpy1C742wuYedqcKdixduKutVJU from commit 02e48796fe1e71ab39b2f5e64d5245678b4f7847
+build: 6831ms
+upload: 9ms

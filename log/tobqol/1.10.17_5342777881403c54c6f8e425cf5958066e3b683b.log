@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tobqol/repo'...
+HEAD is now at 5342777 v1.2.0 - green ball handling adjustment and fixes
+download: 1876ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/tobqol/repo/src/main/java/com/tobqol/rooms/verzik/VerzikHandler.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash WBjwtSM7exJq6d1G6-zZF5gXFLbRGnXJIiRGiN-cGrM from commit 5342777881403c54c6f8e425cf5958066e3b683b
+build: 5082ms
+upload: 14ms

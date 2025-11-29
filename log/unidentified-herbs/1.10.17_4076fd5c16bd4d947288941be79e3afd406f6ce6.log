@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/unidentified-herbs/repo'...
+HEAD is now at 4076fd5 hide the contents of the herb sack
+download: 1762ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 6qwr7sTNMSlyhj3kyji4NlfZ8yk6XUh9MLa4hwMQnCY from commit 4076fd5c16bd4d947288941be79e3afd406f6ce6
+build: 1439ms
+upload: 7ms

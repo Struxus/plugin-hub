@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/ring-of-forging-helper/repo'...
+HEAD is now at a6390dd Merge branch 'master' of https://github.com/asundr/rof-helper
+download: 1308ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash SoVPM0hMc7d6ePbcO5kkkTibZSgmxBaTseZB4kTh2i0 from commit a6390ddc7a86d06272a66fe9994c98ebae4e07c7
+build: 3834ms
+upload: 9ms

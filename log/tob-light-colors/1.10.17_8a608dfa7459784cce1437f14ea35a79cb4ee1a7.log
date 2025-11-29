@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tob-light-colors/repo'...
+HEAD is now at 8a608df fixed incorrect tob chest recolour
+download: 1347ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 310ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash f7d7irDgQeB7u57hox38ZXE_FKqJMHc5_3qaMWSykwc from commit 8a608dfa7459784cce1437f14ea35a79cb4ee1a7
+build: 562ms
+upload: 8ms

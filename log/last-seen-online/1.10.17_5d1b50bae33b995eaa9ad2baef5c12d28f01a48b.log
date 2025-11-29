@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/last-seen-online/repo'...
+HEAD is now at 5d1b50b Release v1.0.2
+download: 1702ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/last-seen-online/repo/src/main/java/com/molopl/plugins/lastseen/LastSeenPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 6HAhmX0x1qOGneHyRQEFrxycc0l2r2ZxQ-EE8am2PQM from commit 5d1b50bae33b995eaa9ad2baef5c12d28f01a48b
+build: 4721ms
+upload: 8ms

@@ -1,0 +1,18 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/exchange-logger/repo'...
+HEAD is now at d289dbc Merge pull request #2 from 1xelerate/fix/hardcoded-windows-paths
+download: 1404ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash Reb69EzR-PNrhwK7SWoR2WuSAURsG8AT5X2hZlWLonE from commit d289dbc9b16882dd5160e5abc0bfb319ead2188d
+build: 3553ms
+upload: 7ms

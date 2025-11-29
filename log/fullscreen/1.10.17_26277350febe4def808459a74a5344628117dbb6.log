@@ -1,0 +1,18 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/fullscreen/repo'...
+HEAD is now at 2627735 move fullscreen here
+download: 1984ms
+
+> Configure project :
+Deprecated: accessing repo.runelite.net without tls
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 244ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash jwZ3FFmTELgBhUnQw7E0hasDbn0cOnXC1kvA4qy3gH0 from commit 26277350febe4def808459a74a5344628117dbb6
+build: 414ms
+upload: 9ms

@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/ban-list/repo'...
+HEAD is now at 93d0582 Update BanListPlugin.java
+download: 1365ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/ban-list/repo/src/main/java/com/banlist/BanListPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 301ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash _QWk4NzSAcoUPK9xTjbU-0DIUm4bqIZAVWFtCUlR6Hk from commit 93d05825e7daedea1ad87aa443fe4f150ea30d3f
+build: 407ms
+upload: 9ms

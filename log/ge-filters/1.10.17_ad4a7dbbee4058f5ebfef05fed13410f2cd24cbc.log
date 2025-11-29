@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/ge-filters/repo'...
+HEAD is now at ad4a7db Fixed issue with getVarpId, fixed bug involving quantity input being ignored.
+download: 1294ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 531ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash b9gw3SvmzsqrCCSf9CNm2n3xopNU2XWbngZaH4PJOIw from commit ad4a7dbbee4058f5ebfef05fed13410f2cd24cbc
+build: 712ms
+upload: 8ms

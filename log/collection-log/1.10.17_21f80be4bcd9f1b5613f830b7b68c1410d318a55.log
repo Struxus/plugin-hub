@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/collection-log/repo'...
+HEAD is now at 21f80be move random item picker tab
+download: 2120ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash RiNQ17_M-BeqqRJYflD-3f8J_QUtXP_ghzfR4Dh-YxM from commit 21f80be4bcd9f1b5613f830b7b68c1410d318a55
+build: 3566ms
+upload: 9ms

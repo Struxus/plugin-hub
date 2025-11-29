@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/ultimate-vm/repo'...
+HEAD is now at 02e2445 Merge pull request #21 from rtaylor4444/game-updates-8-8-23
+download: 1488ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 601ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash HLfSatgvWzd3BvZX9K8Zjj8ttwS0SFe7ANBaDeFJ--I from commit 02e244543a83631b806b0a19c5c874c0e01e56e9
+build: 908ms
+upload: 8ms

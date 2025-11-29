@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/clanmate-export/repo'...
+HEAD is now at 88f382f Rewrote with chat windows (#8)
+download: 1305ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/clanmate-export/repo/src/main/java/com/clanmate_export/ClanMateExportPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 421ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash zfADXPooqycRJ3iZ69u8abqtXG9cJi6SyatfpneLiig from commit 88f382fec07c47f33c127affe3d26d201ed13bdf
+build: 642ms
+upload: 7ms

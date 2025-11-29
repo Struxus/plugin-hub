@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/salve-amulet-checker/repo'...
+HEAD is now at 00800e9 Merge pull request #8 from NickSpaghetti/bug/FixCachedListInMystics
+download: 1418ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/salve-amulet-checker/repo/src/main/java/com/sac/managers/TobManager.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /tmp/pluginhub-package8259605764930081814/salve-amulet-checker/repo/src/main/java/com/sac/panel/SalveAmuletCheckerPanel.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 9s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 6-5ILP5AzS76QJbVhXNznHjU6LMchr1XziC4Fz5GV3U from commit 00800e9c3b2d163e8b9534b38fe171bca7b1056c
+build: 9902ms
+upload: 21ms

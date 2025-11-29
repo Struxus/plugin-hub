@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/friend-live-locations/repo'...
+HEAD is now at ba06564 Resizable Icons
+download: 1383ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/friend-live-locations/repo/src/main/java/com/livelocationsharing/LiveLocationSharingPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+avoid client.getVar, prefer client.getVarbitValue
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash d-5aWO3rbVpZjoYNPWd8sdqU5KZaE6Hqv3p_fPoMhRk from commit ba06564dbbdcc9b5c93d5a3a43c13479f1c18688
+build: 3478ms
+upload: 9ms

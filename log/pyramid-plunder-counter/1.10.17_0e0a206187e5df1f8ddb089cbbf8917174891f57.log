@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/pyramid-plunder-counter/repo'...
+HEAD is now at 0e0a206 Applied changes to drop rate mechanics
+download: 1467ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash hycp4Q9Fr8AMBghtUqqZfMhr7AW9Dmo-VM6ZYX8Kp3U from commit 0e0a206187e5df1f8ddb089cbbf8917174891f57
+build: 2780ms
+upload: 8ms

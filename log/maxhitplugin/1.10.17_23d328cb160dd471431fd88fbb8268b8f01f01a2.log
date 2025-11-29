@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/maxhitplugin/repo'...
+HEAD is now at 23d328c Update README.md
+download: 1437ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/maxhitplugin/repo/src/main/java/com/maxhit/MaxHitPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /tmp/pluginhub-package8259605764930081814/maxhitplugin/repo/src/main/java/com/maxhit/MaxHitOverlay.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 356ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+avoid client.getVar, prefer client.getVarbitValue
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 14jkcHZypP2mKkSc8v8TbgRBwtlhIqifJclO60kLQ5E from commit 23d328cb160dd471431fd88fbb8268b8f01f01a2
+build: 557ms
+upload: 6ms

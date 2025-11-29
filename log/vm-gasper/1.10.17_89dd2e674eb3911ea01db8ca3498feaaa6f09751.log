@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/vm-gasper/repo'...
+HEAD is now at 89dd2e6 Update runelite-plugin.properties
+download: 1469ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 306ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash YW7zWVU_6LFxSc14C9aC3wJQKAJ4mIh7rZuvEvFQvDM from commit 89dd2e674eb3911ea01db8ca3498feaaa6f09751
+build: 540ms
+upload: 7ms

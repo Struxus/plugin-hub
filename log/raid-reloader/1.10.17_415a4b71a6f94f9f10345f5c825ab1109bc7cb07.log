@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/raid-reloader/repo'...
+HEAD is now at 415a4b7 change support url
+download: 1679ms
+
+> Configure project :
+Deprecated: accessing repo.runelite.net without tls
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+avoid client.getVar, prefer client.getVarbitValue
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 6eBxDOHCQgmio0kuggCerdXynmF0S9DzZY2WFy3LElk from commit 415a4b71a6f94f9f10345f5c825ab1109bc7cb07
+build: 2758ms
+upload: 8ms

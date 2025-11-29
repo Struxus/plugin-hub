@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/prifddinas/repo'...
+HEAD is now at e0e435f remove wrong spikes
+download: 2005ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+icon.png is too high-resolution. It should be 48x72 px
+built jar with hash E7Hh-XYlfChKNKmFuRH7wIEfZjAXMHMGK4ZAtxkmlog from commit e0e435f495a74b54d45b7171cfa43a8781fee3c0
+build: 5011ms
+upload: 10ms

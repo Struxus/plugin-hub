@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/slash-swapper/repo'...
+HEAD is now at 610f885 Add a swap to default between clan chat and guest chat
+download: 1869ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 312ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash dbGMQtH9WcqKKKasdtqkNcpMP0dLcNO7MnfKc87mckI from commit 610f88550d0b279865a230b1c645bb8f3144ffe0
+build: 541ms
+upload: 9ms

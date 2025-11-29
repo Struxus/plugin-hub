@@ -1,0 +1,16 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/star-lore/repo'...
+HEAD is now at 9cbee4f author update
+download: 1705ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+icon.png is too high-resolution. It should be 48x72 px
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 9erMxpv_B6Kc7bbOxUQPKn7fj5Fqsk2LIMjysuRb9uY from commit 9cbee4f144b6905ea76f8a28c237a71b502085ac
+build: 2310ms
+upload: 9ms

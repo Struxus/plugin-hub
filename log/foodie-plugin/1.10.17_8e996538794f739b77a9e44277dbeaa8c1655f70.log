@@ -1,0 +1,18 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/foodie-plugin/repo'...
+HEAD is now at 8e99653 Added more phrases! Cleaned up the config class, grouping the phrases lists underneath a section.
+download: 2140ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 701ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash nfjpRGcPjrKsoMJq8ZYcJIDUrXUo8InX_tMJBpm4bDY from commit 8e996538794f739b77a9e44277dbeaa8c1655f70
+build: 944ms
+upload: 8ms

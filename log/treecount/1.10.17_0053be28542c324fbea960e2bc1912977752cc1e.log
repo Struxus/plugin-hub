@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/treecount/repo'...
+HEAD is now at 0053be2 Add support for felling axes (Forestry Part 2) (#22)
+download: 1785ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 437ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash XdcfhmSOEx8OcYd5aWr1GBR3l-NIT4cFLa7_g5IJyMk from commit 0053be28542c324fbea960e2bc1912977752cc1e
+build: 734ms
+upload: 11ms

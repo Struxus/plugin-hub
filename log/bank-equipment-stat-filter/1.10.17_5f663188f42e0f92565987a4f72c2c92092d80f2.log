@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/bank-equipment-stat-filter/repo'...
+HEAD is now at 5f66318 Remove panel from toolbar on shutdown
+download: 1325ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash j9sqsjR5JSw4F3LDTsz4Z6cnMPMR81sslornx79XkO8 from commit 5f663188f42e0f92565987a4f72c2c92092d80f2
+build: 4003ms
+upload: 10ms

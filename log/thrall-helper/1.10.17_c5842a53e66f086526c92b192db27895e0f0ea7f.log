@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/thrall-helper/repo'...
+HEAD is now at c5842a5 Update README.md with newer options
+download: 1694ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 13s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash rb0AMXePWmpChDq5j2OkSkp4aeFUKZddB_HJW-qA6EE from commit c5842a53e66f086526c92b192db27895e0f0ea7f
+build: 13309ms
+upload: 8ms

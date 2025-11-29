@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/nm-autosplitter/repo'...
+download: 120002ms
+package failed
+net.runelite.pluginhub.packager.PluginBuildException: nm-autosplitter: git clone failed to complete in a reasonable time
+	at net.runelite.pluginhub.packager.PluginBuildException.of(PluginBuildException.java:54)
+	at net.runelite.pluginhub.packager.Plugin.waitAndCheck(Plugin.java:305)
+	at net.runelite.pluginhub.packager.Plugin.download(Plugin.java:379)
+	at net.runelite.pluginhub.packager.Packager.buildPlugin(Packager.java:211)
+	at net.runelite.pluginhub.packager.Packager.lambda$buildPlugins$0(Packager.java:155)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+
+
+nm-autosplitter: git clone failed to complete in a reasonable time
+
+

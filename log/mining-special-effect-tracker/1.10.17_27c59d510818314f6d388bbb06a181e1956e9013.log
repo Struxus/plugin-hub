@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/mining-special-effect-tracker/repo'...
+HEAD is now at 27c59d5 fixed overlay not activating when tick manipulating
+download: 1886ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash -9rspHpC0N3Ku0OJs7aS8t59c0vADKQj9OtGD9xIB1A from commit 27c59d510818314f6d388bbb06a181e1956e9013
+build: 3951ms
+upload: 8ms

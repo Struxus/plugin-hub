@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/bingo-event-automated/repo'...
+HEAD is now at 2e21e6f Refactored & sets screenshot faster
+download: 1674ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/bingo-event-automated/repo/src/main/java/com/bingoeventautomated/Mapper/InventoryActionDataModelMapper.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /tmp/pluginhub-package8259605764930081814/bingo-event-automated/repo/src/main/java/com/bingoeventautomated/validator/ActionDataItemValidator.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 444ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash i_maEPBuorBshxZv2uS8KmOiNFxA5iI_0qmrvW7lAQA from commit 2e21e6fc05acc9edd543f8eae64e530833bb3358
+build: 597ms
+upload: 8ms

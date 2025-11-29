@@ -1,0 +1,16 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/fossil-island/repo'...
+HEAD is now at 08097a1 Add LICENSE
+download: 2020ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+3 actionable tasks: 3 executed
+icon.png is too high-resolution. It should be 48x72 px
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash jt3cNkkq1zo-ccPTabZN1HsgAk2yJYmcavfz6ucpPl4 from commit 08097a15296730f6fab7649481699ce5d9b635bc
+build: 1522ms
+upload: 11ms

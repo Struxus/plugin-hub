@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/scapegpt/repo'...
+HEAD is now at 64ed578 Remove sending of RL auth through req header to server. Also update rate limit amounts
+download: 1329ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash _8MMp0Th1NxloCy3mGVqzvoqCdFceFKogjdpnb3whIo from commit 64ed578d0370253b408634a1c03944e4425895d4
+build: 4607ms
+upload: 7ms

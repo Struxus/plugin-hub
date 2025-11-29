@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/group-ironman/repo'...
+HEAD is now at 8700097 fix bugs and catch received trades
+download: 1686ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/group-ironman/repo/src/main/java/com/thenorsepantheon/groupironman/GroupIronManPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 424ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash M0bStq7B5r8hbn20ydRTjs9mp6Ag_nZqhHWDpw5QRos from commit 8700097dd3069ef9450f0e30a1e8430a8fec3607
+build: 596ms
+upload: 6ms

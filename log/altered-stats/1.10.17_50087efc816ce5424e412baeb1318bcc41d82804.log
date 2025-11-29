@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/altered-stats/repo'...
+HEAD is now at 50087ef Merge pull request #3 from JasonDahn/update-group-and-verbiage
+download: 1752ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 682ms
+3 actionable tasks: 3 executed
+built jar with hash Eb6xzZvFgS1N4AEhG1gY785kMlpXM866a1OcbfCYLGA from commit 50087efc816ce5424e412baeb1318bcc41d82804
+build: 821ms
+upload: 6ms

@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/recently-banked-items/repo'...
+HEAD is now at 6b0f777 Fix bug with placeholders
+download: 1687ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 416ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 0b6ELrwocSB4X56eFf6ynE5rzlKP6btB4iyUHjUHF-Y from commit 6b0f777d70321a3fd8022f52c3ece2397ea83b66
+build: 684ms
+upload: 7ms

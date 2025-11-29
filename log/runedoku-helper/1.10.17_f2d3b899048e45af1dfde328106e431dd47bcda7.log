@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/runedoku-helper/repo'...
+HEAD is now at f2d3b89 Fix build issues with recent Runelite changes
+download: 1324ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 352ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash v8MZdJS6Yp6vLvCv92nq08hHyzxQpCll8YESOWSwNUY from commit f2d3b899048e45af1dfde328106e431dd47bcda7
+build: 587ms
+upload: 7ms

@@ -1,0 +1,18 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/slayer-assistant/repo'...
+HEAD is now at 58ea6f5 Bump plugin version
+download: 1581ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 8s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash X1fRyDETNlJP47eNOIvek7Ilc71uQOWKj3BV_uHE_dM from commit 58ea6f501330fa2995c0f07220e1e857ae741f0b
+build: 8986ms
+upload: 54ms

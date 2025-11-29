@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/orb-hider/repo'...
+HEAD is now at 84f9f34 Removed onWidgetHiddenChanged
+download: 1429ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/orb-hider/repo/src/main/java/com/orbhider/OrbHiderPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 250ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 8Unv-UIP9VOdOkAMybhlywKmssSd7G7SnySc3BnAO80 from commit 84f9f3440401f3a2ad275d9e595a37880a7013f6
+build: 435ms
+upload: 9ms

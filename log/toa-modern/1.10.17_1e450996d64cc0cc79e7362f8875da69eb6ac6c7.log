@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/toa-modern/repo'...
+HEAD is now at 1e45099 Update README.md
+download: 1447ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 531ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash qk24s_VZhOBGwi_g_33AYSfP1Ia-dKdSUPzRBMOxDRA from commit 1e450996d64cc0cc79e7362f8875da69eb6ac6c7
+build: 794ms
+upload: 9ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/unresponsive-cursor/repo'...
+HEAD is now at f2e29bb Add text toggle and updated version to 1.3
+download: 1337ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash VStOO0B4xWj6EDbqeHetoOoGXwkrbNQJQ4YhfpU0oPY from commit f2e29bb52f895c74b22814c6d4028c5a4261a74d
+build: 3781ms
+upload: 8ms

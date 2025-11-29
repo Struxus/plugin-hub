@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/snow-tracker/repo'...
+HEAD is now at 3f5ddc6 link to github issues for support
+download: 1306ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 341ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash fKuPllzCNkMsufHJh0p-kFBz5611S1g-2asr_e9Qrp8 from commit 3f5ddc677ab01086283dd9516d53ff2bd0319dee
+build: 565ms
+upload: 7ms

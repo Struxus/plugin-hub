@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/jekyll-herb-reminder/repo'...
+HEAD is now at deffee3 Delete LICENSE.md
+download: 1301ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 292ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash K26I_CjeHLo7tR7tXI6kyLsJqqM44du1DxXPFMtXyek from commit deffee3dae01ea20d0824cdfed96cc3d282ccff0
+build: 492ms
+upload: 9ms

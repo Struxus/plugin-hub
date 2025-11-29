@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/item-counter/repo'...
+HEAD is now at f5af634 Review feedback
+download: 1426ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 532ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash VnVT4FYC74GvI6lxLr9i_Iqm6JhmFUXQL7EcXwi7tIk from commit f5af6341cfae541eb9978bc0739e021cb01e32c4
+build: 754ms
+upload: 9ms

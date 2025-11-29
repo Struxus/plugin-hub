@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/task-checker/repo'...
+HEAD is now at 76e84a3 Merge pull request #6 from andmcadams/v1.2.1
+download: 1680ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/task-checker/repo/src/main/java/com/andmcadams/taskchecker/TaskCheckerPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 627ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ku_WL65X4GzINVwWjZGTh40qZAQBFv_zlvsYjNPG-7s from commit 76e84a3fb9a9bd493cf37e3558b7288abccbd21b
+build: 1116ms
+upload: 8ms

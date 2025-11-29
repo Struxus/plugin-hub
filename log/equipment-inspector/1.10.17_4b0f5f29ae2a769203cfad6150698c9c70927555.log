@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/equipment-inspector/repo'...
+HEAD is now at 4b0f5f2 Updating default enablement to true (#23)
+download: 1705ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 491ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash OCPmlSVAWvO9tyS_dvla63Wh64EuzRHy6H23z580eVk from commit 4b0f5f29ae2a769203cfad6150698c9c70927555
+build: 727ms
+upload: 55ms

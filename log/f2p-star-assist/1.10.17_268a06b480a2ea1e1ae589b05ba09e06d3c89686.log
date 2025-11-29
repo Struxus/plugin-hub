@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/f2p-star-assist/repo'...
+HEAD is now at 268a06b Update config documentation
+download: 1824ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/f2p-star-assist/repo/src/main/java/com/janboerman/f2pstarassist/common/StarCache.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 784ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash mtEJHQr48tBzCsgiLiIE9MAauXJqi4fLJPjxoqLJuC8 from commit 268a06b480a2ea1e1ae589b05ba09e06d3c89686
+build: 985ms
+upload: 19ms

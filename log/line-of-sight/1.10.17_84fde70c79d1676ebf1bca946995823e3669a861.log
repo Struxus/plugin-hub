@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/line-of-sight/repo'...
+HEAD is now at 84fde70 Merge branch 'release-2021.12.1'
+download: 1473ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash M3NcLw4-lblty-15qy3z7GZXBJxCEzFqZaSTp1T4iMw from commit 84fde70c79d1676ebf1bca946995823e3669a861
+build: 4903ms
+upload: 12ms

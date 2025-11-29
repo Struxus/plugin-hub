@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/mute-all/repo'...
+HEAD is now at a28cab2 Create LICENSE
+download: 1306ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 353ms
+3 actionable tasks: 3 executed
+built jar with hash MbORcCRE1Zc02j8-VEY-1GT5v9t_ohqSfCIDGnVOXyo from commit a28cab258a72da91ee387b9ad5a8a935fe97b474
+build: 569ms
+upload: 9ms

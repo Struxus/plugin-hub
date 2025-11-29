@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/master-farmer/repo'...
+HEAD is now at 0836763 Removed exmples, added MasterFarmer plugin
+download: 1698ms
+
+> Configure project :
+Deprecated: accessing repo.runelite.net without tls
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 298ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+Missing LICENSE file. This will become fatal in the future
+built jar with hash xgpBY4f_bGQTKwxpLTrYni3t1xaAoAQzFS-Othf7QYA from commit 0836763af9e9786f8b5225c7f576e8a2594084b8
+build: 471ms
+upload: 7ms

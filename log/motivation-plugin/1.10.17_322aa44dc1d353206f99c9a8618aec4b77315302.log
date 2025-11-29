@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/motivation-plugin/repo'...
+HEAD is now at 322aa44 fixed version
+download: 1327ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 242ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash p8W3_fJ48a_DbOn1FQrh6QDq82ZZgN9wy9fAaEmn7Do from commit 322aa44dc1d353206f99c9a8618aec4b77315302
+build: 447ms
+upload: 8ms

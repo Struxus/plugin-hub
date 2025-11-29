@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/aerial-fishing-timers/repo'...
+HEAD is now at a740dcc Merge pull request #3 from call-me-maple/1.1
+download: 1319ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 335ms
+3 actionable tasks: 3 executed
+built jar with hash 4GGZrgo0mSlqjquGkUjeHQTrSJqKrwU4QaeqPxseiIk from commit a740dccf361b18f6af6bc4527c643a212a511835
+build: 458ms
+upload: 7ms

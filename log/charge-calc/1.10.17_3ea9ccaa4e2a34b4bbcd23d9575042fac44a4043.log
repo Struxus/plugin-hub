@@ -1,0 +1,20 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/charge-calc/repo'...
+HEAD is now at 3ea9cca Create gradle.yml
+download: 1471ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 306ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+built jar with hash z6EDW8KxaM0lUCtW-Bt0rBTgsD8IN2y4A_a_s68uJ0Q from commit 3ea9ccaa4e2a34b4bbcd23d9575042fac44a4043
+build: 448ms
+upload: 8ms

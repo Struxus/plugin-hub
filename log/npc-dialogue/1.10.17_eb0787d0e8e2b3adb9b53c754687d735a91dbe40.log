@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/npc-dialogue/repo'...
+HEAD is now at eb0787d Merge pull request #5 from MESLewis/better
+download: 1598ms
+
+> Configure project :
+Deprecated: accessing repo.runelite.net without tls
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/npc-dialogue/repo/src/main/java/com/NpcDialogue/NpcDialoguePlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 349ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash qbqHPDVyDbnDI7Ec4VhLzQjuIYL1DaT4Ef2X-90RlWY from commit eb0787d0e8e2b3adb9b53c754687d735a91dbe40
+build: 540ms
+upload: 7ms

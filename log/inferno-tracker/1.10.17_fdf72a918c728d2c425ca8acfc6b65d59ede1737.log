@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/inferno-tracker/repo'...
+HEAD is now at fdf72a9 Create LICENSE
+download: 1315ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash v22pCxTFMnyVsr7WBTUGctJiQazUR638UTYwLduFv4c from commit fdf72a918c728d2c425ca8acfc6b65d59ede1737
+build: 6691ms
+upload: 6ms

@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/party-panel/repo'...
+HEAD is now at e68d991 Bump to version 3.2.6
+download: 1547ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 933ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash q2zw_OBBov9p7onW2almSNlE5DvfGWLJTCyGugSUrdc from commit e68d9916105eb238f2dd40d503da62cf80343c61
+build: 1158ms
+upload: 9ms

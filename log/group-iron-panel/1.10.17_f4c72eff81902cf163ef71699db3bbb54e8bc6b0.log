@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/group-iron-panel/repo'...
+HEAD is now at f4c72ef Update the plugin to use the updated HiscoreClient
+download: 1517ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/group-iron-panel/repo/src/main/java/com/groupironpanel/GroupIronPanelPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash uL0ZSF5iM05KDHCYoOVFBeq-nGg0H_eCw8ditI3z2SE from commit f4c72eff81902cf163ef71699db3bbb54e8bc6b0
+build: 3521ms
+upload: 9ms

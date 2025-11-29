@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/one-tick-flick-metronome/repo'...
+HEAD is now at 2f7f17a Update settings.gradle
+download: 1722ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 285ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ZG1-dA9lV8sFw6M1LhrhrLTpXEnv6Z0RG5_VORq5sGk from commit 2f7f17a0710b8dc612a1462155b47570579ba092
+build: 490ms
+upload: 49ms

@@ -1,0 +1,27 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/raid-speed-run-tracker/repo'...
+HEAD is now at b383df0 Add backward compatability for single player to team splits, update readme
+download: 1675ms
+
+> Task :compileJava
+/tmp/pluginhub-package8259605764930081814/raid-speed-run-tracker/repo/src/main/java/com/raidspeedruntracker/SpeedRun.java:5: warning: Not generating hashCode: One of equals or hashCode exists. You should either write both of these or none of these (in the latter case, lombok generates them).
+@Data
+^
+Note: /tmp/pluginhub-package8259605764930081814/raid-speed-run-tracker/repo/src/main/java/com/raidspeedruntracker/RaidSpeedRunTrackerPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+1 warning
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+avoid client.getVar, prefer client.getVarbitValue
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash iEh5U3-MFponnAa72oluoF2WV4vEmwmEaXkGm63NbBg from commit b383df0bd1c3d807e750626077c35a2a91dc7429
+build: 3755ms
+upload: 7ms

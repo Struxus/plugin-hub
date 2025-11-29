@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/health-notifications/repo'...
+HEAD is now at 4d80d84 Update readme
+download: 1296ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 295ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash bc_fe6KbHa9UqS9hebWkJkptCtoE0x92iuviJ5rpY0Q from commit 4d80d84fb0b652611aa4b96920c9e3b54b2e44a7
+build: 472ms
+upload: 7ms

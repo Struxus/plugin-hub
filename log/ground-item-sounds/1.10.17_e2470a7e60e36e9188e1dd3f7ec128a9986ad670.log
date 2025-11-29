@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/ground-item-sounds/repo'...
+HEAD is now at e2470a7 fixed display name typo
+download: 1464ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash m3LRN0nCi0Vq_T5rOTZo5EuY-DkVqmn5bZGvCRpftfE from commit e2470a7e60e36e9188e1dd3f7ec128a9986ad670
+build: 5089ms
+upload: 27ms

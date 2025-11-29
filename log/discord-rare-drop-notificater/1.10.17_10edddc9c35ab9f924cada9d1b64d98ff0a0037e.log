@@ -1,0 +1,31 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/discord-rare-drop-notificater/repo'...
+HEAD is now at 10edddc Close input stream and pass it to gson directly
+download: 2040ms
+> Task :generateLombokConfig
+
+> Task :compileJava
+/tmp/pluginhub-package8259605764930081814/discord-rare-drop-notificater/repo/src/main/java/com/masterkenth/DiscordRareDropNotificaterPlugin.java:129: warning: [unchecked] unchecked conversion
+			CompletableFuture<ItemData>[] wrapper = new CompletableFuture[1];
+			                                        ^
+  required: CompletableFuture<ItemData>[]
+  found:    CompletableFuture[]
+/tmp/pluginhub-package8259605764930081814/discord-rare-drop-notificater/repo/src/main/java/com/masterkenth/DiscordRareDropNotificaterPlugin.java:702: warning: [deprecation] getAccountType() in Client has been deprecated
+		switch (client.getAccountType())
+		              ^
+2 warnings
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 13s
+5 actionable tasks: 5 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+Do not create fresh OkHttpClients - always @Inject the client's OkHttpClient
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash N08eztJWr5lOHLSOwhzBRXBPYZiOEEgfXxEdLVlPrzQ from commit 10edddc9c35ab9f924cada9d1b64d98ff0a0037e
+build: 14397ms
+upload: 13ms

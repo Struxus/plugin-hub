@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/glory-counter/repo'...
+HEAD is now at 65bfa1a Counted glories.
+download: 1349ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ho3twUvNgC26GhOtxuR0hsGIrc6m3uCPxMRI7vJvJjQ from commit 65bfa1a2c84c0371d7026df2dba0f0c2d42b7bdc
+build: 7160ms
+upload: 6ms

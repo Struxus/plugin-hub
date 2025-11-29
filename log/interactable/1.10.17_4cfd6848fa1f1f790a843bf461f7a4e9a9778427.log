@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/interactable/repo'...
+HEAD is now at 4cfd684 update support link
+download: 1370ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash _IN5zTDXrZ67F9xbl2a4aLTb90xVa_OMz_1ZobrP_AE from commit 4cfd6848fa1f1f790a843bf461f7a4e9a9778427
+build: 3050ms
+upload: 8ms

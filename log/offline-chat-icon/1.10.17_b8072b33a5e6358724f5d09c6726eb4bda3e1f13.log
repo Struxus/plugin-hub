@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/offline-chat-icon/repo'...
+HEAD is now at b8072b3 Was not handling names with spaces properly
+download: 1317ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 329ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash EOdMSytVyxMxPsgP7PWPm4_LkKtomPxPeNHVP5mUS5M from commit b8072b33a5e6358724f5d09c6726eb4bda3e1f13
+build: 555ms
+upload: 7ms

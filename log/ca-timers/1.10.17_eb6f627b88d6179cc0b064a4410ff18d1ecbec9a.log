@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/ca-timers/repo'...
+HEAD is now at eb6f627 Update CATimerPlugin.java
+download: 1404ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 333ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ODDYbJQv1nTx4UfyHige0Ao2XdXM10aY4joPgId3JsI from commit eb6f627b88d6179cc0b064a4410ff18d1ecbec9a
+build: 461ms
+upload: 7ms

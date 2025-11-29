@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/discord-screenshot/repo'...
+HEAD is now at b86d5fc fix unregisterKeyListener
+download: 1683ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/discord-screenshot/repo/src/main/java/com/discordscreenshot/DiscordScreenshotPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 380ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash CB_2pwiIC1kZOj2ail6weRsowsqyLud8ipd-B3AQ29o from commit b86d5fca670a24d90c62e63dda088e1cae8e7b34
+build: 553ms
+upload: 10ms

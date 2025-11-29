@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/splitter/repo'...
+HEAD is now at 246c1a9 Fixed small bug to print no money in invent
+download: 1509ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash l-nDNN2bpg4f36TPHuNhdwwPrx9vLlTbuSdgbhjcH9U from commit 246c1a931bccc92dd791a550c2cdacc1e35eb10f
+build: 1293ms
+upload: 8ms

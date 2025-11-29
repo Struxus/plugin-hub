@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/wilderness-player-alarm/repo'...
+HEAD is now at 922d536 Remove last trace of ~example~
+download: 1631ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 306ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash Yd8dAaavv6p0rGCT-S_Pnv4-QjMl8ckmQ0vyHt6MP2M from commit 922d5361348a27715f8445b4475432d47d27c85e
+build: 586ms
+upload: 9ms

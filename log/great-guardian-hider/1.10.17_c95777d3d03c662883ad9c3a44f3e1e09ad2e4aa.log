@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/great-guardian-hider/repo'...
+HEAD is now at c95777d Merge remote-tracking branch 'origin/master'
+download: 1297ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 324ms
+3 actionable tasks: 3 executed
+built jar with hash Vj_Te94TPkHjiKg_5dDOlswropKnPBPVhAepq5wnhP8 from commit c95777d3d03c662883ad9c3a44f3e1e09ad2e4aa
+build: 514ms
+upload: 7ms

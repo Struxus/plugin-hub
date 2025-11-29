@@ -1,0 +1,20 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/custom-item-tags/repo'...
+HEAD is now at 916a1a8 Create LICENSE
+download: 1724ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/custom-item-tags/repo/src/main/java/com/CustomItemTags/CustomItemTagsOverlay.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 299ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+built jar with hash 8qCdXOgcyYCA-YFkFJvDD8Y-4Nj-PIjOeS5DiCLcd3I from commit 916a1a804ff59d4a7f5f02ca03c9e9f370b0f0e0
+build: 458ms
+upload: 7ms

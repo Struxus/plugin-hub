@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/large-logout/repo'...
+HEAD is now at 4b8bd37 remove use of WidgetInfo
+download: 1960ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 734ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash AuDLrHPPGvFvWlmK_yZWqF0JKtM7Q-U_MzSjQknCX-Q from commit 4b8bd37a5ea0969f5e24b08e6ee2e7222d96a699
+build: 1031ms
+upload: 10ms

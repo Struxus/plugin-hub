@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/influxdb-stats/repo'...
+HEAD is now at 1dddcd7 Don't use deprecated getVar
+download: 1382ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash U804oX8TIavqPZe1CNbkbH7H9n2KZwVR7g1OmmR5L_Y from commit 1dddcd7c7e6eba4c73b359b8c050a0d767fe294f
+build: 1750ms
+upload: 19ms

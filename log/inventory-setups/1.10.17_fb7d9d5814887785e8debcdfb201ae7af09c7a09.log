@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/inventory-setups/repo'...
+HEAD is now at fb7d9d5 Fix additional item add item from search
+download: 2655ms
+File "readme_images_and_gifs/update_item_in_all_setups.gif" is skipped from the source archive as it would make it too big (2 MiB)
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :createProperties
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+5 actionable tasks: 5 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 13KqJ3UDKNjfho3wFlZ3_ZQCHFqXYI2MuVE-wGfEE-c from commit fb7d9d5814887785e8debcdfb201ae7af09c7a09
+build: 5278ms
+upload: 117ms

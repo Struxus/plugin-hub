@@ -1,0 +1,24 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/twitch-live-loadout/repo'...
+HEAD is now at ddeb8cc feat: finished avoid invalid overlay flag check which is now configurable.
+download: 6445ms
+File "docs/summary.gif" is skipped from the source archive as it would make it too big (19 MiB)
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/twitch-live-loadout/repo/src/main/java/com/twitchliveloadout/items/CollectionLogManager.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /tmp/pluginhub-package8259605764930081814/twitch-live-loadout/repo/src/main/java/com/twitchliveloadout/fights/FightStateManager.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash zoPfXlzP4Ebdk6-y1AIVGGwmy5j4JJNQ-ztmsjlhv38 from commit ddeb8cc3728eab747f296fa321ee6db149a21c5b
+build: 1777ms
+upload: 43ms

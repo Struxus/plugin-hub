@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/weapon-charges-2/repo'...
+HEAD is now at bd0f01d Prepare for trailblazer league.
+download: 1724ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/weapon-charges-2/repo/src/main/java/com/weaponcharges/WeaponChargesPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 655ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash JIr8GesphRHcCDmEl2Frb6yzeweN4d0vx1xQ_bWFTqQ from commit bd0f01dcc5dbb3a63551b3d24f50cbd329c51a29
+build: 957ms
+upload: 7ms

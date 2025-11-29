@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/audible-2ticking/repo'...
+HEAD is now at 684ce18 Create LICENSE
+download: 1595ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 13s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash LhmJ5790M9w2CuJXa0NkPgGl4-2MrNfj4ul10bFZiME from commit 684ce182ffd1dbe363b929b4e604c4f073085c91
+build: 13741ms
+upload: 9ms

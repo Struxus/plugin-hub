@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/click-minimap-orbs/repo'...
+HEAD is now at 1c6475b Add Click Minimap Orbs Plugin
+download: 1630ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/click-minimap-orbs/repo/src/main/java/com/macweese/clickminimaporb/ClickMinimapOrbsPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash q2doT5GMaFjTmlvH1aL8pn2SxLis50ui3HwBlZBfY50 from commit 1c6475b9c5ece741364319adf6d589a3c019b951
+build: 5890ms
+upload: 8ms

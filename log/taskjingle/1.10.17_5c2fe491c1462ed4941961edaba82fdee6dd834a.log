@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/taskjingle/repo'...
+HEAD is now at 5c2fe49 Added custom mp3
+download: 1386ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 8seMGwYoKO8c7fWzbC8JBE8wFYD3eTdnVVHHtSzL8kI from commit 5c2fe491c1462ed4941961edaba82fdee6dd834a
+build: 2742ms
+upload: 7ms

@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/corp-ffa07/repo'...
+HEAD is now at 41b7de2 use ItemID enum for voidwaker
+download: 1389ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash rY0Qvrpa_xhH1wB46Utpkso0RrDkUQbLRtBK2hIghgw from commit 41b7de2f57157bc8f0cf303ddfb7065749cd2f5a
+build: 2770ms
+upload: 9ms

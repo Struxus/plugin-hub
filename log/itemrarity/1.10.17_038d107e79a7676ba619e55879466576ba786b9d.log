@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/itemrarity/repo'...
+HEAD is now at 038d107 [ICON] Added more yellow
+download: 1685ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash kXYDGpXuv2ZXJcU94X2bUHK-IUhuwxD3yMoRaNa2rBg from commit 038d107e79a7676ba619e55879466576ba786b9d
+build: 2598ms
+upload: 8ms

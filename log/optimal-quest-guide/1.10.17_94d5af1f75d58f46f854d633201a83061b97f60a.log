@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/optimal-quest-guide/repo'...
+HEAD is now at 94d5af1 Update quests.json (#38)
+download: 1445ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash obyP-XajwddlUHvuFX7ERiXbNf765engOjIMZwW1p1U from commit 94d5af1f75d58f46f854d633201a83061b97f60a
+build: 4990ms
+upload: 9ms

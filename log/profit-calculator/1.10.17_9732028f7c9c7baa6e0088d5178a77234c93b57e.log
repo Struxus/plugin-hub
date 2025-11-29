@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/profit-calculator/repo'...
+HEAD is now at 9732028 Bump to 1.1.1 to fix build for 1.7.0
+download: 1345ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 357ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash jZecN7JieGJsGKnaCjQGF_u6QxDZmEzG-f3ta9pYR8U from commit 9732028f7c9c7baa6e0088d5178a77234c93b57e
+build: 636ms
+upload: 9ms

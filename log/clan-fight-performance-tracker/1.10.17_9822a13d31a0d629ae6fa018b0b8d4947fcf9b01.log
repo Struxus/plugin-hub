@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/clan-fight-performance-tracker/repo'...
+HEAD is now at 9822a13 update version number
+download: 1307ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 390ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash OkKyQfSuWbbSYFRYKLjwdNB742bKtkqUFVjCTfbmiXg from commit 9822a13d31a0d629ae6fa018b0b8d4947fcf9b01
+build: 544ms
+upload: 7ms

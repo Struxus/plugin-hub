@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/subtle-agility-shortcuts/repo'...
+HEAD is now at 86aca06 I'm daft and that's not how the plugin name works
+download: 1375ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+built jar with hash s2TccrQ5rHPRZ5SALNcyetfP9oh4mUEWyanTOSWHzYk from commit 86aca06841a7f9735181809fac91bac566bcb3da
+build: 4171ms
+upload: 8ms

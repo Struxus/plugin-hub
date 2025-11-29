@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/region-chat/repo'...
+HEAD is now at aed70a0 Update to v1.0.2
+download: 1738ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 476ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+avoid client.getVar, prefer client.getVarbitValue
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash opR3EqyXGM8eMoAIFiemmmQGak85revbbj72hzDqZQo from commit aed70a0bf1c14c7742cd92c9a12fb01e0ac4fa52
+build: 807ms
+upload: 63ms

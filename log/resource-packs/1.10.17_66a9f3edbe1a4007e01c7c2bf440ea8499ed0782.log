@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/resource-packs/repo'...
+HEAD is now at 66a9f3e Update resource-packs to 1.4.8
+download: 1792ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /tmp/pluginhub-package8259605764930081814/resource-packs/repo/src/main/java/melky/resourcepacks/hub/ResourcePacksHubPanel.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 699ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 6POfRn_i08pwsBEVPMyriYA2bvIKQ_YtRSfjsdiCjYQ from commit 66a9f3edbe1a4007e01c7c2bf440ea8499ed0782
+build: 940ms
+upload: 8ms

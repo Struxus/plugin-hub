@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/another-bronzeman-mode/repo'...
+HEAD is now at d0a2e23 Removed the deprecated ChatMessageManager.update calls.
+download: 1752ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash AQxR2ZSVoILfV1yQU89P63DJfkHIjMG4gAeVIcBjvks from commit d0a2e2315b2ba7f3424bc3bc42dce7c63660ee42
+build: 4042ms
+upload: 8ms

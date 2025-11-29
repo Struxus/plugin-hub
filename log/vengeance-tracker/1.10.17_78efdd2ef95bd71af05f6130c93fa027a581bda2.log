@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/vengeance-tracker/repo'...
+HEAD is now at 78efdd2 update pop-up to support always on top enabled
+download: 1257ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/vengeance-tracker/repo/src/main/java/com/example/VengTrackerPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 34s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash a2omcV3gSmuG8myvlVY9zA908Uv3sUU8XM4P-qcXuf0 from commit 78efdd2ef95bd71af05f6130c93fa027a581bda2
+build: 34447ms
+upload: 61ms

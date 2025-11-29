@@ -1,0 +1,22 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/runelogger/repo'...
+HEAD is now at b9cd5bd Merge pull request #6 from Joopjr/master
+download: 1398ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+avoid client.getVar, prefer client.getVarbitValue
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash vxX6LvT_dy_aiILpH1F_FZG1FEnyGn_uKj7FyHXo8Vo from commit b9cd5bd0fd54d1d7b1df1c236b9c82c637f6a95f
+build: 4144ms
+upload: 7ms

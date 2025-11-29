@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tob-mistake-tracker/repo'...
+HEAD is now at 67ae34d Use client.getVarbitValue over deprecated client.getVar
+download: 1699ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 1lbDBpMvIikpmXmJyhrSpvhrBu2b7a0OT9jQiBNyfxA from commit 67ae34d865f9d89ee2e7523fed5e190f40423529
+build: 4446ms
+upload: 11ms

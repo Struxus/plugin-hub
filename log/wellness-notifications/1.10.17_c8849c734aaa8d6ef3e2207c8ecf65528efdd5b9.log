@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/wellness-notifications/repo'...
+HEAD is now at c8849c7 changed position of posture check items
+download: 1326ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash F6yg-2q_odaAQPCGXbU1UtvE_6PubSp-QHCGPFTNsAE from commit c8849c734aaa8d6ef3e2207c8ecf65528efdd5b9
+build: 5874ms
+upload: 10ms

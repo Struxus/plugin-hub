@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/break-reminder/repo'...
+HEAD is now at 45671cf update readme
+download: 1275ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 326ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash szg_ZqTyBU7UHLrZ0bNkqKnrDAjebfam2xME543gvZY from commit 45671cf455be2ec3e7792b41bc0685bd783a9e52
+build: 464ms
+upload: 8ms

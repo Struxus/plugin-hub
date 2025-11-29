@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/barrows-door-highlighter/repo'...
+HEAD is now at f5af9cf Removed shadowjar from build.gradle
+download: 1300ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash Nd8nNsEY4Yu7FLelH33Fz8QlfeItrKew4bGfa_VDgec from commit f5af9cffc27b5f9ed77473f6832da27a9ebd8403
+build: 5254ms
+upload: 7ms

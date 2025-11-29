@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/no-bad-alchs/repo'...
+HEAD is now at ae6943e Fix container NPE
+download: 1726ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/no-bad-alchs/repo/src/main/java/com/creativetechguy/NoBadAlchsPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash IusIZgqxOFXZgwPLYtBk0zhulqrrlkOjQU-8FTeEhkQ from commit ae6943ef1fe369133f16c10acdc39f98ac2b0926
+build: 4982ms
+upload: 56ms

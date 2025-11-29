@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/gloopylite/repo'...
+HEAD is now at 79f6dfd Bump version to 1.1
+download: 1453ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/gloopylite/repo/src/main/java/com/andmcadams/gloopylite/GloopyLitePlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 13s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash JT6YnYwZACvSuV0X1Pf0QGYw54sbBwCAQI_22lnir7c from commit 79f6dfdda77eaa78d35b7f5bda6c2778a7dec68b
+build: 14056ms
+upload: 10ms

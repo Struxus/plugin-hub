@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/blast-furnace-trainer/repo'...
+HEAD is now at 60f7b99 Added notification for low coke, reordered the configuration settings to be logically separated and reordered the settings.
+download: 1425ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash XwlrmvX11-Hmy4w3cFoZzAY2ap_rTN7JJaQIrikbH00 from commit 60f7b99f9f2511d8ab34aea4c181a2e4d805ae12
+build: 4391ms
+upload: 9ms

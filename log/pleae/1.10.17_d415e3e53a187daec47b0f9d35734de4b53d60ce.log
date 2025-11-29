@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/pleae/repo'...
+HEAD is now at d415e3e Make the death message customizable
+download: 1466ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 279ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash XktnM40rXJEK5fozPUZw2l4YkJdCR21kyCHH4B-7oBM from commit d415e3e53a187daec47b0f9d35734de4b53d60ce
+build: 484ms
+upload: 7ms

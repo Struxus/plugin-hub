@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/calcusource-xp-updater/repo'...
+HEAD is now at 050bc97 set header manually
+download: 1354ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 403ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash rm9w7g3EOqMyYrgMIA7JlqPlXAInx2yAzhlYqS3gpFc from commit 050bc975aa04208ea34d8b0c2a50e25298e3f772
+build: 582ms
+upload: 8ms

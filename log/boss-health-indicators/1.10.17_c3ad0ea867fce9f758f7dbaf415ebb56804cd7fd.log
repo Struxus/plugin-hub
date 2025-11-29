@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/boss-health-indicators/repo'...
+HEAD is now at c3ad0ea Update to use regular expressions for league
+download: 1839ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 475ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash HahSL0UQH9QIsiZVyymPaKP0VyGWHfVL29XmgPKzFh8 from commit c3ad0ea867fce9f758f7dbaf415ebb56804cd7fd
+build: 641ms
+upload: 8ms

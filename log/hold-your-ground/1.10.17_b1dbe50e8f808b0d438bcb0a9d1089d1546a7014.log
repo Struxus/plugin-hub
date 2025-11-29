@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/hold-your-ground/repo'...
+HEAD is now at b1dbe50 Create LICENSE
+download: 1309ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash QOQEFY4jk-_z2t51PVZhp_AY2lur4xKizsybypOWBcw from commit b1dbe50e8f808b0d438bcb0a9d1089d1546a7014
+build: 4586ms
+upload: 8ms

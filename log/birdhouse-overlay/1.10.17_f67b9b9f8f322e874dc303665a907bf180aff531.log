@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/birdhouse-overlay/repo'...
+HEAD is now at f67b9b9 Fix plugin (#7)
+download: 1422ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash M3gC-oEMVUsO35Ii0wCc7wDD--RucN968XmVmFoKaZs from commit f67b9b9f8f322e874dc303665a907bf180aff531
+build: 5027ms
+upload: 7ms

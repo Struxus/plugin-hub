@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/cox-clipboard/repo'...
+HEAD is now at 266948c fixed toa deaths tracking
+download: 1320ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 433ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 0V3C5Qu5ELpTd8y0CXuGdQvqmX6TaM8P4d-JhmkOe5k from commit 266948c7ecf609d37cb76abca8c514fd85cf0c7f
+build: 650ms
+upload: 7ms

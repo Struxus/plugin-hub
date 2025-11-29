@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tictac7x-storage/repo'...
+HEAD is now at eae312a Dont show overlay if no items to show
+download: 1998ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash _jQOSEbFqZn5tvRlatO90uzSjd8rsj3LBX2cMtP-lcU from commit eae312a01a9ae1399e4ae34ed3c81ce75e38700f
+build: 5386ms
+upload: 7ms

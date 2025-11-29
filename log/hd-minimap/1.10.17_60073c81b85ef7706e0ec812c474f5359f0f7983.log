@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/hd-minimap/repo'...
+HEAD is now at 60073c8 Update HDMinimapPlugin.java
+download: 1668ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 254ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 1bghDXEXjEz82vWTk1xw-TpDcC1ONL664kP5-VGxlY0 from commit 60073c81b85ef7706e0ec812c474f5359f0f7983
+build: 430ms
+upload: 9ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/qsr-auto-splitter/repo'...
+HEAD is now at 3f8bd81 Version bump
+download: 2755ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 375ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash -isMCEyV7IwbgNhN0SVwrCngnMEnjie1DVGETdA1GEQ from commit 3f8bd8155c871403372d9ee2dcd4c85da07d2db7
+build: 615ms
+upload: 8ms

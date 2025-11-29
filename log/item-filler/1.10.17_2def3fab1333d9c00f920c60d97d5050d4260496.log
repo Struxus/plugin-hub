@@ -1,0 +1,32 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/item-filler/repo'...
+HEAD is now at 2def3fa item-filler: Apply item filler in more inventories (#58)
+download: 2070ms
+
+> Task :compileJava
+/tmp/pluginhub-package8259605764930081814/item-filler/repo/src/main/java/info/sigterm/plugins/itemfiller/ItemFillerPlugin.java:156: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+				i.setOnDragCompleteListener(null);
+				                            ^
+  cast to Object for a varargs call
+  cast to Object[] for a non-varargs call and to suppress this warning
+/tmp/pluginhub-package8259605764930081814/item-filler/repo/src/main/java/info/sigterm/plugins/itemfiller/ItemFillerPlugin.java:157: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+				i.setOnDragListener(null);
+				                    ^
+  cast to Object for a varargs call
+  cast to Object[] for a non-varargs call and to suppress this warning
+Note: /tmp/pluginhub-package8259605764930081814/item-filler/repo/src/main/java/info/sigterm/plugins/itemfiller/ItemFillerPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+2 warnings
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 316ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash GtBGDVAh6U5pPaa571qAC96za8ZG1OAL-Ylnnn15GCY from commit 2def3fab1333d9c00f920c60d97d5050d4260496
+build: 473ms
+upload: 7ms

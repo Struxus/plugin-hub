@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/life-saver/repo'...
+HEAD is now at b2e6a60 Added disclaimer on other required settings.
+download: 1344ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/life-saver/repo/src/main/java/com/lifesaver/LifeSaverPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+avoid client.getVar, prefer client.getVarbitValue
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash qbMl5xUYz425lNSW8IhBEtPMGlA88Yj7rf8agvgfJTA from commit b2e6a60cd8bce23dedfcd589903e7f9a5ee4c09c
+build: 2740ms
+upload: 11ms

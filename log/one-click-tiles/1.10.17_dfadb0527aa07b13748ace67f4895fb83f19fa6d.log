@@ -1,0 +1,18 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/one-click-tiles/repo'...
+HEAD is now at dfadb05 only run pathfinding when player position changes
+download: 1472ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash YMd1SxmH5pGn9vhta9y2pRbzid6U--1y35GVsVf8zqo from commit dfadb0527aa07b13748ace67f4895fb83f19fa6d
+build: 4953ms
+upload: 11ms

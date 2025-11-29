@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/random-screenshot/repo'...
+HEAD is now at a0828de Use ComponentID instead of WidgetInfo
+download: 1708ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 446ms
+3 actionable tasks: 3 executed
+built jar with hash f9FYflZROgGZ61e3nLDmzghlrqqQ6SvkfuyMyMr480o from commit a0828de0a92ca8f8591955ea7e43e96d8f95e001
+build: 689ms
+upload: 8ms

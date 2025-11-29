@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/gauntlet-calculator/repo'...
+HEAD is now at 44b74dc Create LICENSE
+download: 1306ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/gauntlet-calculator/repo/src/main/java/com/gauntletcalculator/GauntletCalculatorPanel.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 383ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash -5gDuDd0MnbbgS0RhAxcEYswcG-yDNPjmWZFlxLH4Lg from commit 44b74dc55b556c4b32f8daf8bf56801a2befffc1
+build: 560ms
+upload: 7ms

@@ -1,0 +1,22 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/action-progress/repo'...
+HEAD is now at 7b39ae5 Revert logs to debug level
+download: 2673ms
+File "demo.gif" is skipped from the source archive as it would make it too big (16 MiB)
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 918ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash p4qB9xLxAHOGGZsw7iSGDfAxBV_CzD9wWusWSDotWMA from commit 7b39ae53eb5a8c4a49f54818354cac23746a87ed
+build: 1105ms
+upload: 13ms

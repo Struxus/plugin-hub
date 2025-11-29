@@ -1,0 +1,22 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/friend-finder/repo'...
+HEAD is now at c6cdc89 Update readme
+download: 1907ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /tmp/pluginhub-package8259605764930081814/friend-finder/repo/src/main/java/com/sololegends/runelite/FriendsOnMapPluginTest.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 18s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+built jar with hash sBLRHoEAxg6B8_GivXwkObc_rAqDxEtybWG8YlYyR30 from commit c6cdc89e71e9528bdbd00db47861c448c9a954f7
+build: 19100ms
+upload: 54ms

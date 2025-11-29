@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/annoyance-mute/repo'...
+HEAD is now at f7d8275 Merge pull request #134 from JZomDev/annoyance-mute
+download: 1772ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 415ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ZwyMAu8T4GhG0n7xuqzXrQ9pd-U-o7gJOcczdxPDLrU from commit f7d8275f5fc96113749ceadb2322016555c55513
+build: 555ms
+upload: 10ms

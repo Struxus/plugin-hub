@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/fish-barrel/repo'...
+HEAD is now at 1dc5eb4 Release v1.1
+download: 1702ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/fish-barrel/repo/src/main/java/com/molopl/plugins/fishbarrel/FishBarrelPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 345ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash JTqJcmHGGdjZLG_ki3fztNA8TWkUIF7dATHhKjdzxr8 from commit 1dc5eb4fba8773a6c65e96e940ad333ab785b100
+build: 508ms
+upload: 8ms

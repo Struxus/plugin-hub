@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/username-screenshot/repo'...
+HEAD is now at 44e8d6a Update README.md
+download: 1313ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/username-screenshot/repo/src/main/java/com/UsernameScreenshot/UsernameScreenshotPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash t0q_6Q9p2qe8vnK0GWGAG6J1jHpiDdmWNmZ24nln19A from commit 44e8d6acc3c83635d04c5b6d9f667bac33450099
+build: 3360ms
+upload: 6ms

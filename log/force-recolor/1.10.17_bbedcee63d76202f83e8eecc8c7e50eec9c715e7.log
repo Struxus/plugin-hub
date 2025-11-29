@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/force-recolor/repo'...
+HEAD is now at bbedcee update depricated getVar to getVarbitValue
+download: 1726ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 265ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash KPMYMi-BJ9M35rn19MwihrW4RC2qgJSYKctrHcbc9oI from commit bbedcee63d76202f83e8eecc8c7e50eec9c715e7
+build: 418ms
+upload: 7ms

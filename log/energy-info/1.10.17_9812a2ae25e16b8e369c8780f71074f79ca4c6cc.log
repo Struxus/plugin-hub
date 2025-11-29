@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/energy-info/repo'...
+HEAD is now at 9812a2a Merge branch 'energy-info' of https://github.com/JacobLindelof/runelite-plugins into energy-info
+download: 1644ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 300ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 5DlVtv2dQP7TPG7oDQSwgWiUeujqquh5vbALLcjG4Vs from commit 9812a2ae25e16b8e369c8780f71074f79ca4c6cc
+build: 457ms
+upload: 7ms

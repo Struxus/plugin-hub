@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/wiki-search-shortcuts/repo'...
+HEAD is now at 7f0606d updated plugin properties, hopefully this was my error
+download: 2212ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 13s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash rSU_mZObly58PvOF9RVsi_Kzj2KptShxHYpHmwZdHFA from commit 7f0606d3cb6b6ad14d92e6540bfe7f1287a692d3
+build: 13904ms
+upload: 8ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/herb-sack-price-check/repo'...
+HEAD is now at 6fe7ad1 Merge pull request #3 from hjdarnel/make-work-again
+download: 1347ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash fEk--TslyaEBPttQ1n8T5jV2ajeiH1K9xbVIjIr4NHY from commit 6fe7ad1151236630ee81b0357adb0ec475506ee1
+build: 4481ms
+upload: 9ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/dps-helper/repo'...
+HEAD is now at 7f8147f Fixed infobox & added idle timer
+download: 1397ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 434ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash BAA297SYIOf1HjjjxSXPhcWz3NMxf1CU3YgDs9QN2O0 from commit 7f8147fb9efeb1b400d823c7839449a2e502f887
+build: 606ms
+upload: 7ms

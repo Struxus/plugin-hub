@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/system-tray-inventory-count/repo'...
+HEAD is now at a1b03f4 fix: bug when logging out
+download: 1439ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 351ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash zkWJzov2fivhjdzPPoljgq2nYL3VDN9woE3KGRFWK9Q from commit a1b03f432883cbcf7302a795f99a1584f323a9d2
+build: 619ms
+upload: 10ms

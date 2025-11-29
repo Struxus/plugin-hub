@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/imbued-heart-notifier/repo'...
+HEAD is now at 08181bd add missing ending bracket
+download: 1547ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash EFhLQp1mi2auqffFjPqcB3BIAi5ydQwrJdKGHTmtko8 from commit 08181bd57ff41bc6bb98bb4bc5f89e94a9711a5e
+build: 2119ms
+upload: 7ms

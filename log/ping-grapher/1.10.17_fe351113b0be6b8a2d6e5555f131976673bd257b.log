@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/ping-grapher/repo'...
+HEAD is now at fe35111 Update build.gradle
+download: 1476ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash VMHjJW0ND3GjQ_RA3NGfrNr_J2crkxyJo2MSy0qDx_c from commit fe351113b0be6b8a2d6e5555f131976673bd257b
+build: 1314ms
+upload: 8ms

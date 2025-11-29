@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/entrana/repo'...
+HEAD is now at e47f143 Add Book of the dead to the allowed list
+download: 1716ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/entrana/repo/src/main/java/com/entrana/ContainerHighlight.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ITQbBZEPJjlH6AKZtgC0rFER43UpjBsWMtUiN5qTVbU from commit e47f1433babb39bb3b2b1f08563412c2cb31121f
+build: 3063ms
+upload: 11ms

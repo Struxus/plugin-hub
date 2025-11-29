@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/stopmisclickingtiles/repo'...
+HEAD is now at 2b2e5ff Added config options to disable "walk here" on inaccessible/blocked tiles.
+download: 1386ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash VGcoOgRpnmyBCNk2TiZzdXgT4oMTJ3b1_q64ts_QjjM from commit 2b2e5ff550e44dc0d8e514e9b8639f3c9e5def56
+build: 3007ms
+upload: 8ms

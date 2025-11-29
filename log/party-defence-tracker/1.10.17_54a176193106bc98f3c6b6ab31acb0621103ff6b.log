@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/party-defence-tracker/repo'...
+HEAD is now at 54a1761 Add accursed sceptre
+download: 1714ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 4bLG-XQVNxrxMLh0UwqgPoCHEWar-aSt8M-60a4bUDU from commit 54a176193106bc98f3c6b6ab31acb0621103ff6b
+build: 3530ms
+upload: 9ms

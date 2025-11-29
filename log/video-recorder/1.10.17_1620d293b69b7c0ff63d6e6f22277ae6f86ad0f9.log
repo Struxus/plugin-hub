@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/video-recorder/repo'...
+HEAD is now at 1620d29 Use ConfigChanged event
+download: 1708ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/video-recorder/repo/src/main/java/com/videorecorder/video/codec/Registry.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 549ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash _HTARCiUEetVaOB3AHEISU3AXCl5xGPNNGxLlazrXRc from commit 1620d293b69b7c0ff63d6e6f22277ae6f86ad0f9
+build: 799ms
+upload: 18ms

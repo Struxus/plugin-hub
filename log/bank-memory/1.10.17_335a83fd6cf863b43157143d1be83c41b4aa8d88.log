@@ -1,0 +1,24 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/bank-memory/repo'...
+HEAD is now at 335a83f Update version and README for v1.2.0
+download: 1750ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /tmp/pluginhub-package8259605764930081814/bank-memory/repo/src/main/java/com/bankmemory/BankDiffPanel.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 548ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash _dzKztivTSN2e_ffQEv5yQPZM4chDherRSClnneIMZA from commit 335a83fd6cf863b43157143d1be83c41b4aa8d88
+build: 684ms
+upload: 9ms

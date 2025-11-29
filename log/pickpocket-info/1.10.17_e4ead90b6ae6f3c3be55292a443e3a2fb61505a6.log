@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/pickpocket-info/repo'...
+HEAD is now at e4ead90 Determine the maximum number of coin pouches based on Ardounge diary completion. (#6)
+download: 1302ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 8s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash EFLAfcT1tb8e6YUf8N_IwKHyb6jo_f2gHMre5yyKqHQ from commit e4ead90b6ae6f3c3be55292a443e3a2fb61505a6
+build: 9157ms
+upload: 11ms

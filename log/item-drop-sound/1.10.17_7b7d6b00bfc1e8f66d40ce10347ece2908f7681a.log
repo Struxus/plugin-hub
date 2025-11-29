@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/item-drop-sound/repo'...
+HEAD is now at 7b7d6b0 Updated version and Readme
+download: 1330ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 593ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash kl4H5-nZ-voK4iNC8n49tNFtEkWXn-vTC0PCQNEBUyk from commit 7b7d6b00bfc1e8f66d40ce10347ece2908f7681a
+build: 830ms
+upload: 63ms

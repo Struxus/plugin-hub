@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/imbued-fart/repo'...
+HEAD is now at 6ed42a3 add clip.close() to shutDown
+download: 1505ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 804ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash xweexX4TKil_p2KS6lg_eUXoGw3nfU-rG0EfBN63pUQ from commit 6ed42a344d30a3561112f7c0d123c26dc4b60f4e
+build: 1202ms
+upload: 20ms

@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/better-teleport-menu/repo'...
+HEAD is now at 8446db4 Bump to 1.3
+download: 1849ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/better-teleport-menu/repo/src/main/java/abex/os/telemenu/BetterTeleportMenuPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 733ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 9Foc2igUcnJ0U2GUpWOg1TzNtLw6KsWGYIchsycikF8 from commit 8446db43c6a5c88da692dac96e31b7fee5747b54
+build: 881ms
+upload: 9ms

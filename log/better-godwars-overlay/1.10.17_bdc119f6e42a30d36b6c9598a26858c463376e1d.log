@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/better-godwars-overlay/repo'...
+HEAD is now at bdc119f Update to RuneLite 1.8.17
+download: 1856ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash BzOSagICAoG4XBFz-XczDTLDrKTSQZDGvM_O41jlSAo from commit bdc119f6e42a30d36b6c9598a26858c463376e1d
+build: 6032ms
+upload: 8ms

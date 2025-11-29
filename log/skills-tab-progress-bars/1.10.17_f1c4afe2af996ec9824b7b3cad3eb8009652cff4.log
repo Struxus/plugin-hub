@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/skills-tab-progress-bars/repo'...
+HEAD is now at f1c4afe Bump version
+download: 1642ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/skills-tab-progress-bars/repo/src/main/java/com/github/m0bilebtw/SkillsTabProgressBarsPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash npJg80Xmkxz7Bmh_arxIuQK0PvwbmIcQWz2m4sX_COM from commit f1c4afe2af996ec9824b7b3cad3eb8009652cff4
+build: 4454ms
+upload: 8ms

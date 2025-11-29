@@ -1,0 +1,29 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/gim-plugin/repo'...
+HEAD is now at 33bdc03 Bump version to 2.7.0
+download: 1794ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/gim-plugin/repo/src/main/java/com/gimp/GimPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /tmp/pluginhub-package8259605764930081814/gim-plugin/repo/src/main/java/com/gimp/GimPlugin.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 8.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+See https://docs.gradle.org/7.4/userguide/command_line_interface.html#sec:command_line_warnings
+
+BUILD SUCCESSFUL in 5s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash s3hHYAdydoXlqua1_996Xado9xjmu5VFuRKDdtExlKg from commit 33bdc0383225ccee67cd4a6ca006c88d2b2963b8
+build: 5487ms
+upload: 15ms

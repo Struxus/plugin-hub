@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/npc-id/repo'...
+HEAD is now at 34a1451 Add options to display name and only on hover
+download: 1707ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash EZQLNY1i0HJ8P_TSln5XX3KG1reLQr7LT2z9KEMhD44 from commit 34a14514e3c4ccfe34146795209a672733fd4e05
+build: 2996ms
+upload: 9ms

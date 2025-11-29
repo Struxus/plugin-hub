@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/afk-hellrat-behemoth/repo'...
+HEAD is now at a35830f Merge remote-tracking branch 'origin/master'
+download: 1420ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash RsHPsWJWSGnxZt-rz91itL1HdLC4O8yZVkQ4K1E5aOg from commit a35830fe8c74bb3eba045d1e544170dc19769cba
+build: 3647ms
+upload: 9ms

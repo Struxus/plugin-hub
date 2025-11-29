@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/amulet-of-chemistry-alerter/repo'...
+HEAD is now at e0516c1 Updated README with video tutorial example thing
+download: 1452ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 9s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash e2r6WfudT0WZGkc3_o9f8fRzyMYVQjkVydSIjIphioU from commit e0516c18efa85a211b39d7f96cb11ab92205ee20
+build: 9964ms
+upload: 8ms

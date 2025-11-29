@@ -1,0 +1,18 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/default-minimap-zoom/repo'...
+HEAD is now at a1deada Remove WidgetInfo (deprecated)
+download: 1775ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/default-minimap-zoom/repo/src/main/java/com/ywcode/defaultminimapzoom/DefaultMinimapZoomPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+built jar with hash Qy1jqAvggJLxBDKA6i8xVZsoeHF2eksnmdpEzBTr_6c from commit a1deadaf4d29a318da2a745b067e888ea36ab2db
+build: 3513ms
+upload: 9ms

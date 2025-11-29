@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/crab-stun-timers/repo'...
+HEAD is now at c9c6907 Merge pull request #4 from AnkouOSRS/1.1
+download: 1293ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/crab-stun-timers/repo/src/main/java/com/crabstuntimer/CrabStunPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 280ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash Ieg2R7nt3mdelinzT0POhLw2UD5xyxvo1uKDmT2RN-c from commit c9c690705613a55aeb0a40282ed78ddd0ad87c69
+build: 421ms
+upload: 9ms

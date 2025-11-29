@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/osrs-wiki-crowdsourcing/repo'...
+HEAD is now at 26e30f8 Merge pull request #41 from leejt/fix-messages
+download: 1974ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /tmp/pluginhub-package8259605764930081814/osrs-wiki-crowdsourcing/repo/src/main/java/com/Crowdsourcing/mlm/CrowdsourcingMLM.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash e_nDFRXRx1T1Yfz45osX67yZJ-bNLHs3ziPbIlOyqXQ from commit 26e30f8ff3312430fac1d1d8b1103adec50feac2
+build: 3743ms
+upload: 9ms

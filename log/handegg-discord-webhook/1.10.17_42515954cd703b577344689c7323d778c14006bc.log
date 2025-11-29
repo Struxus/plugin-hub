@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/handegg-discord-webhook/repo'...
+HEAD is now at 4251595 add final handegg
+download: 1300ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash nCjyDed1lnh4kuIySqtxMIh45e8Rt1lsTM39VhYyHfU from commit 42515954cd703b577344689c7323d778c14006bc
+build: 4152ms
+upload: 11ms

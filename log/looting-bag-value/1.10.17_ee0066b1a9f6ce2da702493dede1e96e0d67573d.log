@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/looting-bag-value/repo'...
+HEAD is now at ee0066b Add plugin icon
+download: 1814ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/looting-bag-value/repo/src/main/java/com/lootingbag/LootingBagPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 17s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash vCc0tV9FkrIYpcHRzAMhs4WdF7yznJ39IYNZFB009Rs from commit ee0066b1a9f6ce2da702493dede1e96e0d67573d
+build: 17701ms
+upload: 8ms

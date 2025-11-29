@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/grimy-animation/repo'...
+HEAD is now at 54326c1 changed animation id
+download: 1246ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 7s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash USh8gXTHPu4Et--bpMaTTMdwc_uEfEsBb1kzgQ-EHVM from commit 54326c1d08c34897933046eb0846904d6fdf35ed
+build: 7938ms
+upload: 6ms

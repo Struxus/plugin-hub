@@ -1,0 +1,18 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/temple-trek-bog-helper/repo'...
+HEAD is now at 1e17600 updated icon
+download: 2557ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/temple-trek-bog-helper/repo/src/main/java/com/sololegends/runelite/TempleTrekkingBogHelperPluginTest.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 511ms
+3 actionable tasks: 3 executed
+built jar with hash Iw30I3Wxy3ILUcW8SZf5luxpRMFbqA10b59g8hHtFhk from commit 1e176009d4dce7ee734d40bd967e74c3531f56c6
+build: 802ms
+upload: 9ms

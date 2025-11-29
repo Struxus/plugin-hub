@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/visual-sounds/repo'...
+HEAD is now at ae8b7e9 Merge pull request #13 from iProdigy/fix/region-instances
+download: 1488ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/visual-sounds/repo/src/main/java/com/visualsounds/VisualSoundsOverlay.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 8bn3TLLazCDCc4vjUKIVhpyCxRSpGWT7xXWoNfEgtiY from commit ae8b7e9e76f0b5c6d883184df51401fc15af6d83
+build: 4091ms
+upload: 7ms

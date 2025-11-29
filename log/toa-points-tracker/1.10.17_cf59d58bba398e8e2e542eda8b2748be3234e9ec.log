@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/toa-points-tracker/repo'...
+HEAD is now at cf59d58 fixed pet chance
+download: 1895ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/toa-points-tracker/repo/src/main/java/com/tuna/toa/ToAPointsPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 451ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash WJDM9Xbyihp_pTRelgkQ1Bh8TZAi1_nRCo_eiznCqPM from commit cf59d58bba398e8e2e542eda8b2748be3234e9ec
+build: 717ms
+upload: 8ms

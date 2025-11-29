@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/herblorerecipes/repo'...
+HEAD is now at f40d245 Merge pull request #16 from climbridecode/imp-repellent-tooltip
+download: 1685ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/herblorerecipes/repo/src/main/java/com/herblorerecipes/HerbloreRecipesOverlay.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash PaPZShLruL0dSlnDmQGLlRYmfwKRrUwuKp4Nz8Q0c9M from commit f40d245f6de6d62779977f953107f6ee3d0c8586
+build: 5324ms
+upload: 9ms

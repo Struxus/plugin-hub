@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/blindfold/repo'...
+HEAD is now at 87ab557 Merge pull request #13 from aHooder/fix-floating-point-camera
+download: 1396ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 551ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash cgTBYrqcPzLBiTohcD6z48yHP1G2ZQItCYZmbdxv0vE from commit 87ab5574997af2f2331317896005f6cc60bdd5ff
+build: 703ms
+upload: 10ms

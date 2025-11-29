@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/jingle-jingle/repo'...
+HEAD is now at 34da913 chore: doc & regex fixes
+download: 1670ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+built jar with hash jbH7Ul1zAolscEsHxkPORhUzzBue7fh8vQiBvg3ItO0 from commit 34da913c5cc278fa34599104fa9f008fe9fddb28
+build: 3582ms
+upload: 9ms

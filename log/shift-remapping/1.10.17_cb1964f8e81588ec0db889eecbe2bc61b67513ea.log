@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/shift-remapping/repo'...
+HEAD is now at cb1964f Updated version to 1.0.1
+download: 1315ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/shift-remapping/repo/src/main/java/com/shiftremapping/ShiftRemappingPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 455ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash GF0c_t-ZUZcDcyRBY7yZX9yMRiEk6pEk-lEz47F8X-o from commit cb1964f8e81588ec0db889eecbe2bc61b67513ea
+build: 722ms
+upload: 9ms

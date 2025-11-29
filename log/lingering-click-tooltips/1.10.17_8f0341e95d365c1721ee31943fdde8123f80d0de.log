@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/lingering-click-tooltips/repo'...
+HEAD is now at 8f0341e Patch v1.3.2
+download: 1359ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash Tj8VkZmaddDTptoEy3BEiPlWWmvhuJO2Wg83fw_WvLM from commit 8f0341e95d365c1721ee31943fdde8123f80d0de
+build: 4329ms
+upload: 61ms

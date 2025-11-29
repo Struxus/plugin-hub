@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/unpotted-reminder/repo'...
+HEAD is now at 526db7a Merge pull request #8 from AnkouOSRS/1.0.4
+download: 1304ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/unpotted-reminder/repo/src/main/java/com/unpottedreminder/UnpottedReminderPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 411ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash XjP18yW4bDNtvyORAoaVkWqqJVc643Np1T-Z1xQeWdI from commit 526db7a2b5e76299162a3d1f0a7087080c86b418
+build: 686ms
+upload: 9ms

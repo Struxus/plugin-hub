@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/last-recall/repo'...
+HEAD is now at 31c828c remove use of deprecated apis
+download: 1718ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/last-recall/repo/src/main/java/dev/dkvl/lastrecall/LastRecallWorldMapPoint.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 358ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash Sd0TUDLJNwaoz9BX3BPEQGaJlkubgFvNnAo4yXhNfg8 from commit 31c828cd655a1ceaaafba401d150cf5a36e30174
+build: 545ms
+upload: 8ms

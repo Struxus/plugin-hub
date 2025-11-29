@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tob-damage-counter/repo'...
+HEAD is now at 6c5b480 update runelite and gradle version
+download: 1683ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/tob-damage-counter/repo/src/main/java/gg/trevor/tobdamage/TobDamageCounterPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 378ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+avoid client.getVar, prefer client.getVarbitValue
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash nBn1u2871hU8rXvmuxWrtZe1rsDzYZ65pfP5vdymtSU from commit 6c5b480695f595c2ab55241801bd186e92e177e4
+build: 626ms
+upload: 8ms

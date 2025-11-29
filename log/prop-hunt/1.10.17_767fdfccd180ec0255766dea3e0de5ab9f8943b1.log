@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/prop-hunt/repo'...
+HEAD is now at 767fdfc Code clean up
+download: 1347ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash eEOoWXQ9gBTooDpi4gZ6l1SR7XovyMfeKoxyYCr5PFk from commit 767fdfccd180ec0255766dea3e0de5ab9f8943b1
+build: 3753ms
+upload: 6ms

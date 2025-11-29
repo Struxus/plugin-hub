@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/osrs-para-todos/repo'...
+HEAD is now at 5ef8d2e Update description
+download: 1330ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash CfsdR_PJYs4ZvQkheIvW6TVwMJfHLhQme0k4s1TxyRs from commit 5ef8d2ec0ddbddc095bf9a8c538ca42b0883428a
+build: 2612ms
+upload: 7ms

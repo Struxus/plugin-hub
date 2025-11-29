@@ -1,0 +1,17 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/zom-ignore-list-updater/repo'...
+HEAD is now at 6c6f089 Add unit to the alert time to so it makes more sense
+download: 1893ms
+
+> Configure project :
+Deprecated: accessing repo.runelite.net without tls
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+3 actionable tasks: 3 executed
+built jar with hash FQ2oDYl5pQEuSWJZZa_HEiBW9yFHJh5rT0w8eDsPxQw from commit 6c6f089ba4e7a2fd7294c5beeea3fceeebf3bcf6
+build: 1982ms
+upload: 7ms

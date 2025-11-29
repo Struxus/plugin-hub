@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/remaining-casts/repo'...
+HEAD is now at 1fd38f7 Updated README to reflect changes.
+download: 1347ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 572ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 6xrwocS-TF6lNeUFzi0uoVFbuVh9eUThOcCT0vCLtew from commit 1fd38f70979f761d53043cf866d2eedb10bb245d
+build: 826ms
+upload: 9ms

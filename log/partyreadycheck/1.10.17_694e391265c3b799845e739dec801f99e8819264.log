@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/partyreadycheck/repo'...
+HEAD is now at 694e391 Merge pull request #6
+download: 1293ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+built jar with hash w9oe395oZtr7wzhiZE9ctgV55lrTozmFLvLxgAFQCHE from commit 694e391265c3b799845e739dec801f99e8819264
+build: 4282ms
+upload: 7ms

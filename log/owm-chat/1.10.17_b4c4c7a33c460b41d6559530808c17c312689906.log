@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/owm-chat/repo'...
+HEAD is now at b4c4c7a Merge remote-tracking branch 'origin/master'
+download: 1361ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash OeotAQMhQs317Zl4RorQXXE_eApSbkCwQ7h7CcbqNsE from commit b4c4c7a33c460b41d6559530808c17c312689906
+build: 5318ms
+upload: 9ms

@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/runeprofile/repo'...
+HEAD is now at d2df40f small ui changes
+download: 1858ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 790ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash EHiCYHYfwUxbH33P1QMxiXXdOV8eDtbhLHMPDB2xuOU from commit d2df40f83e6eedc76315e3f2242614bc3903a633
+build: 1210ms
+upload: 25ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/ham-store-rooms/repo'...
+HEAD is now at 9deefcc Create LICENSE
+download: 1295ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 2LfQ8VSA5-DguEQ5lC82om52HdHJv_b2LgvBjDYtMEM from commit 9deefcc01ca6a026eb9044c55a818a79d1c5ed4d
+build: 3581ms
+upload: 7ms

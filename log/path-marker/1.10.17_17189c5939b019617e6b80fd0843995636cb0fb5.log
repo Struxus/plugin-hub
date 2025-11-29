@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/path-marker/repo'...
+HEAD is now at 17189c5 Merge pull request #8 from N19htfox/master
+download: 1474ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 6Va8P3jLhNFsQL7Y1E6m7zA2qeBqhSBPlXwzr8FxAhg from commit 17189c5939b019617e6b80fd0843995636cb0fb5
+build: 2627ms
+upload: 9ms

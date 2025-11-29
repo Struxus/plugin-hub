@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tob-light-up/repo'...
+HEAD is now at a21d148 Update ToB Light Up to v1.1
+download: 1706ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 248ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash pk39OHIE-ziEMAukNWjPjUyU8xQBPhQoGa25o4k02Ks from commit a21d1489eb70567854012506a0d8dd7aabb86cc3
+build: 471ms
+upload: 8ms

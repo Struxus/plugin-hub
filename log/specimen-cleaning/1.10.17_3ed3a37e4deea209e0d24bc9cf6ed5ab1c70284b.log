@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/specimen-cleaning/repo'...
+HEAD is now at 3ed3a37 add icon
+download: 1396ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash MDj8NfvVc7olIzHzbb3q3c3E1OPq4wOKoRjJ_TBrfik from commit 3ed3a37e4deea209e0d24bc9cf6ed5ab1c70284b
+build: 5717ms
+upload: 9ms

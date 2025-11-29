@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/pickpocket-helper/repo'...
+HEAD is now at b2dde45 add gloves of silence breaking notification
+download: 1526ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 583ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash PPhp3-veNI6vrJ_rxJwX9w0_MnARTlbp93pAc12qmjY from commit b2dde458886f0be68e9d54fddd2abaa2645bbba0
+build: 1079ms
+upload: 21ms

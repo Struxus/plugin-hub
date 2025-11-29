@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/platz/repo'...
+HEAD is now at 77748ed Merge pull request #1 from keyosk/platz-config-fix
+download: 1733ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 303ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash E58JQju3ydU-89fFoIjY81oz2LTBCQqc3JHJgJsSXKw from commit 77748ed7d25d9d8d875236f087008f6a48103d97
+build: 528ms
+upload: 7ms

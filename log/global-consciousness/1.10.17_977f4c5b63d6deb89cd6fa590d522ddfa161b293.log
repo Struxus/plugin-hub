@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/global-consciousness/repo'...
+HEAD is now at 977f4c5 changed to plugin panel + chatbox item search
+download: 1358ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/global-consciousness/repo/src/main/java/com/globalconsciousness/GlobalConsciousnessPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 296ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 6WDv_0AhwQW0VRPOj9d-WyaLqCg1C7X7x5nj_c-ImzM from commit 977f4c5b63d6deb89cd6fa590d522ddfa161b293
+build: 474ms
+upload: 9ms

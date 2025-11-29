@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/ignore-list-ban-tracker/repo'...
+HEAD is now at 87193ad Fix build for plugin hub
+download: 1435ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 304ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ejBrkchWaWDFuXTUGZZiMe5f7doamXuRrCDnQ0OO7ro from commit 87193add59a01ceb57d753271bb98511ced8ae69
+build: 494ms
+upload: 9ms

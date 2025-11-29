@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/konar-milestone-reminder/repo'...
+HEAD is now at 75e8cdd Bug Fix - Non-Konar slayer masters were always hidden regardless of task count.
+download: 1319ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 315ms
+3 actionable tasks: 3 executed
+built jar with hash jnJifsBRAf5IyA0OoYRAzuirdj3za-Fp-QBcA6na76g from commit 75e8cddf7ed62ab4d39fc7545268a73de0a00972
+build: 512ms
+upload: 9ms

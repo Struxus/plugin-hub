@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/skilling-notifications/repo'...
+HEAD is now at 2f7b8dc Merge branch 'skilling-notifications' of https://github.com/jodelahithit/runelite-plugins into skilling-notifications
+download: 1807ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash gJDsJjtQIzYLWtZeEsg0pxGE2YucLybFeYUYA9xU_aE from commit 2f7b8dcaef53dc719fbe2fa255841d9fe2be8a7c
+build: 5992ms
+upload: 10ms

@@ -1,0 +1,60 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/emote-clue-items/repo'...
+HEAD is now at 8557bc8 Combined bugfixes (#97)
+download: 3325ms
+File "readme/item-collection-log-caching.gif" is skipped from the source archive as it would make it too big (3 MiB)
+File "readme/status-management-updates.gif" is skipped from the source archive as it would make it too big (5 MiB)
+
+> Task :compileJava FAILED
+/tmp/pluginhub-package8259605764930081814/emote-clue-items/repo/src/main/java/com/larsvansoest/runelite/clueitems/data/EmoteClue.java:61: error: EmoteClue is not abstract and does not override abstract method getLocation(ClueScrollPlugin) in LocationClueScroll
+public final class EmoteClue implements LocationClueScroll
+             ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+1 error
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+
+* Get more help at https://help.gradle.org
+
+BUILD FAILED in 1s
+1 actionable task: 1 executed
+build: 2849ms
+package failed
+net.runelite.pluginhub.packager.PluginBuildException: emote-clue-items: build failed
+	at net.runelite.pluginhub.packager.PluginBuildException.of(PluginBuildException.java:54)
+	at net.runelite.pluginhub.packager.Plugin.build(Plugin.java:536)
+	at net.runelite.pluginhub.packager.Packager.buildPlugin(Packager.java:215)
+	at net.runelite.pluginhub.packager.Packager.lambda$buildPlugins$0(Packager.java:155)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+Caused by: org.gradle.tooling.BuildException: Could not execute build using connection to Gradle installation '/home/spooky/.gradle/wrapper/dists/gradle-7.4-all/aadb4xli5jkdsnukm30eibyiu/gradle-7.4'.
+	...
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+	... 1 more
+Caused by: org.gradle.internal.exceptions.LocationAwareException: Execution failed for task ':compileJava'.
+	...
+Caused by: org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':compileJava'.
+	...
+	... 2 more
+Caused by: org.gradle.api.internal.tasks.compile.CompilationFailedException: Compilation failed; see the compiler error output for details.
+	...
+	at jdk.internal.reflect.GeneratedMethodAccessor425.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	...
+	... 30 more
+
+
+emote-clue-items: build failed
+
+

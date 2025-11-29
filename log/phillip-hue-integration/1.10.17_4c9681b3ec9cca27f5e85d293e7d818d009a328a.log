@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/phillip-hue-integration/repo'...
+HEAD is now at 4c9681b Update build.gradle
+download: 1309ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 689ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ydsimG8lCI8gB9ajHMcJmLKLt0LPzV_lj0yqurOmPK4 from commit 4c9681b3ec9cca27f5e85d293e7d818d009a328a
+build: 1156ms
+upload: 12ms

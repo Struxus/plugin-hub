@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/dink/repo'...
+HEAD is now at d98697c Release Dink 1.6.5 (#360)
+download: 2041ms
+
+> Task :compileJava
+/tmp/pluginhub-package8259605764930081814/dink/repo/src/main/java/dinkplugin/util/SerializedOffer.java:11: warning: Not generating hashCode: One of equals or hashCode exists. You should either write both of these or none of these (in the latter case, lombok generates them).
+@Data
+^
+Note: /tmp/pluginhub-package8259605764930081814/dink/repo/src/main/java/dinkplugin/util/ConfigUtil.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+1 warning
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash RUqptfC09hT6yQ87MMpTU0fb1_cCbBT_fLnWqcQazdI from commit d98697c038629920007c341a5afe7fd9715fa269
+build: 4902ms
+upload: 9ms

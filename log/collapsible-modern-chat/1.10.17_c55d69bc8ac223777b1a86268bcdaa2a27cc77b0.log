@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/collapsible-modern-chat/repo'...
+HEAD is now at c55d69b Update collapsiblemodernchatplugin.java
+download: 1974ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/collapsible-modern-chat/repo/src/main/java/com/collapsiblemodernchat/collapsiblemodernchatplugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 322ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 1UzK3ZUSqA8hYrl3r1k0W1V3Gm7Ia1JbEZlyATLTvCs from commit c55d69bc8ac223777b1a86268bcdaa2a27cc77b0
+build: 470ms
+upload: 7ms

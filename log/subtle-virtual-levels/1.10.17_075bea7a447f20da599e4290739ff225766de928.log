@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/subtle-virtual-levels/repo'...
+HEAD is now at 075bea7 author update
+download: 1751ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/subtle-virtual-levels/repo/src/main/java/io/hydrox/subtlevirtuallevels/SubtleVirtualLevelsPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 319ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash W_SbhiH9H7SWWhp01cUNG6jf5ipUKQil229MJ7IdrzE from commit 075bea7a447f20da599e4290739ff225766de928
+build: 562ms
+upload: 8ms

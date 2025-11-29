@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/group-ironmen-tracker/repo'...
+HEAD is now at 74297a2 remove areItemsOnPage check from collection log
+download: 1397ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 8Ur_1LZi9k_IY7cJWVFDbP5YrKxE7ULK4eCp-HtEYRg from commit 74297a275eb17a627be1078dad7651d0eedba237
+build: 3455ms
+upload: 8ms

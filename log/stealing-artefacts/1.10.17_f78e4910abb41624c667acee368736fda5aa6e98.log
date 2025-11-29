@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/stealing-artefacts/repo'...
+HEAD is now at f78e491 Merge pull request #9 from aturnerr/master
+download: 1700ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/stealing-artefacts/repo/src/main/java/io/cbitler/stealingartefacts/StealingArtefactsPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 343ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash C82JZCsRazsEzqJin3HlOROs4DQMONOOOK5OiKunrA0 from commit f78e4910abb41624c667acee368736fda5aa6e98
+build: 588ms
+upload: 7ms

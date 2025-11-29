@@ -1,0 +1,18 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/zom-dense-essence/repo'...
+HEAD is now at 46e40e6 null the altars on LOADING
+download: 1893ms
+
+> Configure project :
+Deprecated: accessing repo.runelite.net without tls
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 302ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash te2WHIEc-EabFHD2X5Kq5VfFWGpBRMs4uCFug6T4QH0 from commit 46e40e6f03b8e2b9d911bf441bfad4eaa1b35b36
+build: 584ms
+upload: 7ms

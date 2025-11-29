@@ -1,0 +1,16 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/dude-wheres-my-stuff/repo'...
+HEAD is now at 17201c9 Merge pull request #213 from Thource/v2.4.0
+download: 2729ms
+File "readme/carryables.gif" is skipped from the source archive as it would make it too big (7 MiB)
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash vvoDf_zxPnX7Ea76lBQ34YWEW5WHnkluDdpW6ChsMjU from commit 17201c9a9942366b7de707bed30d0157df9af0bd
+build: 5165ms
+upload: 48ms

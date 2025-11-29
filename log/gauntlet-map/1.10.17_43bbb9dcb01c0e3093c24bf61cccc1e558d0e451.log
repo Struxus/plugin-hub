@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/gauntlet-map/repo'...
+HEAD is now at 43bbb9d Merge pull request #2 from StickySerum/dev
+download: 1352ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 402ms
+4 actionable tasks: 4 executed
+built jar with hash k2qk3Su0mPckRchonNSUhH2nzb59piUUmb-08chSDYs from commit 43bbb9dcb01c0e3093c24bf61cccc1e558d0e451
+build: 624ms
+upload: 8ms

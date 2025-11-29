@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/step-counter/repo'...
+HEAD is now at 6e71444 Create LICENSE
+download: 1455ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 289ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 9sOuJxNgocUNHcCI-yQ8PC__PYezJBryYzxKfnlxcmg from commit 6e71444e0fae27a7a199cfbea315907987540ac6
+build: 512ms
+upload: 10ms

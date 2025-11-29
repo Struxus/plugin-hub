@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/dont-eat-it/repo'...
+HEAD is now at 75bf350 author update
+download: 1823ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 586ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash hR4RqrMmoReY0P2HG_BdN57rIjkWeuYY7emzwL_ujyQ from commit 75bf3501c3fa72a74548a54593d52ce0b8de6b7c
+build: 763ms
+upload: 7ms

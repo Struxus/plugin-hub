@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/boss-name-replacer/repo'...
+HEAD is now at 16db75f Update Boss Name Replacer to 1.2v- added scoreboard replacer and examine text
+download: 1661ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 316ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash BKPUhS2lYGgXIAzytTC8vWRjlNIoSB6FrqcGFWsApyY from commit 16db75f2a6aebd78a302efb9b2166d33a1ae0fdf
+build: 456ms
+upload: 7ms

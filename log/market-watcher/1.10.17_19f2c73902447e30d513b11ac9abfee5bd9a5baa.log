@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/market-watcher/repo'...
+HEAD is now at 19f2c73 Create LICENSE
+download: 1729ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 21s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash YGzk_UVB7Gi7u-A0rzgujg4rQB_OlQ1UfjS6-SRLyos from commit 19f2c73902447e30d513b11ac9abfee5bd9a5baa
+build: 21968ms
+upload: 7ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/cape-counter/repo'...
+HEAD is now at 958c485 minimum of 1 cape
+download: 1292ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash O_KXaSXzv_9SlIWKFyP33Cf6VpAhISsh0a7gXoeYRbs from commit 958c4851d614a334fa172b4f30df14c3751a8f1c
+build: 2590ms
+upload: 7ms

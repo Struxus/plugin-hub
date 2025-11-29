@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/chat-name-colors/repo'...
+HEAD is now at efbaa86 Create LICENSE
+download: 1392ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 349ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash fYJnUi9TRMELIgMRtReOUKMOTOKqL3jRYgynLZj6bi0 from commit efbaa86712e6a50ea174b3a540a9d3f9a92e1026
+build: 494ms
+upload: 6ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/aerial-fishing/repo'...
+HEAD is now at 832eeea Add LICENSE
+download: 1683ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 339ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash VGgZDZUaOAE6RtimE4YRpH5JJzOCIPSjbfDZe1kofJk from commit 832eeea0b13a9bdcff9858a4411cbfb2c74d0037
+build: 506ms
+upload: 7ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/purchase-progress/repo'...
+HEAD is now at facf1e2 Update version to 1.2.1
+download: 1396ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 10s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 8UoQH8zwyWSX3cumzffTF3S0atgPxVeOGdC3FbyUjOo from commit facf1e2b51462fee6c7ba4e85012ff961635756c
+build: 11021ms
+upload: 9ms

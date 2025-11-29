@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/afk-threshold/repo'...
+HEAD is now at 22efc13 Update to add imcando infernal eel crushing id
+download: 1298ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/afk-threshold/repo/src/main/java/com/example/afkthreshold/AfkThresholdPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 9ICEWRqdfzIQ7Ue0jwebCshYQieSD-kiWib-BZKLXrA from commit 22efc1386309e19847d9db411cae29c636b1814d
+build: 3551ms
+upload: 6ms

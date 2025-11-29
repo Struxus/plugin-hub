@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/no-new-items/repo'...
+HEAD is now at 6e40f37 Added a toggle for the quest 'The Path of Glouphrie'.
+download: 1407ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 13s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash Xsi9osYwsyDLnQSg21DEZQipI5Fff3EjaelqB54lpa8 from commit 6e40f371bd523aa385c85bb5b27ea6daa7d92f78
+build: 13447ms
+upload: 11ms

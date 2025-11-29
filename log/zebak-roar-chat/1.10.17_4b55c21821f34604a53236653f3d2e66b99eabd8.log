@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/zebak-roar-chat/repo'...
+HEAD is now at 4b55c21 Create LICENSE
+download: 1687ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash h4Xw_JpIb31ZeHEQyi3WJJyDDV02xiksJPblFEmqxwg from commit 4b55c21821f34604a53236653f3d2e66b99eabd8
+build: 6543ms
+upload: 7ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/specimen-cleaning-extended/repo'...
+HEAD is now at 5080256 Create LICENSE
+download: 1347ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 1BLpR2oKXtqyVt2sz2pyYiQoPnptPsVnZollX0KCDO8 from commit 50802566379e6d04264f2a79af6cdd2dc2716919
+build: 2962ms
+upload: 7ms

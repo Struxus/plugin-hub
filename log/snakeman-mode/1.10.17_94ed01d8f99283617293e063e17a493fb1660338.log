@@ -1,0 +1,22 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/snakeman-mode/repo'...
+HEAD is now at 94ed01d SnakemanMode plugin
+download: 1853ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+avoid client.getVar, prefer client.getVarbitValue
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash rQXHH_LsHp8GIxC5FNmaTmSWlargifSK_azltI1uBO8 from commit 94ed01d8f99283617293e063e17a493fb1660338
+build: 4307ms
+upload: 9ms

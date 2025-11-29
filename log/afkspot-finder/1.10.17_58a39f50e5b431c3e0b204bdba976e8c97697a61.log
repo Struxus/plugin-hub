@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/afkspot-finder/repo'...
+HEAD is now at 58a39f5 bug fix on NPC size
+download: 1646ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 300ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash rkzi6UDBCdIVNbNgNObiAEHqp26imwVK35Agpznds24 from commit 58a39f50e5b431c3e0b204bdba976e8c97697a61
+build: 411ms
+upload: 7ms

@@ -1,0 +1,18 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/zom-nmz-util/repo'...
+HEAD is now at 22e4256 Remove rockcake from config, as it's in main client.
+download: 1717ms
+
+> Configure project :
+Deprecated: accessing repo.runelite.net without tls
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 272ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash Y83XQ1vHhIe97vsHe-f7v24NBIeMu7Ju4QgtvpORw7I from commit 22e4256e3987f5f028a9d945002414cc89750146
+build: 517ms
+upload: 7ms

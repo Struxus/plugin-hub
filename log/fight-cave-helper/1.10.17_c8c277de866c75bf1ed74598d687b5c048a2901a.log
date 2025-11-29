@@ -1,0 +1,16 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/fight-cave-helper/repo'...
+HEAD is now at c8c277d added icon file
+download: 2846ms
+File "readme-files/wave-selection-4.gif" is skipped from the source archive as it would make it too big (3 MiB)
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash GSuDmLn5ghAMKyHzW4s_j6nME-8uWtl0iCQOD49ReGY from commit c8c277de866c75bf1ed74598d687b5c048a2901a
+build: 2607ms
+upload: 88ms

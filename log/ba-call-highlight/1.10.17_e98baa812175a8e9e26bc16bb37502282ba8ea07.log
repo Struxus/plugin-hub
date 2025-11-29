@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/ba-call-highlight/repo'...
+HEAD is now at e98baa8 Merge pull request #3 from rsfost/role-bug
+download: 1284ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 294ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash CWMOnoJGLbJxISsSXl4Q4MONgdgxu2TshHNFU_jfS1s from commit e98baa812175a8e9e26bc16bb37502282ba8ea07
+build: 408ms
+upload: 7ms

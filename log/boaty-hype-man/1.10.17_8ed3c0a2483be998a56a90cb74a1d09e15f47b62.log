@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/boaty-hype-man/repo'...
+HEAD is now at 8ed3c0a Merge pull request #1 from Hampo/patch-1
+download: 1328ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 424ms
+3 actionable tasks: 3 executed
+built jar with hash wd9wtN25Jwy1J76CVyVI1g_SiBT3i_FZewfNEzPVr3w from commit 8ed3c0a2483be998a56a90cb74a1d09e15f47b62
+build: 584ms
+upload: 9ms

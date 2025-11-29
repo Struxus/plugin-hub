@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/pre-eoc-xp-drops/repo'...
+HEAD is now at 141b5b6 Performance Optimizations - No longer grabbbing the Exp of the displayed skill from the client on draw, but on stat change.
+download: 1394ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 768ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 0CIxqtsK3NhV1RFSNxAE3K-imwiUgQSKJOnnh5rLZRg from commit 141b5b65e222d9b19d8de6d5e90cbcfe88297c1f
+build: 1131ms
+upload: 11ms

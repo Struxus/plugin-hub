@@ -1,0 +1,16 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/decimal-prices/repo'...
+HEAD is now at 1db835b add unit testing. switch from double to BigDecimal for precision. prevent entering of numbers greater than 2147483647.
+download: 4561ms
+File "example.gif" is skipped from the source archive as it would make it too big (54 MiB)
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash hZbcrD072MOuK-fhI4RRn1s10p47ERaCtAFAJQD2IHs from commit 1db835ba25debba83d310868e3ea49ba8cb24733
+build: 4733ms
+upload: 8ms

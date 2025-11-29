@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/daily-impling-jars/repo'...
+HEAD is now at f70882d Removed Config file
+download: 1472ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash twFZefPEH5s3puVE-MORM6vYXx8GXuiDBGX2BEbOrtk from commit f70882d60fe0eeef4f03847d46dfd24cb765f66b
+build: 1458ms
+upload: 8ms

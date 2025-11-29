@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/sound-swapper/repo'...
+HEAD is now at ddce739 Fix: Wrap setGameState call for thread safety (#17)
+download: 1354ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 329ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash YL6ndklgGRXM_FWv0PBQf_XcKq-qEqNT6EJz4DSCZ14 from commit ddce739d9e928dd14a3e7bca176afc9dfab1d6c9
+build: 574ms
+upload: 7ms

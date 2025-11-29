@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/gnomechildify/repo'...
+HEAD is now at e3ea98f update to 0.2.0, remove shents branding, update to add value to the plugin hub
+download: 1405ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 635ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash WF2zrUvKgz578dYtYHaW0UynNlo3KB6lLurvvu787Uc from commit e3ea98f55f4e0b08ed3b09bd445a4a49ab63a8ba
+build: 825ms
+upload: 8ms

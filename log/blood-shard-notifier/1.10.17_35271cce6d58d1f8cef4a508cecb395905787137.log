@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/blood-shard-notifier/repo'...
+HEAD is now at 35271cc Merge pull request #1 from jurrejelle/add-license-1
+download: 1360ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 403ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash -_8MSMXG_rajd_0vzKNcHRsnu-oQRWMP-DXCHFvBrOM from commit 35271cce6d58d1f8cef4a508cecb395905787137
+build: 538ms
+upload: 8ms

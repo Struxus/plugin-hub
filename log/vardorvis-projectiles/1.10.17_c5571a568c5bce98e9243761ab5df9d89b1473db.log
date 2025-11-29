@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/vardorvis-projectiles/repo'...
+HEAD is now at c5571a5 Create LICENSE
+download: 1335ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+built jar with hash jyNqyy3BDg1HE_-OIjJPcbVhJh5_ahhy6Dsh-KUtr8w from commit c5571a568c5bce98e9243761ab5df9d89b1473db
+build: 4195ms
+upload: 9ms

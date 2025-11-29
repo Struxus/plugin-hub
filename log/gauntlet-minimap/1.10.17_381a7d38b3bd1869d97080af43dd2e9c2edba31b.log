@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/gauntlet-minimap/repo'...
+HEAD is now at 381a7d3 Update Object IDs and fix typos
+download: 1350ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash X7kitCXJltQw4HdY4sVraNTFfg-iaHctFamPApZ423Y from commit 381a7d38b3bd1869d97080af43dd2e9c2edba31b
+build: 4154ms
+upload: 9ms

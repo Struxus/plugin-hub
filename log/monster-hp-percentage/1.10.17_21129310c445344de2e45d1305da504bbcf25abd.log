@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/monster-hp-percentage/repo'...
+HEAD is now at 2112931 Remove despawn name checks
+download: 1605ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 389ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash pNqd_X9aCOrC8dv4VQFXyT4WBMzIhO8gz2MQyFpCO8o from commit 21129310c445344de2e45d1305da504bbcf25abd
+build: 601ms
+upload: 8ms

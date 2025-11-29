@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/arceuus-timers/repo'...
+HEAD is now at 591330b - Add back throw Exceptions that were accidentally deleted
+download: 1763ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 568ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 87blEh7VHzlOrW7xZ5UERsRfe4_5fAvmogkp0g3c3GU from commit 591330b8f32d65877d9a3234c6fbce070eebfb9f
+build: 709ms
+upload: 9ms

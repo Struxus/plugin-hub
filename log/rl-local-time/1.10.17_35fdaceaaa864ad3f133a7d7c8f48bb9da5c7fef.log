@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/rl-local-time/repo'...
+HEAD is now at 35fdace Add LICENSE file for RL build
+download: 1295ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ejgC9xeMo6YMfBO7PxD9HMDVjMLU6k4EmsCj9a4GpOg from commit 35fdaceaaa864ad3f133a7d7c8f48bb9da5c7fef
+build: 4015ms
+upload: 7ms

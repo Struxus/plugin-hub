@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/loot-lookup/repo'...
+HEAD is now at 9ecd0e8 v1.1.9 - Revert transparent bg color
+download: 1743ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/loot-lookup/repo/src/main/java/com/lootlookup/osrswiki/WikiScraper.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 800ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash O6GjWoIkTb4FWXYV9QNdiSCNvZur4qdWT7A_vn-WDkQ from commit 9ecd0e8516b766a656826700a96d2660c4251a03
+build: 1057ms
+upload: 8ms

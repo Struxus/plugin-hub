@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/party-points/repo'...
+HEAD is now at 6a7d721 Update runelite-plugin.properties
+download: 1377ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 384ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash jYhcl4vqMQdIa_b7N3uv-6_byPrfknQkcSq7FQ62pb8 from commit 6a7d7213f8e4f543cc3cc55de6c1f15afb74cfb8
+build: 602ms
+upload: 7ms

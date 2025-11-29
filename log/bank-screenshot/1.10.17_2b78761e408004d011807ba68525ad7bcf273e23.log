@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/bank-screenshot/repo'...
+HEAD is now at 2b78761 support resource packs
+download: 1743ms
+
+> Configure project :
+Deprecated: accessing repo.runelite.net without tls
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/bank-screenshot/repo/src/main/java/io/ryoung/bankscreenshot/BankScreenshotPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 9s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash IZufKrYCuV5BTG_C_rdIaDKSK90enfbn4iNxVcrLRKo from commit 2b78761e408004d011807ba68525ad7bcf273e23
+build: 9302ms
+upload: 8ms

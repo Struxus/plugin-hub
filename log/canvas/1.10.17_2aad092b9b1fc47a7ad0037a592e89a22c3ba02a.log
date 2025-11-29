@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/canvas/repo'...
+HEAD is now at 2aad092 Merge remote-tracking branch 'origin/master'
+download: 2319ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+built jar with hash wykyU9JMnz1JMMUyoB2wpGrdYMRJAgoI-0pNmqJ196A from commit 2aad092b9b1fc47a7ad0037a592e89a22c3ba02a
+build: 4071ms
+upload: 9ms

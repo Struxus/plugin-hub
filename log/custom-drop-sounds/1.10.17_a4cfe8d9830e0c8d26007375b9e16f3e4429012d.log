@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/custom-drop-sounds/repo'...
+HEAD is now at a4cfe8d fixed support hithub link
+download: 2374ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 782ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 6CCKQxi4QZe9hnQzmQdGyFKUXhZMfiNsKLK8hdRslVw from commit a4cfe8d9830e0c8d26007375b9e16f3e4429012d
+build: 1710ms
+upload: 37ms

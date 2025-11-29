@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/trackscape-connector/repo'...
+HEAD is now at 752a1fc Added ability to flag if broadcast is from leagues world
+download: 2177ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+4 actionable tasks: 4 executed
+built jar with hash cbLV6iB1q4Jwq5xrcpV7qgyqiu3UIZzaTYgHb7OzpHM from commit 752a1fc3b66669cd5d28c551d31af2ae13ebed04
+build: 3698ms
+upload: 15ms

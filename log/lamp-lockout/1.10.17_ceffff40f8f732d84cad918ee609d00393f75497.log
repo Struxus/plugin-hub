@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/lamp-lockout/repo'...
+HEAD is now at ceffff4 Resize icon to proper resolution
+download: 1364ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/lamp-lockout/repo/src/main/java/com/lamplockout/LampLockoutPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 9weTfk8Vma0GSOQBOAXhWHBSGZRUfvnVDcKHn5Klelk from commit ceffff40f8f732d84cad918ee609d00393f75497
+build: 2230ms
+upload: 10ms

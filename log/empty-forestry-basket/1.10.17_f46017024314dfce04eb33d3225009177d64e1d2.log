@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/empty-forestry-basket/repo'...
+HEAD is now at f460170 Added license
+download: 1310ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+built jar with hash key6NBQhkTMded1uj9Q6m6URgSYN6cqhr5SfgcRnN1E from commit f46017024314dfce04eb33d3225009177d64e1d2
+build: 3491ms
+upload: 9ms

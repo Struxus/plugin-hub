@@ -1,0 +1,20 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/the-gauntlet/repo'...
+HEAD is now at de3298b remove reflection
+download: 1573ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/the-gauntlet/repo/src/main/java/ca/gauntlet/module/maze/MazeModule.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 887ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+built jar with hash JDMpRmRjgnfOt8i_3r_4tiqznuyNHP1HDws48fh9Qoo from commit de3298b016fbcddcbf396294c114bd47770ed4c2
+build: 1221ms
+upload: 10ms

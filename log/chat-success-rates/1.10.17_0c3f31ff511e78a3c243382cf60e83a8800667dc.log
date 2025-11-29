@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/chat-success-rates/repo'...
+HEAD is now at 0c3f31f Pet fish message typo
+download: 2802ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/chat-success-rates/repo/src/main/java/com/chatsuccessrates/ChatSuccessRatesPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash GSEg41QIANaX8EsUcmSoe5x8AUFTTwRhMh1K2g9qojo from commit 0c3f31ff511e78a3c243382cf60e83a8800667dc
+build: 4599ms
+upload: 9ms

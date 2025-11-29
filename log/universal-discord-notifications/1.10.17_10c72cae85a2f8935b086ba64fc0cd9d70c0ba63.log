@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/universal-discord-notifications/repo'...
+HEAD is now at 10c72ca Updated readme for multiple webhook URLs
+download: 1705ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/universal-discord-notifications/repo/src/main/java/universalDiscord/UniversalDiscordPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash a0ngWzXb_VGZeS56--gatAHofKQkXDUGzGjtkJ2a20E from commit 10c72cae85a2f8935b086ba64fc0cd9d70c0ba63
+build: 2919ms
+upload: 7ms

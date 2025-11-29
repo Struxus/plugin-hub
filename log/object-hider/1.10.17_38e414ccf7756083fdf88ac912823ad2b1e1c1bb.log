@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/object-hider/repo'...
+HEAD is now at 38e414c disallow functionality in Sotetseg regions
+download: 1739ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ef7rTsNq6GPkvHKS4Oe9sptFay9iy3WjRcSjR0UUXYo from commit 38e414ccf7756083fdf88ac912823ad2b1e1c1bb
+build: 2828ms
+upload: 16ms

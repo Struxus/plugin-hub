@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/chat-transcripts/repo'...
+HEAD is now at ea9e41d Merge pull request #17 from MarbleTurtle/Temp
+download: 1765ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 17w1IFY6xZC6KARxpBVvUHoTpqztwC-HKWmRR6TMW_o from commit ea9e41d7d122dd2fc1483afc0440b9016a38469b
+build: 3301ms
+upload: 60ms

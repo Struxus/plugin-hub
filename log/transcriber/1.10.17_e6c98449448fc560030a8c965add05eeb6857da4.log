@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/transcriber/repo'...
+HEAD is now at e6c9844 Add option to transcribe NPC overhead text
+download: 1743ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/transcriber/repo/src/main/java/com/transcriber/TranscriberPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash __KoKCBax6NvTY3UgQp1fxQeyk9omix5p_Gje-bNz7U from commit e6c98449448fc560030a8c965add05eeb6857da4
+build: 4324ms
+upload: 9ms

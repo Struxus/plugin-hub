@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/vm-stability-tracker/repo'...
+HEAD is now at efcb2c3 fix target component id
+download: 1373ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash RV-CeCEMOlm2oFlOamSp2ERH2TKPZ4J3Rub_uQ5OsPQ from commit efcb2c315ba49a174f82a66d85df66c08e0b3d0e
+build: 3804ms
+upload: 7ms

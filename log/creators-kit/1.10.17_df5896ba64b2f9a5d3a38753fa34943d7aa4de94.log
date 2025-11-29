@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/creators-kit/repo'...
+HEAD is now at df5896b - Added a Config option for setting Transmog animations outside of None or Player animations
+download: 3101ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ojy7jj0a0ti143gEumX0peYIoElND4fgEKnBx8sCRvA from commit df5896ba64b2f9a5d3a38753fa34943d7aa4de94
+build: 1612ms
+upload: 9ms

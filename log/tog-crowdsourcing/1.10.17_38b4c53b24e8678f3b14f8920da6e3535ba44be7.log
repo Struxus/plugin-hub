@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tog-crowdsourcing/repo'...
+HEAD is now at 38b4c53 Merge pull request #8 from jcarbelbide/user/jcarbelbide/update-runelite-version
+download: 1347ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/tog-crowdsourcing/repo/src/main/java/com/togcrowdsourcing/ui/WorldHopper.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash XPB0Ej40DSFGJcnoT0Gy4P8Q99AfmfX5De4IrneR0gQ from commit 38b4c53b24e8678f3b14f8920da6e3535ba44be7
+build: 4705ms
+upload: 8ms

@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/level-up-quest-requirements/repo'...
+HEAD is now at 3b6bece Correct Secrets of the North requirements
+download: 1715ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/level-up-quest-requirements/repo/src/main/java/com/levelupquestreqs/LevelUpQuestReqsInterfaceInput.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /tmp/pluginhub-package8259605764930081814/level-up-quest-requirements/repo/src/main/java/com/levelupquestreqs/skillmaps/MaxSkillRequirements.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 584ms
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash WhBhqrvigsFj0rhPLUNrq6Rp9zDgZ9AIe-RITndDKyM from commit 3b6becec44d426ae6b44f323045b6fce07b49fac
+build: 803ms
+upload: 7ms

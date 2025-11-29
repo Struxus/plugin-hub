@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tile-packs/repo'...
+HEAD is now at b4b7324 replace sep tiles
+download: 1608ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash PPPFTmzxP1VCaFm_guSkzOsPDZcuSwqsyq_Nb7EYA1s from commit b4b73241cf0fd5d2e0ca74031d5f3e83bdea5b56
+build: 5029ms
+upload: 27ms

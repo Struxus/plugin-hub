@@ -1,0 +1,17 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/rl-weather/repo'...
+HEAD is now at 770225e Merge pull request #21 from ipkpjersi/volume-level
+download: 2701ms
+File "demo.gif" is skipped from the source archive as it would make it too big (6 MiB)
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+warning: the output jar is 8MiB, which is nearing our limit of 10MiB
+built jar with hash N48BuRfDJC10torWpxFn1IJw9ZJg_Wd8iP3lcGwUj9s from commit 770225ebc0af097bcbd1a165aedad67ba06dac35
+build: 3556ms
+upload: 80ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/chop-chop-stop/repo'...
+HEAD is now at d096f0f use getName() instead of getSender() to determine player
+download: 1459ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash AAHaNUjlcwEb4zWR1MbhcrGgNBzLS4teIrUolGpNP78 from commit d096f0f9f6c5acd14fef26f4190d965de2df3088
+build: 4358ms
+upload: 7ms

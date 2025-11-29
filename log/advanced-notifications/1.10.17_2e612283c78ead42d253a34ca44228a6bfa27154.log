@@ -1,0 +1,25 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/advanced-notifications/repo'...
+HEAD is now at 2e61228 Version bump to 1.2.0
+download: 1341ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /tmp/pluginhub-package8259605764930081814/advanced-notifications/repo/src/main/java/com/github/zakru/advancednotifications/ui/AdvancedNotificationsPluginPanel.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 543ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 5mCp6IqCjbJreYILZgU7P284f-eBlzDw3LDfy3LuJVI from commit 2e612283c78ead42d253a34ca44228a6bfa27154
+build: 703ms
+upload: 7ms

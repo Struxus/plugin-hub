@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/afk-countdown/repo'...
+HEAD is now at 3f0e352 Continue to display while bank is open (and similar situations) in resizable classic
+download: 1313ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/afk-countdown/repo/src/main/java/im2be/afkcountdown/AfkCountdownOverlay.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 3wvXcySAN2JHfzUph_ppUCnOHiJJzpnvvCJ_l7iglSQ from commit 3f0e352cbcfd7282bd6cf15df42df57ed3bf6ee2
+build: 5673ms
+upload: 8ms

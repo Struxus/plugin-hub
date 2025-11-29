@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/guardians-of-the-rift-helper/repo'...
+HEAD is now at 29b4d0b Added way to change timer locations between hidden/old/new/both
+download: 1380ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 460ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash e9Zs-meeed_z1v3dYRHkxrv5BmpevIeyOj2EGs3cur8 from commit 29b4d0ba4c025d60846e51fc1726f03fde245fc3
+build: 648ms
+upload: 7ms

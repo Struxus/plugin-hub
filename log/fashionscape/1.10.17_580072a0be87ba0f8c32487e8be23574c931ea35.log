@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/fashionscape/repo'...
+HEAD is now at 580072a Update fashionscape to 1.2.3
+download: 1772ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/fashionscape/repo/src/main/java/eq/uirs/fashionscape/colors/ColorScorer.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 1s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash _E6LzGpTrKcY5tw7RvGFUkUyDG-vtyEWTiqrfJTbZ08 from commit 580072a0be87ba0f8c32487e8be23574c931ea35
+build: 1740ms
+upload: 11ms

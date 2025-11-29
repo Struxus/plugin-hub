@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/impling-saver/repo'...
+HEAD is now at e0159e5 Merge pull request #12 from NathanCollaert/master
+download: 1305ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 353ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash eTvL7Mi7kV1H_Hkzk_azGX3oGQjCkZ3YnxO1Emi_1JY from commit e0159e5c80518343aa2643354655aa04268ab234
+build: 534ms
+upload: 8ms

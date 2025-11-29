@@ -1,0 +1,20 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tts/repo'...
+HEAD is now at 6d24637 Update tts to 1.07
+download: 1435ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 7s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+built jar with hash scZVmvpciTOG4EgIVjANp4rFa2FdMkPQ26wWZEhQg7Y from commit 6d246378ca749171a6d930e3cafa90e479ba1e1e
+build: 8243ms
+upload: 58ms

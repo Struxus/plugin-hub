@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/copy-clan-usernames/repo'...
+HEAD is now at f87a3f3 Fixed unicode spaces
+download: 1664ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 288ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash oU_b-R4B9HPOot4cZhaYFpU4mZwNohDeQUavmUbNu20 from commit f87a3f3cdbc2e87cdd51fbd9b80d07e6177655fa
+build: 436ms
+upload: 7ms

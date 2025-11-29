@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/117hd/repo'...
+HEAD is now at 08c1a47 Removed extended scene support
+download: 1828ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 10s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash h4hDXDOw-0sDgBAGUemupmizGBZSUgk3u8lkRrehyAI from commit 08c1a479bf81b2ce1c908879566929bdcc6f8de2
+build: 11376ms
+upload: 71ms

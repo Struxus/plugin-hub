@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/flipper/repo'...
+HEAD is now at 967dc5c Fixing margin panel overflow. Added toggle flip tracking (#14)
+download: 1618ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 667ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+Do not create fresh OkHttpClients - always @Inject the client's OkHttpClient
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash HVivoUXlbIWnbnFqJp__hYJ4vbvn9N23fWckY2jSzc4 from commit 967dc5c721647d9e0dbd63cf3dea30fb805f5122
+build: 937ms
+upload: 18ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/xp-meter/repo'...
+HEAD is now at 8a319fe fix: use injected gson
+download: 1619ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 448ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 8i30tCO-t-Z8yxmvS5vJdw2LBHmnIB0YUH3GMfqqS-I from commit 8a319febeecc2258c89837b91c46d21220fd5545
+build: 832ms
+upload: 22ms

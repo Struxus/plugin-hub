@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/loot-console-logger/repo'...
+HEAD is now at d09ce0e Merge pull request #3 from EmerycP/feature/v.1.1.2
+download: 1280ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 315ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash J9BxG0OxgwAzNnPWnic4iAsNMrVyWeauFoOUnuDBwqA from commit d09ce0e13c84bd5679e5bedd52ec368976bf2c0f
+build: 513ms
+upload: 9ms

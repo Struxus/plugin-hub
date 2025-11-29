@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/dryness-calculator/repo'...
+HEAD is now at 8dd9091 Merge pull request #4 from burkeg/patch-1
+download: 1385ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 7s
+4 actionable tasks: 4 executed
+built jar with hash FDLe2AcJzC9hwmwKiYw_0gQwdsa2pTtUIFrRvAnUrHc from commit 8dd909170974618f53b4bf8ad321e79931035a67
+build: 7788ms
+upload: 49ms

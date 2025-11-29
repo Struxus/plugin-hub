@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/poll-screenshot/repo'...
+HEAD is now at c757440 remove enabledByDefault = false !
+download: 1724ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/poll-screenshot/repo/src/main/java/com/pollscreenshot/PollScreenshotPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 342ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash Z54OrjAk6xvVyQh0dZGB6Lj4JEhKeww6zDzFKIsqsd8 from commit c75744041cb702b05e6d05ec384429cc8a6b6055
+build: 563ms
+upload: 8ms

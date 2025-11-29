@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/loot-logger/repo'...
+HEAD is now at 6eb96ee Bump to version 4.0.0
+download: 1919ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/loot-logger/repo/src/main/java/thestonedturtle/lootlogger/LootLoggerPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 769ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash 4xCcSZjjVUejp6rzKbi--6YdWz0eBKE2zoeR1VAuo50 from commit 6eb96ee73b68e865f38d81af7b2e42a0f051b606
+build: 999ms
+upload: 60ms

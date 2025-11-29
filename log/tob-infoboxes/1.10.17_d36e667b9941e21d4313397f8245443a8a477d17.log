@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tob-infoboxes/repo'...
+HEAD is now at d36e667 Merge branch 'master' of github.com:winterdaze/tob-time-infoboxes
+download: 1434ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/tob-infoboxes/repo/src/main/java/com/tobinfoboxes/TobInfoboxesPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 7s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ebssoKaDTKsujKEvMcP7bpx000mkfCjPJo5yGaoDH2k from commit d36e667b9941e21d4313397f8245443a8a477d17
+build: 7313ms
+upload: 6ms

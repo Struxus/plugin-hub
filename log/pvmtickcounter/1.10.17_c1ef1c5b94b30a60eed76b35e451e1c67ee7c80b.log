@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/pvmtickcounter/repo'...
+HEAD is now at c1ef1c5 Fixed Blowpipe adding additional Ticks Added Warped Sceptre
+download: 2004ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/pvmtickcounter/repo/src/main/java/com/PvMTickCounter/TickCounterOverlay.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 583ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash EtqOOYuFm5Igxt9tdH-jqf1z98f9AbDJigmWFnSEdvE from commit c1ef1c5b94b30a60eed76b35e451e1c67ee7c80b
+build: 834ms
+upload: 6ms

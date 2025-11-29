@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/no-adviser/repo'...
+HEAD is now at 9d0b7ec docs: add license
+download: 1256ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash wY4On3-ISPJFG8eyPCCL24Rph9JuVMo5Wi-iwsDegJw from commit 9d0b7ec5dc3030bc87db469d49290747c5a7a0c8
+build: 3217ms
+upload: 13ms

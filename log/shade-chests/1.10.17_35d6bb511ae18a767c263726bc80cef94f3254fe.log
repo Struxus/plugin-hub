@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/shade-chests/repo'...
+HEAD is now at 35d6bb5 Remove overlay on shutdown
+download: 1349ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 2s
+3 actionable tasks: 3 executed
+built jar with hash 0qu2f1VPgGnrHrj824IG5refQVZPtJimIoTrvmB_798 from commit 35d6bb511ae18a767c263726bc80cef94f3254fe
+build: 2433ms
+upload: 7ms

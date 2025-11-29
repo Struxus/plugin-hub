@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/teleport-logger/repo'...
+HEAD is now at 069e6c6 remove button on shutdown
+download: 1345ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/teleport-logger/repo/src/main/java/com/TeleportLogger/TeleportLoggerPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 270ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash IjpxP8LXXWPS2_-hoS40b1gQ4WfvNcX-wu0sIwOFt5Y from commit 069e6c603e52430a54489ad6b6635e972f2c2bf1
+build: 499ms
+upload: 8ms

@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/afk-marks-canafis/repo'...
+HEAD is now at ecb7750 Fixed namespace issue
+download: 1305ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 460ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ZbQN7TNhXb3_z3T520QCtBZnWGmwKvHxy-x4HhUkdTA from commit ecb775029561dce0013cd08dc5e7614a27f11794
+build: 578ms
+upload: 7ms

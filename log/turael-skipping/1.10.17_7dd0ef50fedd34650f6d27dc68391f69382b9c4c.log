@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/turael-skipping/repo'...
+HEAD is now at 7dd0ef5 Fix Rellekka spelling error
+download: 1650ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/turael-skipping/repo/src/main/java/com/brastasauce/turaelskipping/TuraelSkippingPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 349ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash QTz58cMDq38Sop8ob8Z3NNisU1JSrNUWZ_-fJGQ3E7c from commit 7dd0ef50fedd34650f6d27dc68391f69382b9c4c
+build: 606ms
+upload: 9ms

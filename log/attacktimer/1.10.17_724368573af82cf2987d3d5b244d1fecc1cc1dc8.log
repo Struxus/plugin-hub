@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/attacktimer/repo'...
+HEAD is now at 7243685 Merge pull request #8 from vikke1234/main
+download: 1724ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 381ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash qm6zWcZxFQNiPX8uMK_xBv1VgIDQ42PEoNf0dsH9Z0w from commit 724368573af82cf2987d3d5b244d1fecc1cc1dc8
+build: 517ms
+upload: 7ms

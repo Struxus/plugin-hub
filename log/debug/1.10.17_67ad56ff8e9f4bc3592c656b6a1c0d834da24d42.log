@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/debug/repo'...
+HEAD is now at 67ad56f Binaries for 6807e51c2a710919e2cd09fde9834f478fde0cd1
+download: 2555ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 6s
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash f33essKg_8-HKtUBOjLm96hXTozFqBzSjTjm2fQ5H5I from commit 67ad56ff8e9f4bc3592c656b6a1c0d834da24d42
+build: 7572ms
+upload: 23ms

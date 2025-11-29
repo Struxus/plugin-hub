@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/tray-indicators/repo'...
+HEAD is now at 7843a2e Merge pull request #4 from DMAD777/3-infinitely-recreating-absorption-icons
+download: 1331ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 5s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash SMQYr0jkyuJl-Nxy9AQlSRNOTGukrLzDGOUC4stpO1U from commit 7843a2ee10be5ca66d8b2813b2813c46ca1409a8
+build: 6175ms
+upload: 7ms

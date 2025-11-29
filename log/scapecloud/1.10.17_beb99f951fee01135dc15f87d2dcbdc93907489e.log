@@ -1,0 +1,23 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/scapecloud/repo'...
+HEAD is now at beb99f9 chore: updated runelite version
+download: 2925ms
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 731ms
+4 actionable tasks: 4 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash _DAQy88BZZa4aVJYuAMAJdEqbWh0995BrnwPmE1X9uM from commit beb99f951fee01135dc15f87d2dcbdc93907489e
+build: 969ms
+upload: 8ms

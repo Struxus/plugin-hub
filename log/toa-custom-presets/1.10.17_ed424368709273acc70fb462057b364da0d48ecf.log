@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/toa-custom-presets/repo'...
+HEAD is now at ed42436 Update README.md
+download: 1384ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ssLiqdk8_byoAC_BVESam1ZdHDJ6YuglSFcE3oDvCuQ from commit ed424368709273acc70fb462057b364da0d48ecf
+build: 4992ms
+upload: 8ms

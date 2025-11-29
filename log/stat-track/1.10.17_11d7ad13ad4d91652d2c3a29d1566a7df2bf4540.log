@@ -1,0 +1,22 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/stat-track/repo'...
+HEAD is now at 11d7ad1 avoid blocking on stat track http call
+download: 1474ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/stat-track/repo/src/main/java/com/stattrack/StatTrackPlugin.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 3s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Do not create fresh Gson instances, always @Inject the client's Gson.
+You can customize it by calling .newBuilder() on it
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash j1tWp2jA1tAkF7QgyojXWf8_w5vihZU02vrQaHn7qbk from commit 11d7ad13ad4d91652d2c3a29d1566a7df2bf4540
+build: 3606ms
+upload: 7ms

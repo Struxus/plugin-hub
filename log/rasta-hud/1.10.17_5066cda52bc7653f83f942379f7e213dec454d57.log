@@ -1,0 +1,21 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/rasta-hud/repo'...
+HEAD is now at 5066cda PLugin.propertioes is set to the correct file but fail.
+download: 1506ms
+
+> Task :compileJava
+Note: /tmp/pluginhub-package8259605764930081814/rasta-hud/repo/src/main/java/RHUD/RHUD_Overlay.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 13s
+3 actionable tasks: 3 executed
+plugin uses terminally deprecated APIs:
+Use ComponentID or InterfaceID instead
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash G5u0XpMssR6UkuKXKlxOGdoq0oOvkS8bUfDbTvzcRvQ from commit 5066cda52bc7653f83f942379f7e213dec454d57
+build: 13338ms
+upload: 8ms

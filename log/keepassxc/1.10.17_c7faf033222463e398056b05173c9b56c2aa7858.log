@@ -1,0 +1,18 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/keepassxc/repo'...
+HEAD is now at c7faf03 release 1.2.0
+download: 1754ms
+
+> Configure project :
+Deprecated: accessing repo.runelite.net without tls
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 562ms
+4 actionable tasks: 4 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash mJSrGRITZFvnQpObvdgzdfO5MfRjH9PfgQYBE8AgISk from commit c7faf033222463e398056b05173c9b56c2aa7858
+build: 755ms
+upload: 10ms

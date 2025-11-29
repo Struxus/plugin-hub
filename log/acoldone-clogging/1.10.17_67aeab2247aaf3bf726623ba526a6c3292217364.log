@@ -1,0 +1,14 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/acoldone-clogging/repo'...
+HEAD is now at 67aeab2 Ability to change to use a custom webhook link
+download: 2422ms
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 769ms
+4 actionable tasks: 4 executed
+built jar with hash Xxm--eV7vhlmiszDDJiyvFL5NZatVa9umvMTE-wkNSg from commit 67aeab2247aaf3bf726623ba526a6c3292217364
+build: 1611ms
+upload: 52ms

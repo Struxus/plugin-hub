@@ -1,0 +1,19 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/house-advertisement-plus/repo'...
+HEAD is now at f58f029 Fixed bug when calculating favourites. Improved performance of multiple methods, adverts are now directly moved to their assigned positions.
+download: 1436ms
+
+> Task :compileJava
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 410ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash ra7cQ7xgJHs7y7ooVaUHQ2hSVDiZ73rV89PaUUZJ8uA from commit f58f02987785eccad12ebdcf67ab26934330dcd1
+build: 602ms
+upload: 8ms

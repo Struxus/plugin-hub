@@ -1,0 +1,15 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/mini-bars/repo'...
+HEAD is now at 876e4ca Merge pull request #3 from skeldoor/enhancements1
+download: 2083ms
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 335ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash e9XwjMCA0TnmS_l-cYMrIPT1Lf6jOQkkschSx2fLXFE from commit 876e4ca85137956bcc02ece3a44ca4581875adb3
+build: 533ms
+upload: 7ms

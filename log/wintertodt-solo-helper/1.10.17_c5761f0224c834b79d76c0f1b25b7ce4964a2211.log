@@ -1,0 +1,17 @@
+Cloning into '/tmp/pluginhub-package8259605764930081814/wintertodt-solo-helper/repo'...
+HEAD is now at c5761f0 Update runelite-plugin.properties
+download: 3486ms
+File "misc/HealPyromancer.gif" is skipped from the source archive as it would make it too big (13 MiB)
+File "misc/ChopLogs.gif" is skipped from the source archive as it would make it too big (24 MiB)
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :runelitePluginHubPackage
+> Task :runelitePluginHubManifest
+
+BUILD SUCCESSFUL in 547ms
+3 actionable tasks: 3 executed
+warning: unused props in runelite-plugin.properties: [support]
+built jar with hash vavH-y2rS3oJcTEAZ2AH6Tu6MJeO0MPgz858iTZuX2Y from commit c5761f0224c834b79d76c0f1b25b7ce4964a2211
+build: 1031ms
+upload: 34ms
